@@ -1,6 +1,6 @@
 # DEV_RUN15: Qwen3-8B as the training student, full fine-tuning (development)
 
-**Status: lr pilot running since 2026-11-25 22:12 UTC.** Owner's plan after FINDINGS #49: switch the
+**Status: lr pilot done (lr 3e-6, a recorded deviation); stage 2 running.** Owner's plan after FINDINGS #49: switch the
 student to Qwen3-8B, with full fine-tuning, thinking off, and DEV_RUN13/14's focused note-distillation
 design.
 
@@ -34,9 +34,34 @@ The design follows DEV_RUN14: focused GRPO (boundaries + transitions), seed 0, 2
   other skills not more than 3 points below base;
 - prefer focus accuracy at u20 above base.
 
-## Stage 2 (planned)
+### Pilot results (S, seed 0, 20 updates; lenient scoring; base: focus 0.463, other skills 0.870, 654 characters, 21.4% strict-unparseable)
 
-grpo vs note (every item, distilled), seeds 0–3, 40 updates, at the chosen lr.
+| lr | focus u5 / u10 / u15 / u20 | other skills u20 | length u5 → u20 | strict unparseable u20 |
+|---|---|---|---|---|
+| **3e-6** | 0.469 / 0.456 / 0.494 / **0.497** | 0.891 | 249 → 727 | 0.5% |
+| 1e-5 | 0.447 / 0.472 / 0.456 / 0.472 | 0.848 (0.888 at u15) | 592 → 1,285 | 4.9% |
+| 3e-5 | 0.388 / 0.319 / 0.253 / 0.241 | 0.781 | collapses (all unparseable at u5, 10 characters at u10) | 31.6% |
+
+**Deviation from the stated rule (owner's decision, 2026-11-26).** By the letter of the rule
+(largest stable lr), 1e-5 qualifies. Its length is 1.96× base (limit 2×) and its other skills are
+−2.2 points (limit 3). Both metrics were still worsening at u20 (length 934 → 1,285; other skills
+0.888 → 0.848), and its focus gain is +0.009. Stage 2 runs 40 updates, so 1e-5 was likely to cross
+the limits. **3e-6 is chosen:** stable, and focus +0.034 by u20. The lr arms are single runs; this
+choice is not a comparison between them.
+
+## Stage 2
+
+grpo vs note (every item, distilled), seeds 0–3, 40 updates, lr 3e-6. Configs:
+`artifacts/qwen3_full_focus/configs/` (`make_full_ft_configs.py focus --student qwen`); preflight passed.
+
+Four slots run one seed each, grpo then note:
+- trainer GPU 1 + server 8120 (GPU 0);
+- trainer GPU 3 + server 8122 (GPU 2);
+- trainer GPU 5 + server 8124 (GPU 4);
+- trainer GPU 7 + server 8126 (GPU 6).
+
+Analysis: `scripts/analyze_note_focus.py --exp artifacts/qwen3_full_focus --lenient` (primary); without
+`--lenient` for strict (secondary).
 
 Analysis, fixed now:
 - **Primary:** S boundaries + transitions at u40 without notes, note − grpo paired by seed. Scoring
