@@ -1,0 +1,13 @@
+S accuracy without notes, seeds [0, 1, 2, 3], scoring lenient
+base (u0) focus skills 0.463; boundaries 0.300, transitions 0.625
+u10: focus grpo 0.482  note 0.493  note−grpo +0.0109 [-0.0638, +0.0856] per seed [0.066, -0.025, -0.031, 0.034]
+u20: focus grpo 0.500  note 0.490  note−grpo -0.0102 [-0.0442, +0.0239] per seed [-0.009, 0.003, -0.041, 0.006]
+u30: focus grpo 0.514  note 0.487  note−grpo -0.0273 [-0.0633, +0.0086] per seed [-0.056, -0.009, -0.034, -0.009]
+u40: focus grpo 0.528  note 0.501  note−grpo -0.0273 [-0.0604, +0.0057] per seed [-0.031, 0.003, -0.041, -0.041]
+u40 item bootstrap (320 items): [-0.0539, -0.0008]
+u40 transitions: grpo 0.720  note 0.673
+u40 boundaries: grpo 0.336  note 0.328
+u40 other 8 skills (untrained): u0 0.870  grpo 0.896  note 0.898
+u40 mean answer length grpo: 918 chars
+u40 mean answer length note: 841 chars
+note groups 5120: correct per 8 plain 3.79 -> with note 5.11

@@ -1,6 +1,6 @@
 # DEV_RUN15: Qwen3-8B as the training student, full fine-tuning (development)
 
-**Status: lr pilot done (lr 3e-6, a recorded deviation); stage 2 running.** Owner's plan after FINDINGS #49: switch the
+**Status: complete 2026-11-29.** Stage 2: 8/8 runs, 02:36 → 17:38 UTC, 0 failures. Owner's plan after FINDINGS #49: switch the
 student to Qwen3-8B, with full fine-tuning, thinking off, and DEV_RUN13/14's focused note-distillation
 design.
 
@@ -72,3 +72,32 @@ Analysis, fixed now:
 - **Reading:**
   - A clearly positive note − grpo means this student internalises the guidance where OLMo did not.
   - A null means the failure holds across two students and both adapters.
+
+### Results (`results/qwen3_full_focus/analysis_lenient.txt`, primary; `analysis_strict.txt`)
+
+S boundaries + transitions (320 items), without notes, lenient scoring. Base 0.463 (boundaries 0.300,
+transitions 0.625).
+
+| update | grpo | note | note − grpo | t-interval (3 df) | per seed |
+|---|---|---|---|---|---|
+| 10 | 0.482 | 0.493 | +0.011 | [−0.064, +0.086] | +0.066, −0.025, −0.031, +0.034 |
+| 20 | 0.500 | 0.490 | −0.010 | [−0.044, +0.024] | −0.009, +0.003, −0.041, +0.006 |
+| 30 | 0.514 | 0.487 | −0.027 | [−0.063, +0.009] | −0.056, −0.009, −0.034, −0.009 |
+| **40** | **0.528** | **0.501** | **−0.027** | **[−0.060, +0.006]** | −0.031, +0.003, −0.041, −0.041 |
+
+- Item bootstrap at u40: [−0.054, −0.001]. Per skill: transitions 0.720 vs 0.673, boundaries 0.336
+  vs 0.328.
+- **Strict scoring** (secondary): u40 grpo 0.512, note 0.499, −0.013 [−0.084, +0.057].
+- Other eight skills: 0.870 at u0, then 0.896 (grpo) and 0.898 (note). Length 918 vs 841 characters.
+- **The signal was there:** 5,120 note groups; correct rollouts per 8 rose from 3.79 plain to 5.11
+  with the note.
+
+### Reading
+
+**No internalisation with Qwen3-8B either.** Distilling note-guided rollouts into the plain question
+gives no gain without the note. If anything it is lower: the t-interval includes 0, and the item
+bootstrap lies just below 0. Plain focused GRPO improves the skills (+0.065 by u40); the notes add
+nothing to that.
+
+Across two students (OLMo-3-7B, Qwen3-8B) and both adapters (LoRA, full), the result is the same:
+the guidance works when shown at test time but is not learned.
