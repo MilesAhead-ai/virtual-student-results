@@ -1,0 +1,15 @@
+### diagnostic A (olmo): S accuracy by note condition (lenient; greedy)
+  all S                    plain 0.691  routed 0.732  all 0.680  mismatched 0.670
+      routed     − plain +0.041 [+0.018, +0.064]
+      all        − plain -0.011 [-0.033, +0.011]
+      mismatched − plain -0.021 [-0.042, +0.001]
+  boundaries+transitions   plain 0.350  routed 0.594  all 0.384  mismatched 0.334
+      routed     − plain +0.244 [+0.178, +0.309]
+      all        − plain +0.034 [-0.025, +0.094]
+      mismatched − plain -0.016 [-0.072, +0.044]
+  Standard English         plain 0.360  routed 0.540  all 0.377  mismatched 0.335
+      routed     − plain +0.179 [+0.127, +0.231]
+      all        − plain +0.017 [-0.031, +0.067]
+      mismatched − plain -0.025 [-0.071, +0.023]
+  boundaries               plain 0.244  routed 0.456  all 0.263  mismatched 0.244
+  transitions              plain 0.456  routed 0.731  all 0.506  mismatched 0.425

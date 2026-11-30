@@ -1,0 +1,7 @@
+### diagnostic B (olmo): 160 P items (boundaries+transitions), 8 rollouts each at T 1.0
+  plain rollouts: correct 444/1280 (0.347); refers to the note/tutor 0.001; chars 497
+        correct ones, mean per-token log-prob: under plain prompt -1.098, under note prompt -1.291, gap (note − plain) -0.193
+  note  rollouts: correct 641/1280 (0.501); refers to the note/tutor 0.039; chars 738
+        correct ones, mean per-token log-prob: under plain prompt -1.474, under note prompt -1.076, gap (note − plain) +0.398
+  note-correct rollouts: gap per token quartiles [0.189, 0.319, 0.513], sequence-level gap (× length) median 53.9 nats
+  items solved only with the note (≥ 1 of 8 correct with it, 0 of 8 without): 29/160

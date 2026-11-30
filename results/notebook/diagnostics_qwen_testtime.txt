@@ -1,0 +1,15 @@
+### diagnostic A (qwen): S accuracy by note condition (lenient; greedy)
+  all S                    plain 0.789  routed 0.814  all 0.752  mismatched 0.749
+      routed     − plain +0.025 [+0.004, +0.045]
+      all        − plain -0.036 [-0.058, -0.015]
+      mismatched − plain -0.040 [-0.059, -0.022]
+  boundaries+transitions   plain 0.463  routed 0.678  all 0.500  mismatched 0.412
+      routed     − plain +0.216 [+0.159, +0.272]
+      all        − plain +0.037 [-0.022, +0.094]
+      mismatched − plain -0.050 [-0.106, +0.003]
+  Standard English         plain 0.523  routed 0.706  all 0.581  mismatched 0.485
+      routed     − plain +0.183 [+0.135, +0.231]
+      all        − plain +0.058 [+0.010, +0.106]
+      mismatched − plain -0.037 [-0.079, +0.004]
+  boundaries               plain 0.300  routed 0.581  all 0.394  mismatched 0.250
+  transitions              plain 0.625  routed 0.775  all 0.606  mismatched 0.575
