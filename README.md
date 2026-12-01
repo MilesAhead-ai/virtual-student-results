@@ -13,6 +13,7 @@ included.
 |---|---|
 | [`docs/EXPERIMENT_REGISTRY.md`](docs/EXPERIMENT_REGISTRY.md) | **Every experiment**: settings, data version, evaluation mode, validity, headline numbers, current reference settings, comparability rules, and generated per-run tables |
 | [`docs/FINDINGS.md`](docs/FINDINGS.md) | What each result means, newest first |
+| [`docs/F4_TUTOR_TRAINING.md`](docs/F4_TUTOR_TRAINING.md) | **Readable overview of the adaptive AI tutor (F4) work:** how tutoring became training data, settings, results, why it has not produced learning yet, and what is being tested next |
 | [`docs/OPEN_DECISIONS.md`](docs/OPEN_DECISIONS.md) | Owner decisions that fixed the settings and the studies (E1–E21) |
 | `docs/DEV_RUN*.md`, `docs/STUDENT_SCREEN*.md`, `docs/PLAN_*.md` | Full report for each experiment, and the plan each one followed |
 | [`results/registry/runs.csv`](results/registry/runs.csv) | One row per run: all parameters and metrics |
