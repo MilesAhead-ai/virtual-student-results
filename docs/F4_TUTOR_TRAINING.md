@@ -1,6 +1,6 @@
 # The F4 adaptive tutor: what we tried, how it was set up, and what we found
 
-*Last updated 2026-12-01. A self-contained summary for readers who have not followed the day-to-day
+*Last updated 2026-12-01 (evening). A self-contained summary for readers who have not followed the day-to-day
 records. Numbers come from [`FINDINGS.md`](FINDINGS.md) (rows are cited as #NN) and the reports listed
 in §7. Technical terms are explained where they first appear and collected in §6.*
 
@@ -241,9 +241,12 @@ effect of the help.
 A first pilot used notes, one repetition, and measured boundaries and transitions in S without the
 note. The student trained this way scored 0.556. Plain GRPO scored 0.497, and a **placebo** scored
 0.484. (A placebo is a control that adds the same amount of training with content that should not
-help: here, training toward a note for a *different* sub-type of the same skill.) This is preliminary:
-with one repetition, differences of this size could still be noise. A four-repetition comparison is
-running.
+help: here, training toward a note for a *different* sub-type of the same skill.) The four-repetition comparison then confirmed the direction (FINDINGS #53). After 40 updates the
+distilled student scored 0.565, plain GRPO 0.528 and the placebo 0.482:
+- +3.7 points over GRPO (interval +1.0 to +6.4, all four repetitions positive);
+- +8.3 points over the placebo.
+
+This is still development evidence, and the gain is on boundaries.
 
 If it holds, the next step returns to F4. The tutor's conversation becomes the help the student is
 trained toward. Two controls separate the tutor's content from the extra training:

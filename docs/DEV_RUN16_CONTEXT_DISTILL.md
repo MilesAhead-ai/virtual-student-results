@@ -1,6 +1,6 @@
 # DEV_RUN16: on-policy context distillation (development)
 
-**Status: pilot passed (2026-12-01); development comparison running.** Owner's goal for the tutor line: show that the AI student
+**Status: complete 2026-12-01.** Pilot passed; development comparison 8/8 runs (00:37 → 17:43 UTC), 0 failures. Owner's goal for the tutor line: show that the AI student
 **learns** from the AI tutor's explanation, i.e. improves on new items when the explanation is no longer
 shown. Plan: validate a learning method on the notebook, the confirmed positive control
 (CONFIRMATORY_NB), then use F4 tutor dialogues as the teacher's context with controls (answer only,
@@ -76,3 +76,45 @@ and the placebo shows none, but it needs the development comparison.
 - **Reading:** routed − grpo and routed − placebo both clearly positive means the method transfers the
   note's effect into the weights. Then F4 tutor dialogues replace the notes as the teacher's context,
   with answer-only and placebo-explanation controls.
+
+### Development results (`results/qwen3_distill_dev/analysis_stdout.txt`, `scripts/analyze_distill_dev.py`)
+
+S boundaries + transitions (320 items) without notes, lenient (primary). Base 0.463.
+
+| update | grpo | routed | placebo | routed − grpo | routed − placebo |
+|---|---|---|---|---|---|
+| 10 | 0.482 | 0.482 | 0.488 | +0.000 [−0.042, +0.042] | −0.006 [−0.032, +0.020] |
+| 20 | 0.500 | 0.541 | 0.498 | +0.041 [−0.007, +0.090] | +0.044 [+0.028, +0.060] |
+| 30 | 0.514 | 0.536 | 0.487 | +0.022 [+0.002, +0.042] | +0.049 [−0.000, +0.099] |
+| **40** | **0.528** | **0.565** | **0.482** | **+0.037 [+0.010, +0.064], 4/4 seeds** | **+0.083 [+0.060, +0.105], 4/4** |
+
+- **Item bootstrap at u40:** routed − grpo [+0.009, +0.067]; routed − placebo [+0.052, +0.116].
+- **Where:** boundaries grpo 0.336, routed **0.411**, placebo 0.306; transitions 0.720 / 0.719 / 0.658.
+  The gain is on boundaries, the skill with the largest in-context effect (+28 points).
+- **Strict scoring** (secondary): u40 routed − grpo +0.013 [−0.017, +0.042]; routed − placebo
+  +0.067 [+0.027, +0.108]. At u30 the strict score of routed drops, to 0.428 vs grpo 0.511.
+- **Format and length:** strict-unparseable at u40 is grpo 5.4%, routed 9.3%, placebo 11.9%.
+  Distillation leaves more answers in a form the strict parser misses. Length 918 / 893 / 881
+  characters.
+- **Other eight skills** at u40: 0.896 / 0.900 / 0.902 (0.870 at u0).
+- **Reverse KL to the teacher**, routed: 0.309 at u1 → 0.192 at u40. The student moves toward the
+  note-conditioned model.
+
+### Reading
+
+**First development evidence in the tutor line that guidance is learned.** Trained by on-policy
+distillation toward the note-conditioned model, the student answers boundaries + transitions better
+*without* the note:
+- **+3.7 points over plain GRPO**, 4 of 4 seeds, item bootstrap above 0;
+- **+8.3 points over the placebo**.
+
+Part of the placebo contrast is placebo harm: the placebo is 4.6 points below grpo. Training toward a
+wrong note hurts. The contrast with grpo is the cleaner one.
+
+It is a partial transfer. The note shown at test time is worth about +22 points on these skills
+(#52), and distillation recovered about a sixth of that, concentrated on boundaries.
+
+Two limits:
+- Under strict scoring the gain over grpo is not significant (+1.3), because distillation raises
+  format failures. The effect is on choosing the right answer, not on the answer format.
+- These are development data: S was used to choose λ and the lr.

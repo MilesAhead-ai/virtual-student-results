@@ -16,6 +16,7 @@ GRPO barely moves them; their groups are often all-wrong).
 | C4. Notebook (#44–#48): test-time notes, distillation broad and focused | test-time notes work (**CONFIRMATORY_NB**: +3.7 on E2); distillation does not internalise (#45, #48) | `CONFIRMATORY_NB_RESULTS.md`, `DEV_RUN13_NOTE_FOCUS.md` |
 | C5. Full fine-tuning (DEV_RUN14) | done 11-25: **no internalisation** with all weights trainable (FINDINGS #49) | `DEV_RUN14_FULL_FT.md` |
 | C6. Qwen3-8B, full fine-tuning (DEV_RUN15) | done 11-29: **no internalisation** (FINDINGS #51) |  `DEV_RUN15_QWEN_FULL_FT.md` |
+| C7. On-policy context distillation (DEV_RUN16) | done 12-01: **first gain without the note**: +3.7 over GRPO, +8.3 over placebo (FINDINGS #53) | `DEV_RUN16_CONTEXT_DISTILL.md` |
 | D. Confirmatory | not warranted: no training design beat GRPO in development (#33–#51); the test-time notebook was confirmed instead (CONFIRMATORY_NB) | — |
 
 ## 1. What changes compared with confirmatory v1

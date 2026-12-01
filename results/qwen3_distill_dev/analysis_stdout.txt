@@ -1,0 +1,26 @@
+S, seeds [0, 1, 2, 3]; arms ['grpo', 'placebo', 'routed']
+
+## focus skills, lenient (primary)
+u 0: grpo 0.463 routed 0.463 placebo 0.463 | routed−grpo +0.0000 [+nan, +nan] per seed [0.0, 0.0, 0.0, 0.0] | routed−placebo +0.0000 [+nan, +nan] per seed [0.0, 0.0, 0.0, 0.0]
+u10: grpo 0.482 routed 0.482 placebo 0.488 | routed−grpo +0.0000 [-0.0424, +0.0424] per seed [0.022, 0.0, -0.037, 0.016] | routed−placebo -0.0062 [-0.0322, +0.0197] per seed [-0.019, 0.016, -0.019, -0.003]
+u20: grpo 0.500 routed 0.541 placebo 0.498 | routed−grpo +0.0414 [-0.0072, +0.0900] per seed [0.059, 0.012, 0.019, 0.075] | routed−placebo +0.0438 [+0.0280, +0.0595] per seed [0.037, 0.056, 0.034, 0.047]
+u30: grpo 0.514 routed 0.536 placebo 0.487 | routed−grpo +0.0219 [+0.0020, +0.0418] per seed [0.016, 0.016, 0.016, 0.041] | routed−placebo +0.0492 [-0.0001, +0.0985] per seed [0.091, 0.016, 0.044, 0.047]
+u40: grpo 0.528 routed 0.565 placebo 0.482 | routed−grpo +0.0367 [+0.0097, +0.0638] per seed [0.037, 0.047, 0.012, 0.05] | routed−placebo +0.0828 [+0.0604, +0.1052] per seed [0.1, 0.081, 0.084, 0.066]
+
+## focus skills, strict
+u 0: grpo 0.384 routed 0.384 placebo 0.384 | routed−grpo +0.0000 [+nan, +nan] per seed [0.0, 0.0, 0.0, 0.0] | routed−placebo +0.0000 [+nan, +nan] per seed [0.0, 0.0, 0.0, 0.0]
+u10: grpo 0.482 routed 0.477 placebo 0.486 | routed−grpo -0.0055 [-0.0485, +0.0376] per seed [0.019, -0.013, -0.041, 0.013] | routed−placebo -0.0094 [-0.0275, +0.0088] per seed [-0.016, 0.003, -0.022, -0.003]
+u20: grpo 0.494 routed 0.504 placebo 0.475 | routed−grpo +0.0102 [-0.0467, +0.0671] per seed [0.003, -0.009, -0.016, 0.062] | routed−placebo +0.0289 [-0.0112, +0.0690] per seed [-0.006, 0.031, 0.037, 0.053]
+u30: grpo 0.511 routed 0.428 placebo 0.422 | routed−grpo -0.0828 [-0.1555, -0.0101] per seed [-0.081, -0.097, -0.131, -0.022] | routed−placebo +0.0063 [-0.0879, +0.1004] per seed [0.059, -0.028, -0.059, 0.053]
+u40: grpo 0.512 routed 0.525 placebo 0.458 | routed−grpo +0.0125 [-0.0168, +0.0418] per seed [0.012, 0.037, -0.006, 0.006] | routed−placebo +0.0672 [+0.0265, +0.1079] per seed [0.087, 0.059, 0.088, 0.034]
+u40 item bootstrap routed−grpo (320 items): [+0.0086, +0.0672]
+u40 item bootstrap routed−placebo (320 items): [+0.0523, +0.1156]
+
+## secondary, u40 (lenient)
+boundaries: grpo 0.336  routed 0.411  placebo 0.306
+transitions: grpo 0.720  routed 0.719  placebo 0.658
+other 8 skills: u0 0.870  grpo 0.896  routed 0.900  placebo 0.902
+strict unparseable u40: grpo 0.054  routed 0.093  placebo 0.119
+answer length u40: grpo 918  routed 893  placebo 881
+reverse KL to the teacher (routed), mean over seeds: u1 0.309  u10 0.307  u20 0.186  u30 0.189  u40 0.192
+reverse KL to the teacher (placebo), mean over seeds: u1 0.245  u10 0.215  u20 0.176  u30 0.219  u40 0.122
