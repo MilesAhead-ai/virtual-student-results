@@ -104,6 +104,10 @@ Two ways of using these targets were tried:
   the same update. The usual signal is a method called **GRPO**: for each question, sample several
   answers and reinforce the ones that turn out correct.
 
+  In GRPO, "correct" is checked automatically: the letter in the answer's final "Answer: X" line is
+  compared with the key (1 if right, 0 if wrong, −0.1 if no letter can be read). The Sonnet checker
+  in step 4 above is not involved. It only decides which tutor re-solutions become training targets.
+
 ## 3. Settings
 
 | setting | value |
@@ -112,7 +116,7 @@ Two ways of using these targets were tried:
 | Tutor | Claude Opus 5.5 |
 | Checkers | Claude Sonnet 5.5 (leak check; acceptance of re-solutions) |
 | Practice questions | about 16,700 generated and real SAT-style questions |
-| Training | 40 updates of 32 questions |
+| Training | 40 updates of 32 questions. Each update is one optimisation step, so 40 steps in all; F4 added about 8–11 tutor targets per update (about 400 in total) |
 | Hybrid weighting | the tutor-target loss counts half as much as the GRPO loss |
 | Safeguards | targets need real reasoning (≥ 150 characters), ≤ 350 tokens, no passage copying; a penalty for drifting far from the original model |
 | Measured | accuracy on S, without a tutor, every 5 updates |
@@ -136,7 +140,13 @@ whose tutor messages kept failing the leak check. It cost about $1.2 per update.
 These checks used F1, the cheapest condition, to find a stable setting before spending on F4.
 Training on the targets alone damaged the student in two ways:
 - **Bare answers.** At every learning rate tried, the answers shrank to a bare "Answer: X" within
-  20 updates. Short answers made short targets, which made shorter answers.
+  20 updates.
+
+  The cause was where the targets came from. Re-solutions after tutoring had reasoning, but most
+  targets were the student's own first answers to questions it got right. At the time, the checker
+  accepted an answer with no reasoning, and nothing held the student close to the original model. So
+  shorter answers produced shorter targets, which produced shorter answers: about 1,400 characters at
+  first, then about 9.
 - **Repetition.** With safeguards against bare answers, the student instead began repeating one
   sentence until it ran out of space.
 
@@ -209,11 +219,14 @@ F4.
 
    In F4, the tutor's diagnosis does this job. But the training target, a full solution of one
    question, never teaches the student to make that diagnosis itself.
-2. **The training examples were unlike anything the student would write on its own.** A solution
-   written with help depends on that help. Without it, the student assigns such a solution a
-   probability roughly e^50 to e^80 times lower than its own answers, so it would essentially never
-   write it. Training on such examples asks the student to reproduce reasoning whose cause it cannot
-   see.
+2. **The training examples were unlike anything the student would write without the help.** The
+   student wrote the target itself, but with the help in its context: the note here, the whole
+   tutoring conversation in F4. Training then removes the help and keeps only the question.
+
+   Measured for notes: without the note, the student assigns such an answer a probability roughly
+   e^50 to e^80 times lower than with it, so on its own it would essentially never write it. (For F4
+   re-solutions this gap was not measured; we expect the same.) Training on such examples asks the
+   student to reproduce reasoning whose cause it cannot see.
 
    GRPO also played a part. It rewards an answer only for being better than the student's *other*
    answers to the same question. When all the answers in a group had received the same help, the help
@@ -228,6 +241,9 @@ F4.
   simpler note experiments, training failed for both students and both kinds of training.
 - **This is not yet evidence that AI students cannot learn from tutoring.** The diagnostics point to a
   specific flaw in the training signal.
+- **The training scale was small.** All tutor experiments used 40 optimisation steps, inherited from the
+  project's item-selection studies, and F4 supplied only about 400 tutor targets. Tutor hints were run
+  to 100 updates without a gain, but F4 itself was never trained at a larger scale.
 
 The method now being tested is **on-policy context distillation** (report: DEV_RUN16). "On-policy"
 means training on answers the student itself generates, not on answers written with outside help.
@@ -241,12 +257,19 @@ effect of the help.
 A first pilot used notes, one repetition, and measured boundaries and transitions in S without the
 note. The student trained this way scored 0.556. Plain GRPO scored 0.497, and a **placebo** scored
 0.484. (A placebo is a control that adds the same amount of training with content that should not
-help: here, training toward a note for a *different* sub-type of the same skill.) The four-repetition comparison then confirmed the direction (FINDINGS #53). After 40 updates the
-distilled student scored 0.565, plain GRPO 0.528 and the placebo 0.482:
+help: here, training toward a note for a *different* sub-type of the same skill.) The four-repetition
+comparison then confirmed the direction (FINDINGS #53). After 40 updates the distilled student scored
+0.565, plain GRPO 0.528 and the placebo 0.482:
 - +3.7 points over GRPO (interval +1.0 to +6.4, all four repetitions positive);
 - +8.3 points over the placebo.
 
 This is still development evidence, and the gain is on boundaries.
+
+**Not done yet:**
+- **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule
+  before answering. A "state the type and rule first, then answer" format is planned.
+- **More training steps.**
+- **F4 dialogues, instead of notes, as the help.**
 
 If it holds, the next step returns to F4. The tutor's conversation becomes the help the student is
 trained toward. Two controls separate the tutor's content from the extra training:
