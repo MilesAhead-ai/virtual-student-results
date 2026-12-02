@@ -74,6 +74,10 @@ The configs were rebuilt with 16 items per update, and preflight passed before l
 
 ## Main comparison
 
+Incident, 2026-12-02: the root disk filled up, because every full run writes 16 GB of final weights.
+A s0 and A s1 failed at their final save, and the queue re-ran them from scratch: a technical failure,
+re-run as the run rules allow. The pilots' final weights were deleted (owner-approved), freeing 175 GB.
+
 Arms A and B as above, plus C: distillation with the plain format. Seeds 0–3, 80 updates of 16 items
 each. Configs: `artifacts/qwen3_diag_dev/configs/`. C started first: it needs no format pilot, and
 arms A and B follow once the pilot passes.
