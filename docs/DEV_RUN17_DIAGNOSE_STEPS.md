@@ -1,6 +1,6 @@
 # DEV_RUN17: diagnose-first format and more training steps (development)
 
-**Status: format pilot running since 2026-12-01 22:31 UTC; arm C of the main comparison running since 22:34.** Owner's request after FINDINGS #53 and a reader's
+**Status: format pilot done 2026-12-02 (passes its format criteria); main comparison running (arm C since 12-01 22:34; arms A, B from 12-02).** Owner's request after FINDINGS #53 and a reader's
 questions on the F4 overview. Two changes target the two weaknesses of DEV_RUN16's distillation:
 - the student never learns to diagnose the question type itself (#52);
 - 40 optimisation steps are few, and reverse KL to the teacher had plateaued by u20.
@@ -33,6 +33,28 @@ The pilot only checks that the format works:
 - strict-unparseable at u20 is not above u0's;
 - length is 0.5–2× base;
 - the other skills are not more than 3 points below base.
+
+### Pilot results (S, seed 0, 20 updates, diagnose-first format; lenient)
+
+Diagnosis accuracy is the share of `Kind:` lines naming the Sonnet router's sub-type, on boundaries +
+transitions (all skills in brackets).
+
+| arm | focus u0 / u10 / u20 | other skills u20 | strict unparseable u20 | length u20 | `Kind:` line | diagnosis accuracy u0 → u20 |
+|---|---|---|---|---|---|---|
+| A, GRPO | 0.453 / 0.475 / 0.478 | 0.887 | 0.0% | 223 | 99.9% | 0.391 → 0.312 (0.552 → 0.478) |
+| B, distillation | 0.453 / 0.441 / 0.441 | 0.885 | 0.0% | 219 | 99.9% | 0.391 → 0.359 (0.552 → 0.549) |
+
+**The format works by its criteria:** the `Kind:` line is present, the answers parse, and length and
+other skills are stable.
+
+Two observations, one seed:
+- **The format shortens answers sharply.** About 220 characters, against about 650 with the plain format
+  at u0. Qwen states a kind and a rule, then answers with little reasoning. Base focus accuracy is about
+  the same (0.453 vs 0.463).
+- **No sign of learning.** Distillation is 3.7 points below GRPO at u20; with the plain format, the
+  DEV_RUN16 pilot was +5.9 at u20. Diagnosis accuracy does not rise in either arm.
+
+The pilot was not designed to judge effects, so the main comparison proceeds as planned.
 
 ## The item pool limits the number of updates
 
