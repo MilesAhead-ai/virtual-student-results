@@ -131,3 +131,13 @@ C − A at u80: +0.009 [−0.012, +0.031].
    reaches C's level by u80, so the more-steps schedule may also let plain GRPO catch up with
    distillation. If it does, DEV_RUN16's +3.7 would be faster learning, not a higher end point.
    Settling this needs arm D, plain-format GRPO at 80 × 16, seeds 0–3.
+
+## Arm D (owner-approved 2026-12-03)
+
+D is plain-format GRPO at 80 × 16, seeds 0–3: the missing control for C. Its final weights are not
+saved (`training.full.save_weights: none`), because the disk is full; this does not change training.
+Configs: `artifacts/qwen3_diag_dev/configs/D_plain_grpo_s*.yaml`.
+
+Reading, fixed before the results:
+- If C − D at u80 is clearly positive, distillation raises the end point, not only the speed.
+- If D reaches about 0.56, DEV_RUN16's +3.7 at u40 was faster learning on the same items.
