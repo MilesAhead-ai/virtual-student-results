@@ -1,0 +1,24 @@
+DEV_RUN17: S boundaries + transitions without notes; arms A (diag+GRPO), B (diag+distill), C (plain+distill), 80 × 16; references R16_routed, R15_grpo (40 × 32)
+
+## means, lenient
+A: u0 0.453  u20 0.441  u40 0.432  u60 0.508  u80 0.552
+B: u0 0.453  u20 0.447  u40 0.454  u60 0.395  u80 0.279
+C: u0 0.463  u20 0.514  u40 0.553  u60 0.571  u80 0.562
+R15_grpo: u20 0.500  u40 0.528
+R16_routed: u20 0.541  u40 0.565
+
+## primary (u80, lenient)
+B − A: -0.2734 [-0.6176, +0.0707] per seed [-0.428, -0.491, -0.094, -0.081]  item bootstrap [-0.3117, -0.2336]
+B − C: -0.2828 [-0.6103, +0.0447] per seed [-0.425, -0.494, -0.103, -0.109]  item bootstrap [-0.3211, -0.2437]
+
+## secondary
+u80 C − A: +0.0094 [-0.0121, +0.0309] per seed [-0.003, 0.003, 0.009, 0.028]
+u80 C − R15_grpo@u40: +0.0336 [-0.0048, +0.0720] per seed [0.056, 0.034, 0.0, 0.044]
+steps: C@u80 − R16_routed@u40 (same items, 2× steps): -0.0031 [-0.0268, +0.0205] per seed [0.019, -0.013, -0.012, -0.006]
+per seed u80: A [np.float64(0.584), np.float64(0.55), np.float64(0.541), np.float64(0.534)]  B [np.float64(0.156), np.float64(0.059), np.float64(0.447), np.float64(0.453)]  C [np.float64(0.581), np.float64(0.553), np.float64(0.55), np.float64(0.562)]
+strict u80: A 0.552  B 0.279  C 0.502
+other 8 skills u80: A 0.885  B 0.699  C 0.900  (u0 0.885)
+diagnosis accuracy, focus (Kind line = router sub-type): A u0 0.391 u80 0.295  B u0 0.391 u80 0.194
+answer length u80: A 241  B 424  C 878
+reverse KL to teacher (B): u1 0.913  u20 0.678  u40 0.778  u60 0.722  u80 0.864
+reverse KL to teacher (C): u1 0.301  u20 0.225  u40 0.231  u60 0.289  u80 0.200

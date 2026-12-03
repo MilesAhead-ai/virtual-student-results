@@ -1,6 +1,6 @@
 # DEV_RUN17: diagnose-first format and more training steps (development)
 
-**Status: format pilot done 2026-12-02 (passes its format criteria); main comparison running (arm C since 12-01 22:34; arms A, B from 12-02).** Owner's request after FINDINGS #53 and a reader's
+**Status: main comparison complete 2026-12-03** (12/12 runs; two disk-full failures re-run). A control is missing; see Reading. Owner's request after FINDINGS #53 and a reader's
 questions on the F4 overview. Two changes target the two weaknesses of DEV_RUN16's distillation:
 - the student never learns to diagnose the question type itself (#52);
 - 40 optimisation steps are few, and reverse KL to the teacher had plateaued by u20.
@@ -88,3 +88,46 @@ arms A and B follow once the pilot passes.
 
 **Primary:** S boundaries + transitions without notes, lenient, at u80; B − A and B − C paired by seed.
 **Secondary:** u40; diagnosis accuracy; strict scoring; other skills; length; reverse KL.
+
+## Results (`results/qwen3_diag_dev/analysis_stdout.txt`, `scripts/analyze_diag_dev.py`)
+
+S boundaries + transitions without notes, lenient, mean of 4 seeds.
+
+| arm (80 updates × 16 items unless noted) | u20 | u40 | u60 | u80 |
+|---|---|---|---|---|
+| A: diagnose-first + GRPO | 0.441 | 0.432 | 0.508 | **0.552** |
+| B: diagnose-first + distillation | 0.447 | 0.454 | 0.395 | **0.279** |
+| C: plain format + distillation | 0.514 | 0.553 | 0.571 | **0.562** |
+| reference DEV_RUN16 routed distillation (40 × 32) | 0.541 | 0.565 | | |
+| reference DEV_RUN15 GRPO (40 × 32) | 0.500 | 0.528 | | |
+
+Primary, u80:
+- **B − A: −0.273** [−0.618, +0.071], seeds −0.43 / −0.49 / −0.09 / −0.08 (item bootstrap
+  [−0.312, −0.234]).
+- **B − C: −0.283** [−0.610, +0.045], seeds −0.43 / −0.49 / −0.10 / −0.11.
+
+**B collapses.** Two of four seeds fall to 0.156 and 0.059. Other skills fall to 0.699 (0.885 at u0),
+and the answers degenerate (strict accuracy 0.279). Reverse KL to the teacher stays at 0.68–0.91 and
+never converges; with the plain format it is 0.20–0.30.
+
+**Diagnosis is not learned.** Accuracy of the `Kind:` line on the focus skills falls in both arms:
+A 0.391 → 0.295, B 0.391 → 0.194.
+
+**More steps add nothing to distillation.** C at u80 − DEV_RUN16 routed at u40, the same items with
+twice the steps: −0.003 [−0.027, +0.021].
+
+**A catches up.** Diagnose-first GRPO is low until u40 (0.432) and then reaches 0.552 at u80.
+C − A at u80: +0.009 [−0.012, +0.031].
+
+### Reading
+
+1. **The diagnose-first format does not work with distillation.** It destabilises training and teaches
+   no diagnosis. One likely reason: the student's answers become terse (about 220–420 characters), and
+   the note-conditioned teacher disagrees with them far more (KL about 0.8 vs 0.25). The format is
+   dropped.
+2. **Twice the steps on the same items gives distillation no further gain.** Its effect plateaus at
+   about 0.56 on these items.
+3. **A control is missing.** No arm runs plain-format GRPO at 80 × 16. A (GRPO with the diagnose format)
+   reaches C's level by u80, so the more-steps schedule may also let plain GRPO catch up with
+   distillation. If it does, DEV_RUN16's +3.7 would be faster learning, not a higher end point.
+   Settling this needs arm D, plain-format GRPO at 80 × 16, seeds 0–3.
