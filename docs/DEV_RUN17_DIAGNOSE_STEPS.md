@@ -1,6 +1,6 @@
 # DEV_RUN17: diagnose-first format and more training steps (development)
 
-**Status: main comparison complete 2026-12-03** (12/12 runs; two disk-full failures re-run). A control is missing; see Reading. Owner's request after FINDINGS #53 and a reader's
+**Status: complete 2026-12-04**, including arm D (the control added after the first analysis). Owner's request after FINDINGS #53 and a reader's
 questions on the F4 overview. Two changes target the two weaknesses of DEV_RUN16's distillation:
 - the student never learns to diagnose the question type itself (#52);
 - 40 optimisation steps are few, and reverse KL to the teacher had plateaued by u20.
@@ -141,3 +141,31 @@ Configs: `artifacts/qwen3_diag_dev/configs/D_plain_grpo_s*.yaml`.
 Reading, fixed before the results:
 - If C − D at u80 is clearly positive, distillation raises the end point, not only the speed.
 - If D reaches about 0.56, DEV_RUN16's +3.7 at u40 was faster learning on the same items.
+
+### Arm D results (4/4 runs, 22:43 → 05:46 UTC)
+
+S boundaries + transitions without notes, lenient. Same schedule (80 × 16), same items.
+
+| update | C: plain + distillation | D: plain + GRPO | C − D (t-interval, 3 df) | item bootstrap | per seed |
+|---|---|---|---|---|---|
+| 20 | 0.514 | 0.503 | +0.011 [−0.072, +0.094] | [−0.018, +0.039] | 0.000, −0.019, −0.025, +0.088 |
+| 40 | 0.553 | 0.524 | +0.029 [−0.033, +0.091] | [−0.001, +0.061] | +0.006, +0.041, −0.009, +0.078 |
+| 60 | 0.571 | 0.536 | +0.035 [−0.039, +0.110] | [+0.002, +0.067] | +0.094, +0.022, −0.019, +0.044 |
+| **80** | **0.562** | **0.546** | **+0.016 [−0.055, +0.086]** | [−0.017, +0.048] | +0.075, −0.009, −0.025, +0.022 |
+
+- **Strict scoring at u80:** C − D −0.043 [−0.127, +0.041]. Distillation has more format failures.
+- **D with twice the steps on the same items:** D@u80 − DEV_RUN15 grpo@u40 +0.018 [−0.024, +0.060].
+- **Other skills at u80:** C 0.900, D 0.890. Length C 878, D 698.
+
+### Reading, final
+
+**Distillation's advantage over plain GRPO at the same schedule is not established.** It leads by
+about 3 points mid-training (u40–u60; item bootstrap above 0 at u60), but by u80 the lead is +1.6
+points with 2 of 4 seeds positive. The interval is wide (−5.5 to +8.6). Under strict scoring it
+reverses.
+
+DEV_RUN16's +3.7 at 40 × 32 (4/4 seeds) is consistent with this picture: distillation **speeds up**
+learning on these 640 items, but it is not shown to **raise the end point**. Both arms plateau at
+about 0.55–0.56, which points to the item supply, not the method, as the limit.
+
+FINDINGS #53 is to be read with this qualification.

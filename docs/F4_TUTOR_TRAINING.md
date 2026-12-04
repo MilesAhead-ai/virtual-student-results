@@ -263,7 +263,10 @@ comparison then confirmed the direction (FINDINGS #53). After 40 updates the dis
 - +3.7 points over GRPO (interval +1.0 to +6.4, all four repetitions positive);
 - +8.3 points over the placebo.
 
-This is still development evidence, and the gain is on boundaries.
+This is still development evidence, and the gain is on boundaries. A later control (FINDINGS #55)
+qualifies it. With twice the training steps on the same practice questions, plain GRPO nearly caught
+up: 0.546 vs 0.562, a difference that could be noise. Distillation clearly makes the student learn
+faster; whether it also lets it reach a higher level is not yet shown.
 
 **Not done yet:**
 - **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule
