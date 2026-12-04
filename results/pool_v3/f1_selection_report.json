@@ -1,0 +1,31 @@
+{
+ "counts": {
+  "generated": 4855,
+  "dropped_key_check": 39,
+  "dropped_twin_evaluation": 413
+ },
+ "selected": 4403,
+ "evaluation_items": 3000,
+ "per_skill_by_label": {
+  "boundaries": {
+   "1": 404,
+   "2": 411,
+   "3": 408,
+   "4": 406,
+   "5": 398
+  },
+  "transitions": {
+   "1": 473,
+   "2": 485,
+   "3": 478,
+   "4": 469,
+   "5": 471
+  }
+ },
+ "max_similarity_selected": 0.8799532055854797,
+ "embedding": [
+  "BAAI/bge-small-en-v1.5",
+  "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  0.88
+ ]
+}
