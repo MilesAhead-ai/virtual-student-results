@@ -14,9 +14,9 @@ speed, training needs fresh items. Owner decisions (2026-12-04):
 | 0. Smoke (5 items) | done 12-04: 5/5 verified, about $0.06 per item | `data/raw/pool_v3/F0smoke/` |
 | 1. Generate + verify | done 12-04: 4,855 generated in about 1.5 h, **$201**; 39 failed the key check | `data/raw/pool_v3/F1/` |
 | 2. Dedup vs evaluation sets, select | done 12-04: 413 twins of S/E1/E2/D dropped, **4,403 kept**: boundaries 2,027, transitions 2,376, about 400–485 per level. With the existing items: boundaries about 2,960, transitions about 3,080 | `results/pool_v3/f1_selection_report.json`, `scripts/select_focus_pool.py` |
-| 3. Panel: 8 Ollama models × 3 passes on GPU (Qwen vLLM servers stopped) | running since 12-04 07:27 UTC (`scripts/run_pool_v3_panel.sh` → `run_repeat_models.sh`, canaries, per-chunk restarts) | `data/raw/pool_v3/F1/eval_r{1,2,3}` |
-| 4. Calibrate (small-8 joint fit with the existing pool), import as pool v3 | pending | |
-| 5. Experiment: distillation vs plain GRPO with the larger pool | pending | |
+| 3. Panel: 8 Ollama models × 3 passes on GPU (Qwen vLLM servers stopped) | done 12-05 02:43 UTC (about 19 h). Three chunks failed their first attempt (24–74% unparseable) and were re-run clean; no failed chunks remain | `data/raw/pool_v3/F1/eval_r{1,2,3}` |
+| 4. Calibrate (small-8 joint fit with the existing pool), import as pool v3 | done 12-05: `pool-v3-small8`, all converged; old items r = 0.996 vs pool-v2-small8; 6 empty-choice items dropped (4,397 new) | `configs/pool_v3_small8.dev.yaml`, `data/processed/pool_v3_small8` |
+| 5. Experiment: distillation vs plain GRPO with the larger pool | running (DEV_RUN18) | `DEV_RUN18_POOL_V3.md` |
 
 ## Step 1: generation
 

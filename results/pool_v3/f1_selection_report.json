@@ -2,16 +2,17 @@
  "counts": {
   "generated": 4855,
   "dropped_key_check": 39,
-  "dropped_twin_evaluation": 413
+  "dropped_twin_evaluation": 413,
+  "dropped_empty_choice": 6
  },
- "selected": 4403,
+ "selected": 4397,
  "evaluation_items": 3000,
  "per_skill_by_label": {
   "boundaries": {
    "1": 404,
-   "2": 411,
+   "2": 407,
    "3": 408,
-   "4": 406,
+   "4": 404,
    "5": 398
   },
   "transitions": {
@@ -27,5 +28,13 @@
   "BAAI/bge-small-en-v1.5",
   "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
   0.88
+ ],
+ "dropped_empty_choice_ids": [
+  "GEN_CLAUDEOPUS55_boundaries_D2_R16_F1s2",
+  "GEN_CLAUDEOPUS55_boundaries_D2_R17_F1s2",
+  "GEN_CLAUDEOPUS55_boundaries_D2_R18_F1s2",
+  "GEN_CLAUDEOPUS55_boundaries_D2_R20_F1s2",
+  "GEN_CLAUDEOPUS55_boundaries_D4_R42_F1s1",
+  "GEN_CLAUDEOPUS55_boundaries_D4_R71_F1s3"
  ]
 }
