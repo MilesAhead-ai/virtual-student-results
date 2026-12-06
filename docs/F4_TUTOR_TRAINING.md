@@ -266,7 +266,10 @@ comparison then confirmed the direction (FINDINGS #53). After 40 updates the dis
 This is still development evidence, and the gain is on boundaries. A later control (FINDINGS #55)
 qualifies it. With twice the training steps on the same practice questions, plain GRPO nearly caught
 up: 0.546 vs 0.562, a difference that could be noise. Distillation clearly makes the student learn
-faster; whether it also lets it reach a higher level is not yet shown.
+faster; whether it also lets it reach a higher level is not yet shown. With a much larger pool of fresh
+practice questions (FINDINGS #56), the pattern held. Distillation led by 6 points after 20 updates, but
+plain GRPO caught up by 80 (+0.9, not significant), and both stopped at about 0.56–0.57. So distillation
+makes learning faster, but it does not raise the final level.
 
 **Not done yet:**
 - **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule

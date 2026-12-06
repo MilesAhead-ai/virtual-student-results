@@ -1,0 +1,22 @@
+DEV_RUN18: pool v3, 80 × 32, seeds [0, 1, 2, 3]; S boundaries + transitions without notes
+
+## means, lenient
+distill: u0 0.463  u20 0.535  u40 0.559  u60 0.566  u80 0.567
+grpo: u0 0.463  u20 0.475  u40 0.512  u60 0.543  u80 0.559
+
+## distill − grpo, lenient
+u20: +0.0602 [+0.0299, +0.0904] per seed [0.088, 0.056, 0.044, 0.053]  item bootstrap [+0.0336, +0.0859]
+u40: +0.0461 [-0.0203, +0.1125] per seed [0.106, 0.012, 0.041, 0.025]  item bootstrap [+0.0164, +0.0750]
+u60: +0.0234 [-0.0236, +0.0705] per seed [0.025, 0.028, -0.016, 0.056]  item bootstrap [-0.0070, +0.0555]
+u80: +0.0086 [-0.0771, +0.0943] per seed [0.062, -0.053, 0.044, -0.019]  item bootstrap [-0.0266, +0.0453]
+
+## secondary
+u80 strict distill − grpo: -0.0445 [-0.1125, +0.0235] per seed [0.006, -0.084, -0.025, -0.075]
+u80 boundaries: distill 0.383  grpo 0.358
+u80 transitions: distill 0.752  grpo 0.759
+other 8 skills: u0 0.870  u80 distill 0.903  grpo 0.882
+distill u80 − u40: +0.0086 [-0.0339, +0.0511] per seed [-0.031, 0.025, 0.019, 0.022]
+distill length u80: 868; strict unparseable u80 0.133
+grpo u80 − u40: +0.0461 [-0.0150, +0.1072] per seed [0.013, 0.091, 0.016, 0.066]
+grpo length u80: 633; strict unparseable u80 0.011
+reverse KL to teacher (distill): u1 0.323  u20 0.210  u40 0.183  u60 0.161  u80 0.173
