@@ -51,9 +51,9 @@ and not re-computed.
 2. **Done 2026-12-07: parser `answer-line-v3`.** It applies v2 to the final non-blank line after
    removing `*` and `_`, and is used everywhere through `evaluation.answer_parser`: reward, tutoring
    trigger, ability tracker and evaluation. On Qwen's u0 S answers, unparseable falls from 21.4% (v2) to
-   0.6%; v3 equals v2 wherever v2 parses. Old configs keep v2. **Running:** plain GRPO with v3 on seeds
-   0–3, 10 updates (`artifacts/qwen3_v3parser_check`), to see whether the bare-answer collapse
-   disappears.
+   0.6%; v3 equals v2 wherever v2 parses. Old configs keep v2. **Result (FINDINGS #60):** with v3, plain
+   GRPO's bare-answer share at u10 is 0.00–0.18, against 0.01–1.00 with v2. The collapse largely
+   disappears, with a residual early pull toward short answers.
 3. **Done 2026-12-07: real retries and a whole-word leak check.** From rewrite 2 on, the regeneration
    note carries the attempt number, so rewrites are fresh calls; rewrite 1 is unchanged, so cached
    calls stay valid. This applies to F4, F3 and hints. The verbatim-option leak check now matches whole
