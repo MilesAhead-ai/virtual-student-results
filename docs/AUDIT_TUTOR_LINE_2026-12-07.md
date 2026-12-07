@@ -48,10 +48,15 @@ and not re-computed.
 
 1. **Done 2026-12-07:** stopped the seed-1 DEV_RUN19 pilot, which used the flawed reward. Its dirs are in
    `artifacts/_failed_starts/qwen3_f4_pilot_s1_STOPPED_format_artifact/`. Tutor ledger $539.
-2. **Planned:** one answer parser that accepts bold answer lines, used for the reward, the tutoring
-   trigger, the ability tracker and evaluation. Then plain GRPO on seeds 0 and 2 for about 8 updates
-   (no API) to see whether the collapse disappears.
-3. **Planned:** real leak retries (the attempt number in the cache key) and a fix to the substring
-   check.
+2. **Done 2026-12-07: parser `answer-line-v3`.** It applies v2 to the final non-blank line after
+   removing `*` and `_`, and is used everywhere through `evaluation.answer_parser`: reward, tutoring
+   trigger, ability tracker and evaluation. On Qwen's u0 S answers, unparseable falls from 21.4% (v2) to
+   0.6%; v3 equals v2 wherever v2 parses. Old configs keep v2. **Running:** plain GRPO with v3 on seeds
+   0–3, 10 updates (`artifacts/qwen3_v3parser_check`), to see whether the bare-answer collapse
+   disappears.
+3. **Done 2026-12-07: real retries and a whole-word leak check.** From rewrite 2 on, the regeneration
+   note carries the attempt number, so rewrites are fresh calls; rewrite 1 is unchanged, so cached
+   calls stay valid. This applies to F4, F3 and hints. The verbatim-option leak check now matches whole
+   words only.
 4. **Then:** re-pilot DEV_RUN19 on a seed that does not collapse, with a placebo that does not hand over
    a wrong letter, and with a plain-GRPO control run under the new reward.
