@@ -1,0 +1,71 @@
+# DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
+
+**Status: pilot running since 2026-12-07.** Owner's choice after FINDINGS #56: test the tutor line's
+question under the defensible claim, **learning efficiency**. With a small training budget, does a
+student trained toward the F4-tutored model learn the focus skills faster than with controls?
+Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
+
+## Method
+
+- **On-policy context distillation** (DEV_RUN16), with the teacher's context changed from notes to the
+  **F4 tutor dialogue**.
+- **Where the dialogue comes from:** when the current student answers a presented item wrongly
+  (greedy), the F4 tutor (Claude Opus 5.5) holds its usual conversation with that student. It
+  diagnoses the student's reasoning, does not reveal the answer in turns 1–2, uses at most 6 turns,
+  and every protected turn is leak-checked by Sonnet 5.5.
+- **The teacher:** the frozen base model, given that conversation and then asked the question again in
+  the student's own answer format (`feedback.dialogue_only`, `teacher_reask: answer`). It scores each
+  token of the student's plain rollouts for that item.
+- Items answered correctly, and items whose dialogue failed, get plain GRPO only.
+- Code: `grpo.distill_source: tutor`, `grpo.distill_tutor_placebo`. No re-solve targets are made.
+
+**Smoke tests** (Qwen, seed 0):
+- **Cost and dialogues:** about $0.8–1.4 per update and about 10 minutes. 15–19 items are wrong per
+  update; 14 dialogues succeed, the rest fail leak retries.
+- **Reverse KL to the teacher is large:** 2.47 per token with the re-solve wording, 2.08 with the answer
+  format, against 0.3 with notes. It falls quickly with training (2.47 → 1.01 in 3 updates). The
+  coefficient λ therefore needs a pilot.
+
+## Pilot
+
+Seed 0, 10 updates, `teacher_reask: answer`, **λ 0.05** vs **λ 0.3**. Configs:
+`artifacts/qwen3_f4_pilot/configs/`.
+
+Criteria, fixed before the results:
+- **Stable:**
+  - S strict-unparseable at u10 not above u0's (21.4%);
+  - mean length 0.5–2× base (654), and never a bare-answer collapse (< 100 characters);
+  - other skills not more than 3 points below base (0.870).
+- **Choose:** among the stable λ, the one with higher focus accuracy at u10, without notes and lenient.
+  If they are within 0.02, take the smaller λ.
+- **If neither is stable,** stop and report.
+
+## Main comparison (planned, after the pilot)
+
+Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
+
+| arm | teacher's context |
+|---|---|
+| **F4** | the item's own F4 dialogue |
+| **placebo** | the item's own question and wrong answer, then the tutoring turns of another wrong same-skill item from the same update |
+| **F1** | the answer key: "the answer is X; explain why" (the F1 template) and the student's reply |
+
+References, not tested: DEV_RUN18 note-distillation and plain GRPO at u20. GRPO seed 0 collapsed
+(FINDINGS #57).
+
+**Primary:** S boundaries + transitions without any help at u20, lenient; **F4 − placebo** and
+**F4 − F1**, paired by seed, with a t-interval and an item bootstrap.
+
+**Secondary:**
+- u5, u10, u15;
+- strict scoring;
+- other skills;
+- length;
+- reverse KL;
+- dialogue success rate;
+- cost.
+
+**Reading:**
+- **F4 − placebo > 0:** the tutor's item-specific explanation, not just extra training toward a tutored
+  model, speeds learning.
+- **F4 − F1 > 0:** the explanation adds beyond knowing the answer.
