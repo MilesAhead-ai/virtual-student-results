@@ -40,6 +40,19 @@ Criteria, fixed before the results:
   If they are within 0.02, take the smaller λ.
 - **If neither is stable,** stop and report.
 
+### Pilot attempt 1: invalid (2026-12-07)
+
+λ 0.05 and λ 0.3 gave identical S results at u5 and u10, and their manifests had identical checkpoint
+hashes. With `grpo_feedback` and no SFT examples, the grpo settings were missing from the student's
+history hash. The two runs therefore shared cache keys, so each replayed the other's generations. They
+also shared a publish dir, which caused one failed attempt each ("No such file or directory"). The
+pilot was discarded and its dirs moved aside. The hash and the dir name were fixed (commit after this
+note), with a test. Earlier experiments are unaffected:
+- DEV_RUN16–18 used `grpo`, whose hash includes the grpo block;
+- in DEV_RUN12 every arm added different SFT examples to the history.
+
+Rerun with the same configs.
+
 ## Main comparison (planned, after the pilot)
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
