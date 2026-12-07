@@ -1,6 +1,6 @@
 # DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
 
-**Status: pilot failed its stability criterion (2026-12-07); stopped, as the pre-set rule requires. Owner to decide.** Owner's choice after FINDINGS #56: test the tutor line's
+**Status: paused 2026-12-07 after an external audit** (`AUDIT_TUTOR_LINE_2026-12-07.md`). The seed-1 pilot was stopped (owner): it used the strict parser that rejects bold answer lines. Fixes to the scoring and to the leak retries come first. Owner's choice after FINDINGS #56: test the tutor line's
 question under the defensible claim, **learning efficiency**. With a small training budget, does a
 student trained toward the F4-tutored model learn the focus skills faster than with controls?
 Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
