@@ -1,0 +1,35 @@
+DEV_RUN20: parser v3, pool v3, 40 × 32, seeds [0, 1, 2, 3]; S boundaries + transitions without notes
+
+## v3 (primary)
+distill: u0 0.466  u10 0.484  u20 0.545  u30 0.536  u40 0.548
+grpo: u0 0.466  u10 0.486  u20 0.508  u30 0.518  u40 0.544
+u10 distill − grpo: -0.0016 [-0.0417, +0.0385] per seed [0.019, -0.037, 0.013, 0.0]  item bootstrap [-0.0305, +0.0281] (320 items)
+u20 distill − grpo: +0.0367 [+0.0305, +0.0430] per seed [0.038, 0.041, 0.031, 0.038]  item bootstrap [+0.0055, +0.0695] (320 items)
+u30 distill − grpo: +0.0180 [-0.0373, +0.0732] per seed [0.066, -0.016, 0.019, 0.003]  item bootstrap [-0.0094, +0.0461] (320 items)
+u40 distill − grpo: +0.0047 [-0.0474, +0.0568] per seed [0.019, -0.044, 0.028, 0.016]  item bootstrap [-0.0234, +0.0320] (320 items)
+
+## lenient
+distill: u0 0.463  u10 0.488  u20 0.548  u30 0.538  u40 0.549
+grpo: u0 0.463  u10 0.485  u20 0.509  u30 0.518  u40 0.544
+u10 distill − grpo: +0.0031 [-0.0446, +0.0508] per seed [0.031, -0.037, 0.019, 0.0]  item bootstrap [-0.0258, +0.0328] (320 items)
+u20 distill − grpo: +0.0398 [+0.0324, +0.0473] per seed [0.037, 0.047, 0.037, 0.038]  item bootstrap [+0.0086, +0.0719] (320 items)
+u30 distill − grpo: +0.0203 [-0.0342, +0.0749] per seed [0.069, -0.009, 0.019, 0.003]  item bootstrap [-0.0070, +0.0484] (320 items)
+u40 distill − grpo: +0.0055 [-0.0442, +0.0551] per seed [0.019, -0.041, 0.028, 0.016]  item bootstrap [-0.0227, +0.0336] (320 items)
+
+## unseen S items only (not in the taxonomy sample), v3
+u20 distill − grpo: +0.0400 [+0.0213, +0.0587] per seed [0.052, 0.048, 0.032, 0.028]  item bootstrap [+0.0050, +0.0750] (250 items)
+u40 distill − grpo: +0.0100 [-0.0480, +0.0680] per seed [0.032, -0.044, 0.032, 0.02]  item bootstrap [-0.0210, +0.0410] (250 items)
+
+## bare-answer share (all S answers < 40 characters), per seed
+distill s0: u5 0.03  u10 0.37  u15 0.01  u20 0.00  u30 0.00  u40 0.01
+distill s1: u5 0.02  u10 0.09  u15 0.06  u20 0.00  u30 0.19  u40 0.02
+distill s2: u5 0.04  u10 0.20  u15 0.00  u20 0.00  u30 0.00  u40 0.00
+distill s3: u5 0.04  u10 0.33  u15 0.11  u20 0.35  u30 0.16  u40 0.30
+grpo s0: u5 0.37  u10 0.18  u15 0.85  u20 0.93  u30 0.00  u40 0.00
+grpo s1: u5 0.23  u10 0.13  u15 0.00  u20 0.00  u30 0.00  u40 0.00
+grpo s2: u5 0.12  u10 0.07  u15 0.14  u20 0.09  u30 0.01  u40 0.05
+grpo s3: u5 0.07  u10 0.00  u15 0.00  u20 0.00  u30 0.00  u40 0.00
+
+other 8 skills (v3): u0 0.894  u40 distill 0.902  grpo 0.890
+length u40: distill 860  grpo 893
+reverse KL (distill): u1 0.333  u10 0.268  u20 0.206  u30 0.193  u40 0.194

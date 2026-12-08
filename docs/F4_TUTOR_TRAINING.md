@@ -269,7 +269,10 @@ up: 0.546 vs 0.562, a difference that could be noise. Distillation clearly makes
 faster; whether it also lets it reach a higher level is not yet shown. With a much larger pool of fresh
 practice questions (FINDINGS #56), the pattern held. Distillation led by 6 points after 20 updates, but
 plain GRPO caught up by 80 (+0.9, not significant), and both stopped at about 0.56–0.57. So distillation
-makes learning faster, but it does not raise the final level.
+makes learning faster, but it does not raise the final level. An external audit (FINDINGS #59) found that
+the strict answer parser penalised bold answer lines, which had pushed plain GRPO into dropping its
+reasoning. With that fixed (FINDINGS #61), distillation still led by 3.7 points after 20 updates, with
+every repetition positive, and the two methods were level by 40 updates.
 
 **Not done yet:**
 - **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule
