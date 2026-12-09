@@ -122,6 +122,10 @@ bare. With `brief_reasoned` it writes 601 characters and is never bare; the stud
 Attempt 4 is attempt 3 with `teacher_reask: brief_reasoned` (seed 1, λ 0.05 vs 0.3, 10 updates).
 Configs: `artifacts/qwen3_f4_pilot_v4/configs/`. Criteria as in attempt 3.
 
+Incident: at 06:47 UTC an Xid 45 killed the GPU contexts of all four vLLM servers. Both pilot runs
+crashed at update 3 (rc 134), and the queues paused on `SERVER_UNHEALTHY`. The servers were restarted
+at 17:00, and the queues retried both runs from scratch at 17:03: a technical failure, re-run.
+
 ## Main comparison (planned, after the pilot)
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
