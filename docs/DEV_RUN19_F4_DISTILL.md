@@ -1,6 +1,6 @@
 # DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
 
-**Status: paused 2026-12-07 after an external audit** (`AUDIT_TUTOR_LINE_2026-12-07.md`). The seed-1 pilot was stopped (owner): it used the strict parser that rejects bold answer lines. Fixes to the scoring and to the leak retries come first. Owner's choice after FINDINGS #56: test the tutor line's
+**Status: re-pilot running since 2026-12-09** with the audit fixes (parser v3, real leak retries, whole-word leak check, letter-masked placebo). Owner's choice after FINDINGS #56: test the tutor line's
 question under the defensible claim, **learning efficiency**. With a small training budget, does a
 student trained toward the F4-tutored model learn the focus skills faster than with controls?
 Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
@@ -72,6 +72,26 @@ note, kept the student writing reasoning. The F4-dialogue teacher does not.
 
 Cost: $14 for both pilot attempts (tutor ledger $536).
 
+### Pilot attempt 3: after the audit fixes (2026-12-09)
+
+Same design (λ 0.05 vs 0.3, 10 updates, `teacher_reask: answer`), with these changes:
+- parser `answer-line-v3`;
+- leak retries are real rewrites, and the leak check matches whole words;
+- **seed 1**, on which plain GRPO did not collapse under v3 (DEV_RUN20).
+
+Configs: `artifacts/qwen3_f4_pilot_v3/configs/`.
+
+Criteria, fixed before the results (unchanged except the first):
+- **Stable:**
+  - unparseable under v3 at u10 ≤ 2%. The old "not above u0's" rule meant 0.6% under v3, too tight;
+  - no bare-answer collapse (S answers under 40 characters ≤ 20% at u5 and u10);
+  - length 0.5–2× base;
+  - other skills not more than 3 points below base.
+- **Choose:** the stable λ with higher focus accuracy at u10 (v3); if within 0.02, the smaller.
+- **If neither is stable,** stop and report.
+
+The reference is DEV_RUN20 GRPO seed 1: focus at u10 0.486 mean over seeds; bare 0.13 at u10.
+
 ## Main comparison (planned, after the pilot)
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
@@ -79,7 +99,7 @@ Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
 | arm | teacher's context |
 |---|---|
 | **F4** | the item's own F4 dialogue |
-| **placebo** | the item's own question and wrong answer, then the tutoring turns of another wrong same-skill item from the same update |
+| **placebo** | the item's own question and wrong answer, then the tutoring turns of another wrong same-skill item from the same update, with option letters masked ("[option]") |
 | **F1** | the answer key: "the answer is X; explain why" (the F1 template) and the student's reply |
 
 References, not tested: DEV_RUN18 note-distillation and plain GRPO at u20. GRPO seed 0 collapsed
