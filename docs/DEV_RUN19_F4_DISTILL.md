@@ -1,6 +1,6 @@
 # DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
 
-**Status: pilot attempt 4 passed with λ 0.05 (2026-12-09); main comparison awaits the owner's go-ahead.** Owner's choice after FINDINGS #56: test the tutor line's
+**Status: main comparison running since 2026-12-09 (owner-approved, about $170).** Owner's choice after FINDINGS #56: test the tutor line's
 question under the defensible claim, **learning efficiency**. With a small training budget, does a
 student trained toward the F4-tutored model learn the focus skills faster than with controls?
 Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
@@ -138,7 +138,24 @@ at 17:00, and the queues retried both runs from scratch at 17:03: a technical fa
 - **Cost:** $18 (tutor ledger $576).
 - **λ 0.05 is chosen.** It is the only stable λ.
 
-## Main comparison (planned, after the pilot)
+## Main comparison (running)
+
+**Settings:**
+- λ 0.05, `teacher_reask: brief_reasoned`, parser v3, pool v3;
+- 20 updates × 32 items, seeds 0–3, no weights saved;
+- arms f4, placebo (letters masked) and f1.
+
+Configs: `artifacts/qwen3_f4_dev/configs/`; preflight passed. Each seed's slot runs f4, then placebo,
+then f1.
+
+**Reference control:** DEV_RUN20's plain GRPO at u20 (same parser, pool, lr and schedule up to u20).
+Its seed 0 collapsed for a while around u15–u20 (#61), so it is reported with and without that seed.
+
+The analysis is as specified below:
+- primary: F4 − placebo and F4 − F1 at u20, v3 scoring, paired by seed;
+- secondary: lenient scoring, taxonomy-unseen S items, bare share, coverage, reverse KL, cost.
+
+### Design as planned
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
 
