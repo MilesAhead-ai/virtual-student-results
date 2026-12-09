@@ -1,0 +1,5 @@
+F4 teacher check: 14 wrong items with a dialogue at update 1 (seed 1)
+teacher re-ask 'answer': greedy chars median 130, share < 40 chars 0.50; samples median 9, share < 40 0.54; greedy correct 1.00
+teacher re-ask 'reasoned': greedy chars median 1298, share < 40 chars 0.00; samples median 1346, share < 40 0.00; greedy correct 0.93
+teacher re-ask 'brief_reasoned': greedy chars median 590, share < 40 chars 0.00; samples median 601, share < 40 0.00; greedy correct 0.93
+student plain answers (samples): median 759, share < 40 0.09

@@ -1,6 +1,6 @@
 # DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
 
-**Status: re-pilot (after the audit fixes) failed its stability criterion, 2026-12-09; stopped per rule. Owner to decide.** Owner's choice after FINDINGS #56: test the tutor line's
+**Status: mechanism of the collapse confirmed (FINDINGS #63); pilot attempt 4 with a brief-reasoned teacher re-ask running (owner-approved option 1, 2026-12-09).** Owner's choice after FINDINGS #56: test the tutor line's
 question under the defensible claim, **learning efficiency**. With a small training budget, does a
 student trained toward the F4-tutored model learn the focus skills faster than with controls?
 Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
@@ -113,6 +113,14 @@ answers under 40 characters.
 A likely mechanism, not yet checked: a teacher that has just been through a tutoring dialogue that
 worked out the answer re-answers tersely, and pulling the student toward it pulls the student toward
 bare answers.
+
+### Mechanism check (FINDINGS #63) and pilot attempt 4
+
+After a dialogue, the base teacher re-answers bare under the `answer` re-ask: median 9 characters, 54%
+bare. With `brief_reasoned` it writes 601 characters and is never bare; the student writes 759.
+
+Attempt 4 is attempt 3 with `teacher_reask: brief_reasoned` (seed 1, λ 0.05 vs 0.3, 10 updates).
+Configs: `artifacts/qwen3_f4_pilot_v4/configs/`. Criteria as in attempt 3.
 
 ## Main comparison (planned, after the pilot)
 
