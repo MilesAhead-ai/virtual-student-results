@@ -1,0 +1,67 @@
+{
+ "model": "ibm-granite/granite-3.3-2b-instruct",
+ "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+ "seconds": 304,
+ "items": 2506,
+ "seconds_per_item_batched": 0.121,
+ "splits": {
+  "d": {
+   "n": 200,
+   "accuracy": 0.405,
+   "accuracy_lenient": 0.415,
+   "strict_parse": 0.775,
+   "lenient_parse": 0.805,
+   "truncated": 0.0,
+   "median_tokens": 3,
+   "theta_on_panel_scale": -0.53,
+   "theta_sd": 0.16,
+   "spearman_difficulty_vs_correct": -0.27
+  },
+  "s": {
+   "n": 1600,
+   "accuracy": 0.399,
+   "accuracy_lenient": 0.426,
+   "strict_parse": 0.765,
+   "lenient_parse": 0.828,
+   "truncated": 0.0,
+   "median_tokens": 3,
+   "theta_on_panel_scale": -0.54,
+   "theta_sd": 0.06,
+   "spearman_difficulty_vs_correct": -0.249
+  },
+  "w": {
+   "n": 706,
+   "accuracy": 0.415,
+   "accuracy_lenient": 0.433,
+   "strict_parse": 0.856,
+   "lenient_parse": 0.882,
+   "truncated": 0.0,
+   "median_tokens": 3,
+   "theta_on_panel_scale": -0.64,
+   "theta_sd": 0.08,
+   "spearman_difficulty_vs_correct": -0.267
+  }
+ },
+ "all": {
+  "n": 2506,
+  "accuracy": 0.404,
+  "accuracy_lenient": 0.427,
+  "strict_parse": 0.791,
+  "lenient_parse": 0.841,
+  "truncated": 0.0,
+  "median_tokens": 3,
+  "theta_on_panel_scale": -0.57,
+  "theta_sd": 0.04,
+  "spearman_difficulty_vs_correct": -0.256
+ },
+ "panel_mean_theta": {
+  "deepseek-r1:8b": 2.26,
+  "gemma2:2b": 0.24,
+  "llama3.1:8b": 0.91,
+  "llama3.2:3b": 0.08,
+  "phi3:3.8b": 0.21,
+  "qwen2:7b": 0.57,
+  "qwen3:14b": 2.81,
+  "qwen3:8b": 2.52
+ }
+}
