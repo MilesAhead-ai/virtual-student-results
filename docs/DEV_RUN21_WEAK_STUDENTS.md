@@ -1,6 +1,6 @@
 # DEV_RUN21: PanelProbe vs random with weaker students (development)
 
-**Status: running since 2026-12-10.** The 2-update smoke runs worked end to end:
+**Status: complete 2026-12-10** (16/16 runs, 0 failures). Falcon3 valid; Granite inconclusive (training instability). The 2-update smoke runs worked end to end:
 - Granite: D unparseable 12% → 0.5%, accuracy 0.47 → 0.53;
 - Falcon3: unparseable 30% → 26%.
 
@@ -60,3 +60,41 @@ characters). Training is answer selection, not written reasoning.
 - **About the same or smaller:** the weaker students do not show a larger PanelProbe gain.
 
 Both students together guard against a result that is particular to one model.
+
+## Results (`results/weak_students/analysis_stdout.txt`, `scripts/analyze_weak_students.py`)
+
+### Falcon3-3B: valid
+
+S, v3, mean of 4 seeds. Unparseable at u40 is 0.0% in both arms (28.6% at u0).
+
+| update | R | PP16 | PP16 − R (t, 3 df) | per seed |
+|---|---|---|---|---|
+| 10 | 0.614 | 0.627 | **+0.013 [+0.004, +0.023]** | +0.009, +0.010, +0.022, +0.011 |
+| 20 | 0.648 | 0.684 | +0.036 [−0.010, +0.082] | +0.039, +0.018, +0.076, +0.011 |
+| 30 | 0.664 | 0.696 | +0.031 [−0.083, +0.146] | −0.048, +0.029, +0.126, +0.018 |
+| **40** | **0.687** | **0.716** | **+0.029 [−0.023, +0.080]**, 4/4 positive | +0.006, +0.008, +0.075, +0.027 |
+
+- **Item bootstrap at u40:** [+0.016, +0.042].
+- **Mid-band skills** (7, start 0.4–0.8 in the screen): **+0.038** [−0.024, +0.100], item bootstrap
+  [+0.025, +0.050]. The other 3 skills: +0.008.
+- **Per skill at u40:**
+  - text_structure +0.086, cross_text +0.061, form_structure +0.047;
+  - central_ideas +0.042, inferences +0.041, command_of_evidence +0.027, rhetorical_synthesis +0.022;
+  - transitions +0.009, words_in_context −0.012, boundaries −0.033.
+- **Learning is large in both arms:** 0.42 → 0.69–0.72, partly format (unparseable 29% → 0%).
+
+**Reading:** PP16's advantage for the weaker Falcon3 is about twice OLMo's: +2.9 vs +1.5 on S at u40
+(DC). It is concentrated on the mid-band skills. This fits the student–difficulty-match explanation,
+but on 4 seeds the t-interval includes 0, so it is suggestive, not established.
+
+### Granite-3.3-2B: inconclusive
+
+- **R seeds 0 and 3 broke format at u40.** One wrote an explanation after the answer line, the other a
+  bare "A". Accuracy fell to 0.03 and 0.00 (unparseable 0.96 and 1.00), so the u40 comparison is
+  invalid (+0.232, meaningless).
+- **Even stable seeds swing by up to 0.2 between checkpoints** (e.g. PP s3: 0.61 → 0.41 → 0.62;
+  PP s1: 0.68 → 0.46).
+- Before the collapses, PP16 − R was −0.09 at u10, −0.10 at u20 and −0.04 at u30, all n.s.
+
+The LoRA lr of 2e-4, copied from OLMo-3-7B, is probably too high for this 2B model. A Granite result
+needs an lr check first.
