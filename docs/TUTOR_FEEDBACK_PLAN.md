@@ -17,6 +17,7 @@ GRPO barely moves them; their groups are often all-wrong).
 | C5. Full fine-tuning (DEV_RUN14) | done 11-25: **no internalisation** with all weights trainable (FINDINGS #49) | `DEV_RUN14_FULL_FT.md` |
 | C6. Qwen3-8B, full fine-tuning (DEV_RUN15) | done 11-29: **no internalisation** (FINDINGS #51) |  `DEV_RUN15_QWEN_FULL_FT.md` |
 | C7. On-policy context distillation (DEV_RUN16) | done 12-01: **first gain without the note**: +3.7 over GRPO, +8.3 over placebo (FINDINGS #53) | `DEV_RUN16_CONTEXT_DISTILL.md` |
+| C8. F4-dialogue distillation (DEV_RUN19, after the audit fixes) | done 12-10: F4 not better than the answer key (F4 − F1 −3.0 at u20); slightly better than placebo (+2.2, n.s.) (FINDINGS #65) | `DEV_RUN19_F4_DISTILL.md` |
 | D. Confirmatory | not warranted: no training design beat GRPO in development (#33–#51); the test-time notebook was confirmed instead (CONFIRMATORY_NB) | — |
 
 ## 1. What changes compared with confirmatory v1

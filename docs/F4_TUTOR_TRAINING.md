@@ -274,6 +274,15 @@ the strict answer parser penalised bold answer lines, which had pushed plain GRP
 reasoning. With that fixed (FINDINGS #61), distillation still led by 3.7 points after 20 updates, with
 every repetition positive, and the two methods were level by 40 updates.
 
+**The F4 test itself (FINDINGS #65).** The same method was used with the F4 tutor's dialogue as the help,
+after a fix: the teacher is asked to write brief reasoning, because after a dialogue it otherwise answered
+bare. It was compared with two controls: a placebo (another question's dialogue, letters masked) and the
+answer key alone (F1). After 20 updates the F4-trained student scored 0.498. The placebo scored 0.476, and
+**the answer key alone 0.527**. So the tutor's explanation helped a little compared with an unrelated
+conversation, but **less than simply knowing the answer**, and no more than plain GRPO (0.508). Only the
+short rule note clearly sped learning (0.545). On this student and these skills, the AI tutor's dialogue
+is not a more effective training signal than the answer key.
+
 **Not done yet:**
 - **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule
   before answering. A "state the type and rule first, then answer" format is planned.

@@ -1,6 +1,6 @@
 # DEV_RUN19: does the F4 tutor's explanation make the student learn faster? (development)
 
-**Status: main comparison running since 2026-12-09 (owner-approved, about $170).** Owner's choice after FINDINGS #56: test the tutor line's
+**Status: complete 2026-12-10** (12/12 runs, 0 failures; tutor ledger $576 → about $745). Owner's choice after FINDINGS #56: test the tutor line's
 question under the defensible claim, **learning efficiency**. With a small training budget, does a
 student trained toward the F4-tutored model learn the focus skills faster than with controls?
 Budget approved: about $200–260 of API (tutor ledger $517 → about $780 of $1,000).
@@ -154,6 +154,53 @@ Its seed 0 collapsed for a while around u15–u20 (#61), so it is reported with 
 The analysis is as specified below:
 - primary: F4 − placebo and F4 − F1 at u20, v3 scoring, paired by seed;
 - secondary: lenient scoring, taxonomy-unseen S items, bare share, coverage, reverse KL, cost.
+
+### Results (`results/qwen3_f4_dev/analysis_stdout.txt`, `scripts/analyze_f4_dev.py`)
+
+S boundaries + transitions without any help, v3, mean of 4 seeds. Base 0.466.
+
+| arm | u5 | u10 | u15 | **u20** |
+|---|---|---|---|---|
+| **F4** (own dialogue) | 0.463 | 0.467 | 0.481 | **0.498** |
+| placebo (another item's dialogue, letters masked) | 0.457 | 0.463 | 0.453 | 0.476 |
+| **F1** (answer key + student's explanation) | 0.478 | 0.486 | 0.512 | **0.527** |
+| reference: plain GRPO (DEV_RUN20) | 0.469 | 0.486 | 0.492 | 0.508 |
+| reference: note distillation (DEV_RUN20) | 0.494 | 0.484 | 0.498 | 0.545 |
+
+**Primary (u20):**
+
+| contrast | mean | t-interval (3 df) | item bootstrap | per seed |
+|---|---|---|---|---|
+| **F4 − placebo** | +0.022 | [−0.012, +0.055] | [−0.009, +0.053] | +0.009, +0.009, +0.053, +0.016 |
+| **F4 − F1** | **−0.030** | [−0.061, +0.001] | **[−0.058, −0.002]** | −0.047, −0.041, −0.003, −0.028 |
+
+**Secondary:**
+- **F4 − placebo:** u15 +0.028 [+0.004, +0.053]; lenient u20 +0.020; on taxonomy-unseen items +0.018.
+- **F4 − F1:** lenient u20 −0.037 [−0.063, −0.010].
+- **References:** F4 − plain GRPO −0.010 [−0.029, +0.009] (−0.006 without GRPO's collapsed seed 0); F4 − note
+  distillation −0.047 [−0.072, −0.022].
+- **Stability:** no bare answers in any F4, placebo or F1 run. Other skills 0.893–0.904.
+- **Dialogue coverage:** F4 0.92–0.94, placebo 0.91–0.93, F1 1.00.
+- **Reverse KL to the teacher, first → last update:** F4 about 2.1 → 0.95, placebo 1.7 → 0.77, F1
+  2.1 → 0.48.
+
+### Reading
+
+- **The F4 tutor's explanation did not speed learning beyond what the answer key alone gives.**
+  Distilling toward an F1 teacher, which saw only the key and its own explanation of why it is right,
+  is **3 points ahead of distilling toward the F4-tutored teacher** at u20. The item bootstrap is below 0;
+  the t-interval just reaches 0; 3 of 4 seeds are clearly negative.
+- **The F4 content helps a little relative to an unrelated dialogue.** F4 − placebo is +2.2 at u20
+  (n.s.; 4/4 seeds positive) and +2.8 at u15 (interval above 0). So the explanation's content matters,
+  but less than simply knowing the answer.
+- **Against the references, F4 is not faster than plain GRPO** (−1.0). Note distillation (+4.7 over F4)
+  remains the only teacher that clearly speeds learning.
+- **A plausible reason (not tested):** the F4 teacher's context is a long multi-turn dialogue, and its
+  distribution over the student's tokens stays further away (KL about 0.95 vs 0.48 for F1). The F1
+  teacher's context is short and states the answer, so its per-token signal is sharper.
+
+So on this student and these skills, the AI tutor's Socratic dialogue is **not** a more effective
+training signal than the answer key, or than a short general rule note.
 
 ### Design as planned
 
