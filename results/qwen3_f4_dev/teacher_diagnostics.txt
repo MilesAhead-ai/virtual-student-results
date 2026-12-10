@@ -1,0 +1,6 @@
+Teacher diagnostics, DEV_RUN19 update 1, seeds [0, 1, 2, 3], 4 student samples per wrong item
+f4       items  60  per-token gap -1.701  separation (correct − wrong, whole answer) +3.31 nats (n 19)  answer line only +1.22  teacher greedy accuracy 0.98
+f4_key   items  60  per-token gap -1.927  separation (correct − wrong, whole answer) +13.20 nats (n 19)  answer line only +3.25  teacher greedy accuracy 1.00
+f1       items  60  per-token gap -1.737  separation (correct − wrong, whole answer) +16.83 nats (n 19)  answer line only +3.07  teacher greedy accuracy 1.00
+placebo  items  60  per-token gap -1.370  separation (correct − wrong, whole answer) -6.85 nats (n 19)  answer line only -1.88  teacher greedy accuracy 0.32
+note     items  60  per-token gap -0.325  separation (correct − wrong, whole answer) +2.42 nats (n 19)  answer line only -0.24  teacher greedy accuracy 0.48
