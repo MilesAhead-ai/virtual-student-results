@@ -21,23 +21,23 @@ PRIMARY u40 PP16 − R (S, v3): +0.2322 [-0.4282, +0.8926] per seed [0.533, -0.1
     boundaries                   start 0.219  R u40 0.147  PP16 u40 0.261  PP16 − R +0.114
     form_structure_sense         start 0.244  R u40 0.178  PP16 u40 0.295  PP16 − R +0.117
 
-### falcon3b (seeds [0, 1, 2, 3]); mid-band skills from the screen: ['central_ideas', 'command_of_evidence_textual', 'cross_text_connections', 'inferences', 'rhetorical_synthesis', 'text_structure', 'words_in_context']
-r  S (v3): u0 0.422  u10 0.614  u20 0.648  u30 0.664  u40 0.687 | unparseable u0 0.286 u40 0.000
-pp S (v3): u0 0.422  u10 0.627  u20 0.684  u30 0.696  u40 0.716 | unparseable u0 0.286 u40 0.000
-PRIMARY u40 PP16 − R (S, v3): +0.0289 [-0.0225, +0.0803] per seed [0.006, 0.008, 0.075, 0.027]  item bootstrap [+0.0163, +0.0417]
-  u10 PP16 − R: +0.0130 [+0.0035, +0.0225] per seed [0.009, 0.01, 0.022, 0.011]
-  u20 PP16 − R: +0.0359 [-0.0104, +0.0823] per seed [0.039, 0.018, 0.076, 0.011]
-  u30 PP16 − R: +0.0313 [-0.0832, +0.1457] per seed [-0.048, 0.029, 0.126, 0.018]
-  u40 lenient PP16 − R: +0.0291 [-0.0221, +0.0802] per seed [0.006, 0.008, 0.075, 0.027]
-  u40 mid-band skills PP16 − R: +0.0379 [-0.0241, +0.1000] per seed [0.01, 0.021, 0.096, 0.026]  item bootstrap [+0.0252, +0.0504]
-  u40 other skills PP16 − R: +0.0078 [-0.0334, +0.0490] per seed [-0.004, -0.023, 0.027, 0.031]
-    cross_text_connections       start 0.350  R u40 0.848  PP16 u40 0.909  PP16 − R +0.061
-    text_structure               start 0.525  R u40 0.856  PP16 u40 0.942  PP16 − R +0.086
-    words_in_context             start 0.275  R u40 0.705  PP16 u40 0.692  PP16 − R -0.012
-    rhetorical_synthesis         start 0.694  R u40 0.917  PP16 u40 0.939  PP16 − R +0.022
-    transitions                  start 0.138  R u40 0.394  PP16 u40 0.403  PP16 − R +0.009
-    central_ideas                start 0.731  R u40 0.922  PP16 u40 0.964  PP16 − R +0.042
-    command_of_evidence_textual  start 0.575  R u40 0.792  PP16 u40 0.819  PP16 − R +0.027
-    inferences                   start 0.444  R u40 0.856  PP16 u40 0.897  PP16 − R +0.041
-    boundaries                   start 0.275  R u40 0.287  PP16 u40 0.255  PP16 − R -0.033
-    form_structure_sense         start 0.212  R u40 0.289  PP16 u40 0.336  PP16 − R +0.047
+### falcon3b (seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]); mid-band skills from the screen: ['central_ideas', 'command_of_evidence_textual', 'cross_text_connections', 'inferences', 'rhetorical_synthesis', 'text_structure', 'words_in_context']
+r  S (v3): u0 0.422  u10 0.607  u20 0.644  u30 0.672  u40 0.692 | unparseable u0 0.286 u40 0.002
+pp S (v3): u0 0.422  u10 0.625  u20 0.687  u30 0.699  u40 0.700 | unparseable u0 0.286 u40 0.000
+PRIMARY u40 PP16 − R (S, v3): +0.0075 [-0.0205, +0.0355] per seed [0.006, 0.008, 0.075, 0.027, 0.011, -0.076, 0.05, -0.031, 0.039, 0.0, 0.039, -0.056]  item bootstrap [-0.0005, +0.0156]
+  u10 PP16 − R: +0.0181 [+0.0018, +0.0344] per seed [0.009, 0.01, 0.022, 0.011, 0.021, 0.034, 0.086, 0.033, -0.011, 0.005, 0.006, -0.009]
+  u20 PP16 − R: +0.0421 [+0.0291, +0.0551] per seed [0.039, 0.018, 0.076, 0.011, 0.044, 0.042, 0.078, 0.027, 0.054, 0.029, 0.048, 0.039]
+  u30 PP16 − R: +0.0271 [-0.0045, +0.0586] per seed [-0.048, 0.029, 0.126, 0.018, 0.046, -0.009, 0.061, -0.012, 0.084, -0.001, 0.053, -0.023]
+  u40 lenient PP16 − R: +0.0060 [-0.0223, +0.0344] per seed [0.006, 0.008, 0.075, 0.027, 0.011, -0.076, 0.05, -0.031, 0.039, -0.018, 0.039, -0.056]
+  u40 mid-band skills PP16 − R: +0.0080 [-0.0257, +0.0416] per seed [0.01, 0.021, 0.096, 0.026, 0.019, -0.095, 0.049, -0.035, 0.046, 0.003, 0.029, -0.073]  item bootstrap [+0.0001, +0.0157]
+  u40 other skills PP16 − R: +0.0064 [-0.0133, +0.0261] per seed [-0.004, -0.023, 0.027, 0.031, -0.008, -0.033, 0.052, -0.023, 0.021, -0.006, 0.06, -0.017]
+    cross_text_connections       start 0.350  R u40 0.861  PP16 u40 0.874  PP16 − R +0.014
+    text_structure               start 0.525  R u40 0.881  PP16 u40 0.909  PP16 − R +0.028
+    words_in_context             start 0.275  R u40 0.704  PP16 u40 0.680  PP16 − R -0.024
+    rhetorical_synthesis         start 0.694  R u40 0.903  PP16 u40 0.923  PP16 − R +0.020
+    transitions                  start 0.138  R u40 0.395  PP16 u40 0.416  PP16 − R +0.021
+    central_ideas                start 0.731  R u40 0.934  PP16 u40 0.942  PP16 − R +0.007
+    command_of_evidence_textual  start 0.575  R u40 0.805  PP16 u40 0.830  PP16 − R +0.025
+    inferences                   start 0.444  R u40 0.864  PP16 u40 0.851  PP16 − R -0.014
+    boundaries                   start 0.275  R u40 0.290  PP16 u40 0.257  PP16 − R -0.033
+    form_structure_sense         start 0.212  R u40 0.286  PP16 u40 0.317  PP16 − R +0.031

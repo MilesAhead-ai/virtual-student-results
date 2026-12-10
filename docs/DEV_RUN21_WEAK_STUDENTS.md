@@ -1,6 +1,6 @@
 # DEV_RUN21: PanelProbe vs random with weaker students (development)
 
-**Status:** first round complete 2026-12-10. Falcon3 valid, Granite inconclusive. **Follow-up running (owner, 2026-12-10): A, Falcon3 seeds 4–11; B, a Granite lr check.** The 2-update smoke runs worked end to end:
+**Status: complete 2026-12-10.** Falcon3 with 12 seeds: early PP advantage clear, end point not. Granite dropped by its lr-check rule. The disk filled once during the follow-up, so 17 runs failed and were re-run. The 2-update smoke runs worked end to end:
 - Granite: D unparseable 12% → 0.5%, accuracy 0.47 → 0.53;
 - Falcon3: unparseable 30% → 26%.
 
@@ -113,3 +113,43 @@ Criteria, fixed now:
 - **Choose** the largest stable lr. Then re-run R vs PP16 with Granite at that lr, seeds 0–3, with
   the same analysis.
 - **If neither is stable,** Granite is dropped as a student.
+
+## Follow-up results
+
+### A. Falcon3, 12 seeds (0–11)
+
+S, v3. R 0.422 → 0.607 / 0.644 / 0.672 / **0.692**; PP16 0.422 → 0.625 / 0.687 / 0.699 / **0.700**
+(u10 / u20 / u30 / u40).
+
+| update | PP16 − R (t, 11 df) | seeds positive |
+|---|---|---|
+| 10 | +0.018 [+0.002, +0.034] | 9/12 |
+| **20** | **+0.042 [+0.029, +0.055]** | **12/12** |
+| 30 | +0.027 [−0.005, +0.059] | 7/12 |
+| **40** | **+0.008 [−0.021, +0.036]** (item bootstrap [−0.001, +0.016]) | 8/12 |
+
+On the mid-band skills at u40 the gap is +0.008, against +0.006 on the others.
+
+**Reading.** The first 4 seeds overstated the u40 gap (+0.029). With 12 seeds, the weaker student shows
+**a large and very consistent early advantage** (+4.2 points at u20, every seed positive), which fades by
+u40 as both arms approach the same level. That is the same speed-not-end-point pattern as
+distillation (#61). OLMo's PP advantage also peaked around u40 and faded later (#20). Falcon3 learns
+faster, so its peak comes earlier. The mid-band concentration seen in the first 4 seeds does not
+replicate at u40.
+
+### B. Granite lr check
+
+R arm, seeds 0 and 3; criterion: unparseable ≤ 5% at every checkpoint from u5 on, and no drop larger
+than 0.15. (u0 is the untrained model and is excluded; its 11% unparseable is not training
+instability.)
+
+| lr | seed | S accuracy u0 → u40 (every 5) | max unparseable u5–u40 | max drop | stable? |
+|---|---|---|---|---|---|
+| 5e-5 | 0 | 0.45 0.58 0.58 0.63 0.61 0.63 0.65 0.67 0.68 | **7.6% (u10)** | 0.03 | no (narrowly) |
+| 5e-5 | 3 | 0.45 0.60 0.56 0.61 0.64 0.66 0.66 0.68 0.68 | 0.3% | 0.04 | yes |
+| 1e-4 | 0 | 0.45 0.61 0.61 0.60 0.63 0.41 0.53 0.56 0.60 | 25.3% (u25) | 0.22 | no |
+| 1e-4 | 3 | 0.45 0.63 0.60 0.64 0.67 0.64 0.63 0.66 0.67 | 0.0% | 0.03 | yes |
+
+**Neither lr is stable on both seeds, so by the pre-set rule Granite is dropped.** 5e-5 missed only
+narrowly: one checkpoint at 7.6%, which recovered with no accuracy drop. A lower lr (e.g. 2e-5) would be
+a new check, not a relaxation of this one.
