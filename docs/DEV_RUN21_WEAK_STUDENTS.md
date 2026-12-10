@@ -1,7 +1,12 @@
 # DEV_RUN21: PanelProbe vs random with weaker students (development)
 
-**Status: configs ready, preflight passed (2026-12-09).** Runs start after DEV_RUN19's main comparison
-frees the GPUs, preceded by a 2-update smoke run per student. Owner's request: try a weaker student, and
+**Status: running since 2026-12-10.** The 2-update smoke runs worked end to end:
+- Granite: D unparseable 12% → 0.5%, accuracy 0.47 → 0.53;
+- Falcon3: unparseable 30% → 26%.
+
+Early training includes format learning, the same in both arms; lenient scoring is reported alongside.
+The servers are LoRA vLLM: Granite on GPUs 0/2 (8130/8131), Falcon3 on GPUs 4/6 (8132/8133).
+Trainers run two per GPU, Granite on GPUs 1/3 and Falcon3 on 5/7. Owner's request: try a weaker student, and
 run both Granite and Falcon3.
 
 ## Why
