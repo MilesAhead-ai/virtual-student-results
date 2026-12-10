@@ -202,6 +202,23 @@ S boundaries + transitions without any help, v3, mean of 4 seeds. Base 0.466.
 So on this student and these skills, the AI tutor's Socratic dialogue is **not** a more effective
 training signal than the answer key, or than a short general rule note.
 
+### Follow-up: F4 + key (owner-approved 2026-12-11, about $70)
+
+Motivated by the teacher diagnostics (FINDINGS #68). The F4 dialogue alone separates correct from wrong
+student answers weakly (+3.3 nats against +16.8 for F1); stating the key restores it (+13.2).
+
+The new arm `f4key` is the F4 arm plus `feedback.teacher_reveal_key: true`: "The correct answer is X."
+before the brief-reasoned re-ask. The setting is in the student's history hash. Seeds 0–3, 20 updates.
+Configs: `artifacts/qwen3_f4key_dev/configs/`.
+
+Analysis, fixed before the results:
+- **Primary:** u20 F4 + key − F1 (v3), paired by seed. F1 and F4 come from the main comparison.
+- **Secondary:** F4 + key − F4; u10/u15; lenient scoring.
+- **Reading:**
+  - **F4 + key > F1:** the dialogue adds value beyond the answer, which is the tutor line's claim.
+  - **≈ F1:** the value is the answer itself.
+  - **< F1:** the dialogue dilutes the answer's signal.
+
 ### Design as planned
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:
