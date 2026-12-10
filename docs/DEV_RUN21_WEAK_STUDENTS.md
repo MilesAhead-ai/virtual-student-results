@@ -1,6 +1,6 @@
 # DEV_RUN21: PanelProbe vs random with weaker students (development)
 
-**Status: complete 2026-12-10** (16/16 runs, 0 failures). Falcon3 valid; Granite inconclusive (training instability). The 2-update smoke runs worked end to end:
+**Status:** first round complete 2026-12-10. Falcon3 valid, Granite inconclusive. **Follow-up running (owner, 2026-12-10): A, Falcon3 seeds 4–11; B, a Granite lr check.** The 2-update smoke runs worked end to end:
 - Granite: D unparseable 12% → 0.5%, accuracy 0.47 → 0.53;
 - Falcon3: unparseable 30% → 26%.
 
@@ -98,3 +98,18 @@ but on 4 seeds the t-interval includes 0, so it is suggestive, not established.
 
 The LoRA lr of 2e-4, copied from OLMo-3-7B, is probably too high for this 2B model. A Granite result
 needs an lr check first.
+
+## Follow-up (owner-approved 2026-12-10)
+
+**A. Falcon3, seeds 4–11 (8 more per arm, 12 in all).** Same configs. The analysis repeats the
+primary and secondary contrasts on all 12 seeds.
+
+**B. Granite lr check, then a re-run.** R arm, seeds 0 and 3 (the two that collapsed at 2e-4),
+lr 5e-5 and 1e-4, 40 updates. Configs: `artifacts/granite2b_lr/configs/`.
+
+Criteria, fixed now:
+- **Stable:** at every checkpoint (every 5 updates), unparseable ≤ 5%, and no drop in S accuracy
+  larger than 0.15 between consecutive checkpoints.
+- **Choose** the largest stable lr. Then re-run R vs PP16 with Granite at that lr, seeds 0–3, with
+  the same analysis.
+- **If neither is stable,** Granite is dropped as a student.
