@@ -153,3 +153,31 @@ instability.)
 **Neither lr is stable on both seeds, so by the pre-set rule Granite is dropped.** 5e-5 missed only
 narrowly: one checkpoint at 7.6%, which recovered with no accuracy drop. A lower lr (e.g. 2e-5) would be
 a new check, not a relaxation of this one.
+
+## Follow-up C: Falcon3 with the single-model difficulty (PJ), owner-approved 2026-12-11
+
+Question: with the weaker student, where PP16 − R is large early (+0.042 at u20, 12/12), does panel
+calibration beat one strong model's rating? On OLMo the head-to-head was +0.010 n.s. (DEV_RUN11), and
+the confirmatory DC H1 was not supported.
+
+- **Arm PJ.** PP16 unchanged except the difficulty: Claude Opus 5.5's rating (`rate_difficulty_llm.py`,
+  prompt `difficulty-rating-v1`). It is quantile-mapped within each skill onto the pool-v3-small8 panel
+  b of P + P+ (`build_rating_calibration.py`, calibration `pool-v3-opus55q`, data root `pool_v3_opus`).
+  The distribution is exactly the panel's; only the order differs.
+  - 4,479 pool v3 training items had no rating. They were rated now, about $17, rating ledger.
+  - Refused items get the skill median.
+- **Seeds and settings.** Seeds 0–11, the same as R and PP16. The 40 × 32 settings are unchanged.
+  Configs: `artifacts/falcon3b_grpo_pool_v3_pj/configs/`.
+- **Analysis, fixed before the runs** (`scripts/analyze_weak_students.py`, S, v3, paired by seed, t 11 df,
+  plus item bootstrap):
+  - **Primary:** PP16 − PJ at u20. u20 is chosen because the R comparison peaked there (#67); this choice
+    is stated, so the result is development evidence.
+  - **Secondary:**
+    - PP16 − PJ at u10, u30 and u40;
+    - PJ − R at each checkpoint;
+    - panel b of chosen items by quarter.
+- **Reading:**
+  - **PP16 − PJ > 0 (CI excludes 0):** the panel beats a single strong model's judgement for this
+    student. That would be a pre-registration candidate.
+  - **≈ 0, with PJ − R > 0:** the strong model's ordering is enough; the panel's value is not shown.
+  - **PJ ≈ R:** the single model's ordering does not help.
