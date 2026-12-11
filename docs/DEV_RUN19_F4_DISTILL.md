@@ -219,6 +219,24 @@ Analysis, fixed before the results:
   - **≈ F1:** the value is the answer itself.
   - **< F1:** the dialogue dilutes the answer's signal.
 
+#### F4 + key results (2026-12-11; `scripts/analyze_f4_dev.py`, valid, distinct checkpoint hashes)
+
+| arm (focus, v3, no help) | u0 | u10 | u15 | u20 |
+|---|---|---|---|---|
+| F4 + key | 0.466 | 0.469 | 0.489 | **0.509** |
+| F1 (key) | 0.466 | 0.486 | 0.512 | **0.527** |
+| F4 | 0.466 | 0.467 | 0.481 | 0.498 |
+| plain GRPO (DEV_RUN20) | 0.466 | 0.486 | 0.492 | 0.508 |
+
+- **Primary, u20 F4 + key − F1: −0.019** [−0.069, +0.032], per seed −0.034 / −0.053 / +0.019 / −0.006; item bootstrap [−0.047, +0.011].
+- **Secondary:**
+  - u20 F4 + key − F4: +0.011 [−0.015, +0.037].
+  - u10 −0.017, u15 −0.023, lenient −0.023 (all n.s.).
+  - Other skills 0.893.
+  - No bare answers; dialogue coverage 0.89–0.93.
+  - Reverse KL at the last update is 1.0–1.3 (F1 0.48).
+- **Reading (pre-set): ≈ F1.** Stating the key makes the F4 arm about as good as the key alone, not better. The tutor's dialogue adds nothing measurable on top of the answer. The point estimate is below F1, and 4 seeds cannot tell "equal" from "slightly worse". The strong offline separation (#68) was not enough to reach F1's learning. FINDINGS #69.
+
 ### Design as planned
 
 Twenty updates × 32 items, pool v3, seeds 0–3, at the chosen λ. Arms:

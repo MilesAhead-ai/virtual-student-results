@@ -283,6 +283,13 @@ conversation, but **less than simply knowing the answer**, and no more than plai
 short rule note clearly sped learning (0.545). On this student and these skills, the AI tutor's dialogue
 is not a more effective training signal than the answer key.
 
+**Why, and the key-added test (FINDINGS #68, #69).** Offline checks showed that the dialogue alone barely
+tells the trainer which of the student's answers are right: it rewards right and wrong answers almost
+equally. The answer key does tell it. So we repeated the F4 arm with one change: the teacher was also told
+the correct answer. After 20 updates this student scored 0.509, against 0.527 for the key alone. Adding
+the tutor's explanation to the answer therefore gave **no extra learning** (−1.9 points, within noise).
+On this evidence, what helps training is the answer, not the tutor's explanation.
+
 **Not done yet:**
 - **An explicit diagnosis step.** The student is never asked to state the question's sub-type and rule
   before answering. A "state the type and rule first, then answer" format is planned.
