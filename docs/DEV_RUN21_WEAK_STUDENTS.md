@@ -181,3 +181,29 @@ the confirmatory DC H1 was not supported.
     student. That would be a pre-registration candidate.
   - **≈ 0, with PJ − R > 0:** the strong model's ordering is enough; the panel's value is not shown.
   - **PJ ≈ R:** the single model's ordering does not help.
+
+### Follow-up C results (2026-12-11, 12/12 seeds valid)
+
+S, v3, mean of 12 seeds:
+
+| update | R | PJ | PP16 | PP16 − PJ (t, 11 df) | PJ − R |
+|---|---|---|---|---|---|
+| 10 | 0.607 | 0.618 | 0.625 | +0.007 [−0.004, +0.019] | +0.011 |
+| **20** | 0.644 | 0.678 | 0.687 | **+0.008 [−0.005, +0.021]**, 9/12 | **+0.034 [+0.018, +0.050]**, 12/12 |
+| 30 | 0.672 | 0.680 | 0.699 | +0.019 [−0.017, +0.054] | +0.009 |
+| 40 | 0.692 | 0.678 | 0.700 | +0.022 [−0.024, +0.067] | −0.014 |
+
+- **Item bootstrap at u20 (secondary):** PP16 − PJ [+0.003, +0.013].
+- **u40 is noisy.** PJ seeds 0 and 4 dropped about 14 points at u40 after about 0.70 at u35. Answers
+  stayed short, so this is not a format collapse.
+- **Chosen items by quarter:**
+
+  | arm | greedy success | mean panel b |
+  |---|---|---|
+  | R | 0.557 / 0.628 / 0.651 / 0.694 | +0.01 / +0.00 / +0.02 / −0.02 |
+  | PP16 | 0.543 / 0.560 / 0.595 / 0.607 | −0.04 / +0.42 / +0.68 / +0.75 |
+  | PJ | 0.549 / 0.570 / 0.601 / 0.626 | −0.02 / +0.28 / +0.42 / +0.44 |
+
+**Reading (pre-set): ≈ 0, with PJ − R > 0.** The strong model's ordering is enough for most of the early
+gain (+3.4 of PP16's +4.2 points at u20). PP16 picks harder items, closer to the target success, and leads
+PJ at every checkpoint. The lead is small, within seed noise, and not shown. FINDINGS #70.
