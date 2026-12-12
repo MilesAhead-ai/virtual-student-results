@@ -1,9 +1,8 @@
 # Pre-registration: random vs single-model rating vs panel difficulty with a weaker student (confirmatory FC)
 
-**Status: DRAFT 2026-12-11, awaiting the owner's sign-off.** The owner has already chosen 72 seeds per
-arm, reuse of E2 and this study before the student matrix. Freezing will write
-`configs/confirmatory/fc/FROZEN.json` and the git tag `confirmatory-fc-frozen`. No Falcon3 run has read
-E2, and no `data/locks/pool_v3_fc/access_log.jsonl` exists.
+**Status: FROZEN 2026-12-12**, signed off by the owner (72 seeds per arm, E2 reused, as drafted). Frozen
+configs and hashes: `configs/confirmatory/fc/FROZEN.json`; git tag `confirmatory-fc-frozen`. No Falcon3 run
+had read E2 before this point, and no `data/locks/pool_v3_fc/access_log.jsonl` existed.
 
 ## 1. Question
 

@@ -1,0 +1,1748 @@
+{
+ "frozen_at": "2026-12-12",
+ "code_commit": "9fda0e12c200b9a9062663883b02408c0a5c8116",
+ "split_lock_sha256": "95a0a4d924c2a933abef45ad78471a40bcad16da098dc315e79ac7762bde3fa0",
+ "split_file_sha256": "3b325127294ef1aa706ecdbb3d480b925f9ece2624ebebe98d0b645ed267696a",
+ "e2_items_sha256": "8e0351f60f1c9c7883545cf488832779e686679c076e43c6a4899b53e08defbe",
+ "e2_twin_report_sha256": "7eeaba2d75b173f66ef2a5ced1364cf08819b70a59f8473bb54bd37524d03300",
+ "ratings_sha256": "fcdd5dab71ce27f4ed4c58d4e30951b85344da8750564c3bc91cea73022a05ba",
+ "item_difficulties_sha256": "ab4cedce4a8254a37fc16e86bc43751a327830dc4303b851933d7d5a2731d78d",
+ "difficulty_table_hashes": {
+  "pool-v3-small8": "3e42b5f7fba514ae",
+  "pool-v3-opus55q": "d8d55354ce294a3d"
+ },
+ "analysis_script_sha256": "08d0d70a10206bbb8aa8036e5dacad921cb3ec704a689140cbfcbf36485135f1",
+ "preflight_treatment_fields": [
+  "experiment.calibration_id"
+ ],
+ "configs": {
+  "pj_s300.yaml": {
+   "file_sha256": "a5b97e3b68d86f655fca01bdce388dcd293da7abe439a811955c9ca151df00a5",
+   "config_hash": "36cfcaab030e365873fdf737fe055c98677a416c2b6b0dcd64bd79b1844d4f7d",
+   "scientific_hash": "488d64f27ebaabfb42ab15c486afb8854f8e1baa1ca65d4c30d7ae8faae75319",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 300
+  },
+  "pj_s301.yaml": {
+   "file_sha256": "243ade96de965b98550bdd0cf00041e163a5217192b83f10d57b12a040766aaf",
+   "config_hash": "2795e0edb87aa190803d0180cf8a776ff2e9d528b3bfac0fe2376eaf5d0a323d",
+   "scientific_hash": "bf6896c52cb688f9adc18dfb7c108f9c22feb30dd976caadf218454bcbc96632",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 301
+  },
+  "pj_s302.yaml": {
+   "file_sha256": "a2a938fc0f25cde2db8a89dad91c1d9e6d7130d7c29f770f76ce5d05287bfff7",
+   "config_hash": "e32dda69dd5980453d852c62b233505ef249b2778cb7d0db631a622168dca0e5",
+   "scientific_hash": "6cdf3bc39e048f6dd072c3c231658ad0afee46406b922a45b2c7a6469b1539d1",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 302
+  },
+  "pj_s303.yaml": {
+   "file_sha256": "58acf2113943de2b7323ae6dafe8bbaeab219395ccaa0a7320c5d97dbc78b240",
+   "config_hash": "599c7a23d34a233bba8e163e6a269715a9534fa158cd4972f4e42a6169438844",
+   "scientific_hash": "730dbfdc334ec444df9e3994602d681e005b13db90a97db3e056bb60737452b4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 303
+  },
+  "pj_s304.yaml": {
+   "file_sha256": "0c4e6b1283bbac539f4e728efb9bec2fbd2e26f81603358529a46139d66cb440",
+   "config_hash": "8b5b5efa9dcf02d605d065738827a8e7e2a64f7403c5808464c5ae69a48d7cbd",
+   "scientific_hash": "ed4e77a62e3f05454dfbd098774af3ed06e3299fd2525c0e515a76cb7f73a09f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 304
+  },
+  "pj_s305.yaml": {
+   "file_sha256": "7f166443391757b13d522b0fed667c1e7dfddd2278d653ebc867d69f47069197",
+   "config_hash": "04e4db828e312e4ff245696cbb622ef0533a373edc318471993b059d77c421bd",
+   "scientific_hash": "2eb5185a7a5028a02e35abab0cf0c6e6bac5a6d5f5ceb58f84a40a86478bcdfd",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 305
+  },
+  "pj_s306.yaml": {
+   "file_sha256": "c4932ee9b0196def2285a45c4a37991a3b29b5828d3d97ae1c9c5d85dd99b56e",
+   "config_hash": "26987867a4e7c1c08ce912cdf29c2a8565d5bc3b1e3a6e8fdfcadaf2dbe990e0",
+   "scientific_hash": "7d834b20f57dadab6d4699e36b6efb58b87c4f3b050daa4f91f0538d6b52074b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 306
+  },
+  "pj_s307.yaml": {
+   "file_sha256": "32f74e162ae0318a00afa46b302df60fe524d52b918a5192278bafe668aacfe4",
+   "config_hash": "18642348a82e05ae142a8dd277244b1a6eeeecad0840101b2fc7b6e115f0da89",
+   "scientific_hash": "83320d8c5cf11fc2c82c47c1e4acf80ac65edd7aa148fb5171ff939f98830fc0",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 307
+  },
+  "pj_s308.yaml": {
+   "file_sha256": "4fb0420b562fca82b09a3516cb39209fffbd9dab0fa5404cce7d0f4464ca6643",
+   "config_hash": "38e7342d609b9f61a558b45d6a4e2483f8369c2337711022adaed6e8a3368088",
+   "scientific_hash": "89aa94351b80f648f880696fcd7f2e4ee0c775d0a336e1d1d9c069a7e9b83efb",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 308
+  },
+  "pj_s309.yaml": {
+   "file_sha256": "df5596054452d4ba2c715f351dc968da9be4890d4a9fd913660399466c7df2af",
+   "config_hash": "87b38794c96b2317bab31d4d2f5ac130f6f6765f5a1c43671f24db6f558b5cc0",
+   "scientific_hash": "44eb28d09a03da69011b8ba58ee8b9651a9a172ad70a795d5df236ae1d6c8b3d",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 309
+  },
+  "pj_s310.yaml": {
+   "file_sha256": "7ee9c8925611057b08f6fd4c1aa41904690124836a082c88a0cb63fc28fb0a0d",
+   "config_hash": "87895ce08c01bb2ed6befdd737819f8aeda05632cdbdde79592f162e0144883e",
+   "scientific_hash": "559b049a34d86e5935af48bfb4e0492e5704d63788993914694d3f5308a5007d",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 310
+  },
+  "pj_s311.yaml": {
+   "file_sha256": "72ee8872332ec5ab7d736c303dad0bf7cfd7aff94ef1e7d184d61de8345f934b",
+   "config_hash": "a80d8188374c12f5a905029b64addc3be9f294914e9faaca12a5bf33183dc3dd",
+   "scientific_hash": "6eec88402d663d82deec1611379eb3ae3854acbb9e0be197debea58606b11bf3",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 311
+  },
+  "pj_s312.yaml": {
+   "file_sha256": "9659b7817862575133db45a594ab7d922f5255b3d7e156d6c20d6bb2a19989e0",
+   "config_hash": "d945fc74ec00514d0d3537e5d72bbd88b3777eaf4c55b6d7feeccb151bb9c8ac",
+   "scientific_hash": "34e76038ecbb39fb707cb8358aff43cbf5261c5e837ad37ea6d79ae317789a5a",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 312
+  },
+  "pj_s313.yaml": {
+   "file_sha256": "9292a858366e335c8d4b03d2db065ce4be987a6b6695f5981b25a3d1d83297a8",
+   "config_hash": "74a9450c637d7cf2ca7b6fc34c185bfde836f886f32b1b4ede16e0305a8db2c5",
+   "scientific_hash": "facbc78d8d0d2c326cbffb862b9eb1f11ce9b613732a8faf3fd1cb6fd52bbd0b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 313
+  },
+  "pj_s314.yaml": {
+   "file_sha256": "3e8016ecaf4574400a4fc88284ea1be90917332ea706318468fd1db9dd6e0ea5",
+   "config_hash": "40d7048a8858dc80cc512cdb033c60932c06da2ef1850635cf2200f4a01b1fc4",
+   "scientific_hash": "f269bfc051b1cbc0fcca307d1f5163d7764ce283a93099c7c85eb06f8a7511b9",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 314
+  },
+  "pj_s315.yaml": {
+   "file_sha256": "7c11e240c80a85aaa0ceb931639e78c49de84cdb924432d50d262c8789cb6dd2",
+   "config_hash": "60f51e660c63614ccdae464275183e7d461d4a75a2916945bd4e4a59e4f552f6",
+   "scientific_hash": "25544ba17c4bb31cbb6f1fb50a21b690ab1a3c64f3a99ed85da3cbb3018638e7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 315
+  },
+  "pj_s316.yaml": {
+   "file_sha256": "73d9e4912d51dee9be94c272e1f4e7bd0be9a887a953905574b06fbdce3892fe",
+   "config_hash": "11fca9154eb1b69ab5a4270b766de4f5a4c8949138cad2acbcdb6c7ccfcee261",
+   "scientific_hash": "e79eaf22403986f550ecbdcec8255297d98947a7a08e07f710eef5a60742685d",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 316
+  },
+  "pj_s317.yaml": {
+   "file_sha256": "66db4e6d6fc92684a7e7e79059fbb1264131fe74195007bf606d523e68cbaedb",
+   "config_hash": "5cc8809138a2fe6fec652082e0ec2096063dc2b614eefa0d3a550b7821994f43",
+   "scientific_hash": "7cde7f5ebb38bf5b911ea49850fa46f9e1cf8e5563b8d2ecb79425161b5429b7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 317
+  },
+  "pj_s318.yaml": {
+   "file_sha256": "ce9e5e76afa9db55dfb5eaadf75d48f41401c7135fec7246172a2da38d4e75f2",
+   "config_hash": "db20a620d41eb2ca70b47369f8c76430a6ce6d60f138a3ddcf953df43b05e0c0",
+   "scientific_hash": "043d884870a359809cd4ecdbd58a71b99e24d52f8509cd587c086e81c6cfd673",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 318
+  },
+  "pj_s319.yaml": {
+   "file_sha256": "71a3ba82793629a38de66725a075deae6705d73d7969a44b10ef63769ae31b79",
+   "config_hash": "3a1ea43c1de0304bcbb81660320a562da6ae3904f508e1170e3cd27f30d89fb7",
+   "scientific_hash": "bf88affd58b0b23e4e7e3685fb23bdea76df8152648a620fef7bde37d8380c73",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 319
+  },
+  "pj_s320.yaml": {
+   "file_sha256": "a65754f056cc6ffbc062bf5b770d6f492e0d199a1ba2eb91ea956dad4899dde7",
+   "config_hash": "bc1f0a9ff74408d0b3ada8ace337b70f96b7fd4b1dee9739bc072b9a286b8ed1",
+   "scientific_hash": "b64b1eadfe5ba3d50a582d725a5f8365f1a89743993518f97bc86e86e4902fef",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 320
+  },
+  "pj_s321.yaml": {
+   "file_sha256": "1e2d4d8a1481108c133d93187394aea9aeb06853a47bdb71217729203818b858",
+   "config_hash": "788ee39c0f97a80c80795e09154321fc9979f3d122eeae5aecb32edd1aa8b915",
+   "scientific_hash": "b09169113949ae64c7ae8ed1d9fd86fc3ae3a35a340c3b55c590510c34a9098a",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 321
+  },
+  "pj_s322.yaml": {
+   "file_sha256": "d7f71e40d6543dc56c626e2387b3cfe7b7a022d7c463dc04944a3c15f7cf2c47",
+   "config_hash": "7b175d5b8f2e152810223414d0ac702650a1058d07849afcabbeb9402f671dbf",
+   "scientific_hash": "54842efc28c29d0a29f378bd16dd1f2bd4d0ec4327702fbeda48fdadc9196222",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 322
+  },
+  "pj_s323.yaml": {
+   "file_sha256": "f073b4b57b397020defba06fc93c2bf08f14f263549bb31e7f518cefefc6f7b0",
+   "config_hash": "842209da9a32e3cb5456902ac0b7d71513a696592f518f02dffa711941a9ee52",
+   "scientific_hash": "573dc85ba17363584d291339d2bb3145cdccebee868d7fd02fcf8d03fe5e93b7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 323
+  },
+  "pj_s324.yaml": {
+   "file_sha256": "f8f6d9a99da1fad60362911c0a25ee461ff42a3d2317576f3e86b508f37a948b",
+   "config_hash": "b073aa0bf1034b8df96741016666c4c296431ccc0d97d35013a899442e0e2773",
+   "scientific_hash": "aa0446daaee1eab315e63845fcf52c1c2836768561bd8d1cf026692ba14fe27b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 324
+  },
+  "pj_s325.yaml": {
+   "file_sha256": "aafff59ac212e269fc81538f0df68f122907221f8e71e8e6bccf8dfe64507ca3",
+   "config_hash": "c2ab2990bcdf6f603c86194304d3ac686d3b69299757edeab66fd4ab3e2fd43f",
+   "scientific_hash": "42d1ef2b3a36139a288705a59822bbc6eca511f192a21488057b7036698c9900",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 325
+  },
+  "pj_s326.yaml": {
+   "file_sha256": "58f671ae6569d84ca42cc3389978cc509c5e99fc3aac29faea5d0f2e416775de",
+   "config_hash": "a5b82297dbd54c41ad965c3620abb58ade1693532bb2287aa13e2df742b99be0",
+   "scientific_hash": "3b434980b96ebff8aed97755420955de85a160ff6a5aa44848639f935c0b8e61",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 326
+  },
+  "pj_s327.yaml": {
+   "file_sha256": "0e65e7ed9f33c18c2d35f5872b7f228d20c8ce6ded50139abb0e1921371b57cb",
+   "config_hash": "52b95b781a8f1ad55135b69b15f2a238175b6b8d3e1db7780346dff8706b3275",
+   "scientific_hash": "0c81944e2dd227c2395d6e3157cc23a6d7b67e50516e76ad09065373d71a4c3d",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 327
+  },
+  "pj_s328.yaml": {
+   "file_sha256": "1c5c84226be601bd62a33fbf85331490f13f3a73554462edbf9908a025ab84e7",
+   "config_hash": "d3e2809390ec7cdcb843d58fabb8bceb83d426d3dadad95d0eba26b76048eb80",
+   "scientific_hash": "06833fa355e57208bdc5bb32a6c16164e1d197e56bb10f7608beed55b8936527",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 328
+  },
+  "pj_s329.yaml": {
+   "file_sha256": "3ad7eb9c6760a13af555f11d156048218d0896e5c3ebf65747773c50009cb207",
+   "config_hash": "39a8eb7ca43fae6c10de9fb754f77a7fdb6ebeefda76fadd5415777e00fe67bc",
+   "scientific_hash": "c43801b504d2f5fd5bef6d4ad16109473205c524364beac66f9198ed8ce79ebc",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 329
+  },
+  "pj_s330.yaml": {
+   "file_sha256": "51582ddbeec72008cc85d8c998dc0eb06237adc8f69d50c5f6e14a01debb388b",
+   "config_hash": "2507ce80c67348d2d75546503be92113a6dcd4dd76e35e36b59bd524df012096",
+   "scientific_hash": "f3b04be03dbb708a98e2ff06f8a4a114424dfdb5506376abe3126b77a7c4485a",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 330
+  },
+  "pj_s331.yaml": {
+   "file_sha256": "bf0f714f5fafb764fc84a0a98906f7e3b37bb271d04b82c53aec40ddb3083b01",
+   "config_hash": "83dd0c27d9ef43e81538a43980a4f864da184b412251e598d7c5f67b33ed7319",
+   "scientific_hash": "f4bff53b6d959af4b693520f12b02845ef943ad4cd53b5b5dd8be15e065920d8",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 331
+  },
+  "pj_s332.yaml": {
+   "file_sha256": "af994981a308158aaa6a36cb7c1b81874dc55b72500596e4e1ef9d8c3f34a710",
+   "config_hash": "0d1ec2d009cd75cc1e4ee0b343af31b4c0f4484a3268ba066c4c1026af50a2c1",
+   "scientific_hash": "6dd6b5cab6fffc69439542a7e73c4642174b615d491b8bba3c5a6a677b39e30f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 332
+  },
+  "pj_s333.yaml": {
+   "file_sha256": "b45c367c082827c0b739bed4909256cea1a50f7c8d11f90f51c87bbf456d0b4f",
+   "config_hash": "112954260281559c91150944caf0b72b7c6f1d22a48ed55d44d02fa0fd360bd4",
+   "scientific_hash": "64d8b2145eba5a8ee512b3c223c836d01e3c5753f62a97aaf67aeb67b27eced3",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 333
+  },
+  "pj_s334.yaml": {
+   "file_sha256": "0edd33c2ffe70a81b15417ced8bb7ec0de7ea8b60721fb7f9110048eafa6b580",
+   "config_hash": "516f8e40390dc3c54b6230b26aa430ae5ccfdba59183f2a6d306bf7a14eae917",
+   "scientific_hash": "36ef3b7747d9fdd9cc22e0877196830bb2dfed56d1a865a93b3bf63a419b7a99",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 334
+  },
+  "pj_s335.yaml": {
+   "file_sha256": "b0fd6409ca2ba82f560ccd7a3b13115df948af2fa2c7abdf4a39040e59c13475",
+   "config_hash": "ee8d3b54e09bfafcb8611852825b7b8fa25298641fd727fb683a03d77706e1dc",
+   "scientific_hash": "45abf26d30d762bbee20a93ab0d964c9cb6aa75fc3cbd30451987f8afd40dd4f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 335
+  },
+  "pj_s336.yaml": {
+   "file_sha256": "0ddeb9c6010adc78c7b38b6fbc2c802a6b371c5335a4d7ddc056a6010dfc8ca1",
+   "config_hash": "c75670a59df7bd102dc7033208cdc51e8fc74d3629a2f52c49fdec4d6f3448de",
+   "scientific_hash": "6f54bf2dbbba69b7445be41c85583cf4858f39c2271fb4058a8134a3433e3a76",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 336
+  },
+  "pj_s337.yaml": {
+   "file_sha256": "0f58aa4457bb61ef1020c21813f8cbb840e9e36abd065b604f0a5d0a27d3a9eb",
+   "config_hash": "8f8c53a297ea290c379745aa208fbad91e530e208b39fe67fa568bfcfcd50f51",
+   "scientific_hash": "32f77880fdb231849f5dde582818b7e74021d901589014725ce0903f5ceedd20",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 337
+  },
+  "pj_s338.yaml": {
+   "file_sha256": "87c2425960abccdaafa8c8a63df69030d6cbfc803648eb6f8b458ca06e8bb2c8",
+   "config_hash": "cfc358814a12d3e43daa51ffbabaca8f2fe69e9f25f9e5d495ecfe0cb9c7d349",
+   "scientific_hash": "c82dcca7075a9377f75df904adad7e8c0b14c028d811f4cc60a7419346f5496f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 338
+  },
+  "pj_s339.yaml": {
+   "file_sha256": "dfa1680dd2bd9d498794eaa57dd7174912ab572f1eb00fc82b213576e914c7ae",
+   "config_hash": "9fda3fd37c83914d80f2d262fdf844fab2d67aa049eee3fd6c2656f52d7a9192",
+   "scientific_hash": "dcc18fc2aa943e12e2dd61e36910cdd39fa8707ab6d612ee695d65cf051f1ab9",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 339
+  },
+  "pj_s340.yaml": {
+   "file_sha256": "5bdfe3bca09b9e8353b853e15ddf034843041ac05b9fa41c16532cd9d26ade02",
+   "config_hash": "2a33c223e14d23b6a3cc6c2a6fa2238c374b69923b019e3ef9f3d6fbcbce721b",
+   "scientific_hash": "ff844389eac8db192d5467d1e78f820bb3459e3e4d8860d27c1f34615beb071b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 340
+  },
+  "pj_s341.yaml": {
+   "file_sha256": "b50f58e7576f6b23f9f5aa35599743c470fd190c30d6c44ad48ea9ad72f9aec2",
+   "config_hash": "b10ec9fdcf1c8c16f77f0ff20e816ffaf6dfc0bb4c6b31f76866bafc9667fae3",
+   "scientific_hash": "f224edc0d08cbac6c1b30bccf9790c847a23fe635d5c9e4034c74cd7bc544ec4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 341
+  },
+  "pj_s342.yaml": {
+   "file_sha256": "aa7f2d63e5f6bdc652c61fc6b5ec95c08210d1ecc7d1b38bc453c352a8bc1997",
+   "config_hash": "cc183942ce34808f979886772469c80cd4c170d85bdaf61b398943022c7c9ccc",
+   "scientific_hash": "af01f514937fbd271959088de95cdb59b5d35787a814260559fc1797a1fda301",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 342
+  },
+  "pj_s343.yaml": {
+   "file_sha256": "185b57ff46e653bd313c778dacf3ca1eed48a9125f0a715d10f175ff6a6f8242",
+   "config_hash": "5a3ab5cd3644edc1966f541c8d6f3b67031c4728110944006b8fc25715d026d9",
+   "scientific_hash": "7fb9004930eb3a04a56576b4bf9cbca0bfdaaa0eeb90e1b88bb968b7a41753df",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 343
+  },
+  "pj_s344.yaml": {
+   "file_sha256": "205d79bbb84a153f95ce5a5da0f65eb43ce154c78b81a374ebce3018870c44de",
+   "config_hash": "e75dc826dfc4786a8459fd36cb3b450bb69fcaf27361913d6160ac319249588a",
+   "scientific_hash": "86b39c41cd04dd13204eed90c50a2a3218a92bd2c9b866ac552bfb3b8f7a478c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 344
+  },
+  "pj_s345.yaml": {
+   "file_sha256": "174d4378b6d2ab75f72a062597a06715dba2a89ecc4f727d2bd3a97a65a8c9b4",
+   "config_hash": "171abef088e2bb9debc46c9716967d6865d09ea0369454d0772bf4f30d72cb07",
+   "scientific_hash": "991cf1f5ffb356afe995358b00132eb4f992d2803f72dca89205bbf3cc695517",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 345
+  },
+  "pj_s346.yaml": {
+   "file_sha256": "b3413eebf22e53ba522e4dc653cbfbd258012195309cb1087ff6ef87824295ea",
+   "config_hash": "bce67666ea91bd0b4286e52a5ccfe1b88e3b1c50efa23db21b91eb0ba6fbd116",
+   "scientific_hash": "d568d9955d4b44e3496b4e6e1854f6ca338768b57c58e1715e3b78195d785708",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 346
+  },
+  "pj_s347.yaml": {
+   "file_sha256": "403580ac87bcdc6f55650fe53ccf3a0d89d6a19f0e4221575211879660771965",
+   "config_hash": "decdb9594f31b33cc21bbb6bef4bf6bf1a3da7ab6c46eb129ea6d8cff8230473",
+   "scientific_hash": "21a4bc42a83b34ac9d70e91b97f27d47332bf1c43372920c096761ef5ff6f389",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 347
+  },
+  "pj_s348.yaml": {
+   "file_sha256": "26bef67954fe8d4758de25219488860943133ecbeaf9bf4b7874398528428c0c",
+   "config_hash": "3dbde3f9b42c33b60b06b754f00ba8c148cdd9940bb96789b63457bddb7c18e6",
+   "scientific_hash": "13a53bf1fc8aa0037d3cdbea234c817785039c96e90e3ceb6d427271756d0b71",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 348
+  },
+  "pj_s349.yaml": {
+   "file_sha256": "477e30b16156f425a6553be53271920df2d031e6d7414eceff0b32fdf530b383",
+   "config_hash": "1369a3695e707d5c35a241f817b699dd167c7a7b90558ee14f308ee664766d79",
+   "scientific_hash": "911f31990cadde5b6a35298d6556b041d018bf76f0b3944fb58fe7500c6d72a0",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 349
+  },
+  "pj_s350.yaml": {
+   "file_sha256": "59e3460cae644b9ddfb249faa6a848a63b5b0dabd2f4f9a07a36c082958a6934",
+   "config_hash": "e6fba1989415b21614e1fd05ae112e346140502d5919665dc59fb46e66610842",
+   "scientific_hash": "06f5b6d199b5b233af9124c55afda1f41925d9067df0ae044facc8078c235135",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 350
+  },
+  "pj_s351.yaml": {
+   "file_sha256": "f277aab73d19fdd6007c3fafe7f3503f5b86b16ec9ebab9404a44995327bf6db",
+   "config_hash": "fb2255c070f57126aee92f220693395ff9bf73c2e23fcb34d804f0a2e3380fd6",
+   "scientific_hash": "cf61f54e2566581c6ac2b3eb8707869c633bb638174fa94eef28bac0f251e96a",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 351
+  },
+  "pj_s352.yaml": {
+   "file_sha256": "a5279c0ad7c3536ec85b0ece582d1dca9029b4e9193493ca8c1a123b32241e18",
+   "config_hash": "33aa14a77a6bd622ae1b807012bc0162e47a8880bf33aa4cbc9809a62c94c69b",
+   "scientific_hash": "9db863362d4b90a940d72f559e56124623ddbbe6df4b772feba1582b46d6eb80",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 352
+  },
+  "pj_s353.yaml": {
+   "file_sha256": "60ba18b474e868bea2720daec7d6b34459e79fa148ac3eb459e59439dbd81af2",
+   "config_hash": "9df0003cfbc1fc87eb4444f0587040daaa455ef2d3625828dc82dcefe5c31c9f",
+   "scientific_hash": "bd8b037f8a0484904e109a3952cc4bd01e1058398a11d1a0bbe61d7f0b6bf56b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 353
+  },
+  "pj_s354.yaml": {
+   "file_sha256": "aa73967abd8711afbe9b43d034ec699f89daaa00b7bbfb0b1ac08831e5628458",
+   "config_hash": "01f485cb13903fd36a1202f3210bbd2131179ced086057658ce7d0dd68d349ad",
+   "scientific_hash": "40d20db7a62f3c824e78c0f6c4696c05f70f5198811c96487dafc149d1a94d86",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 354
+  },
+  "pj_s355.yaml": {
+   "file_sha256": "1fcb531a2d4d037781b90dc18551f4032ab7a9e6b944b8a52e0407c4f1286c17",
+   "config_hash": "82d0d730d47123823ddd6bfae0b0adb1f9ac394c23e51351e6dd93823f2d0edb",
+   "scientific_hash": "81f561404ddf85c10d67d2b456e534d05d46a251eb4beddb793e1fc8f13a8df4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 355
+  },
+  "pj_s356.yaml": {
+   "file_sha256": "b2f439bbbed9559223c48563dacc4950941ec9f216b3715fc9b9192a4710ba8d",
+   "config_hash": "f0b3092b358b56a0c77fdd7f77994dff3e1c462dbce87e23769b0d7a70d134c3",
+   "scientific_hash": "ca41f785c06049e6a743adef3249ca2e5970cdad92332b676dd9a22ddc89dd98",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 356
+  },
+  "pj_s357.yaml": {
+   "file_sha256": "e90c0eeb488d0faa12b7f14d8d2d400b91939cac40bf51e1a261453e70a1eda3",
+   "config_hash": "d59e5958655a0a728b45d727c3466df09396e35c1a4f499588962ebb6f2b6d95",
+   "scientific_hash": "85817ae681913df19e5e1b1a51ed653a22a8024386327b615a9a482812e1acfb",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 357
+  },
+  "pj_s358.yaml": {
+   "file_sha256": "7ebbe706b8713afb004817b1a31d094182cdbed67ae539f0e3fd9a3584a369e1",
+   "config_hash": "8b50875c9fd31d11956e403ed3b0ae28e24186c1a4d61c117230da3d3698f048",
+   "scientific_hash": "a280dad5b451a4aaf3cdf620f5324a4a6015b5c6335eecf74e7ff1e7d0267b02",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 358
+  },
+  "pj_s359.yaml": {
+   "file_sha256": "ad3196e89ad4acd6dba4365eeb1a89fdc351dd09b25a243012b3dbd4fc5d6893",
+   "config_hash": "82566224eb52f691bb8faea2331617a246a2af06784eb3bb4aa52a0614dec4cf",
+   "scientific_hash": "4d2f52fd2f3dd87805f2ba8721a7b0b19cca6458e467fb1e74b2fc90e9651614",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 359
+  },
+  "pj_s360.yaml": {
+   "file_sha256": "0d0160cd11174d20034585a2aee7ec6bedb3774f6d73cddabc1c6784e75c73b9",
+   "config_hash": "3b44e1a01fb29a4efd0b66e5c6be41acce22b68db12e5413583c101e8ce1efb3",
+   "scientific_hash": "d5d181676ad61ae21fb5c5d1cdc4a03db4c80b11236d1cb91900520bb8455a53",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 360
+  },
+  "pj_s361.yaml": {
+   "file_sha256": "7f4b3fe2c2e45bf4950be03ff51f93d29a2893751491e2dd316b7112a865559b",
+   "config_hash": "8624a1d6e15e4008947faa121e45b7058aa48db84450b66137c436026285491c",
+   "scientific_hash": "ece7c056f885b155782642917590973c3d850418b11c43c6852d54eb9a162b33",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 361
+  },
+  "pj_s362.yaml": {
+   "file_sha256": "d9fbe1b7814579715e016f219db22145fea7916519ac257fd984d056fe50a87e",
+   "config_hash": "85e23a4acb38903ceb131fb08dc13ceda4d0728cf1b778ca7dd1d0fa9c67e25d",
+   "scientific_hash": "f175b55da89f8ffddac5c4f5d4e99ff5143c7d054fda5456ee97944ce007d550",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 362
+  },
+  "pj_s363.yaml": {
+   "file_sha256": "b8ff651dd0f2a5401e4c92f7a5758886808b5a6856f35a673cd5b0c3fe2224ff",
+   "config_hash": "c3d8be1a377cec7da4d0af5793fa2fa1593fe36dbb4482c5759ae0434b9e2f61",
+   "scientific_hash": "776ff899b65682db48273ed7de01d3c767fde48b2bcf750c2921d25f26230a7f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 363
+  },
+  "pj_s364.yaml": {
+   "file_sha256": "d6080435ae056561fb35c81742241a18d3cc7d0a03844d2202ef262052334ecd",
+   "config_hash": "d0ba0fb213130f0e690243035105fdee265179e9291f31b34283210ad47b7833",
+   "scientific_hash": "da5ab5704ca36d0c140b5499aa07e060ae5ee5c3a433a64a29b9f543d6a91881",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 364
+  },
+  "pj_s365.yaml": {
+   "file_sha256": "54112d763e22f87a506e79e9add7a19f8fd1109d297ada2d7153cf6437b2a871",
+   "config_hash": "21393dbf7ee5366f3b822608eccf925922b55a5eaadf0b12842210738eb70915",
+   "scientific_hash": "05246a858e0b477c8cc9aa3efe496a3cce88ed8b2cef07ac16e44d83164159f2",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 365
+  },
+  "pj_s366.yaml": {
+   "file_sha256": "338bc6c4f865c4ef2961a8d6b918f3ac8532d3491a6d2ad1a00f6f0ae1d9b08f",
+   "config_hash": "33be62f6a496e348d81438fc0767a65cef11cf5063c31d9f0bffba6e67b9bcd3",
+   "scientific_hash": "3ab9c0236c13ba745063a902668f373d2e68d342d2b4d1d6b6c15b2f95a9f107",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 366
+  },
+  "pj_s367.yaml": {
+   "file_sha256": "91ae621166eddd9f417501698db1c4c4a9f64d3fc2fa3dfa6c7acefc498ea6aa",
+   "config_hash": "67b65a6023d1fb9b242d7a876a0200a3c2ae06b9b3f1b245582cc13c23e615a8",
+   "scientific_hash": "a194668f471cc571274ddf205ecdc07bdf14676a4c8e04c161726c78060acc2c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 367
+  },
+  "pj_s368.yaml": {
+   "file_sha256": "f851ffabf1866c1596bb3f844cb5d434099a79ac42904e4e548dc994a2971040",
+   "config_hash": "62a2787e82faf8710d66d9ddf214ec7e97b5a120cf8fd54efcbbe6a210840134",
+   "scientific_hash": "996346a39aca44fd0270b32bfd8e85ed9f1e47f103935d77fc07ad91138fa59f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 368
+  },
+  "pj_s369.yaml": {
+   "file_sha256": "47d000ab8521e493fef2df43d5364d84f3287e2bb0fe377af9e6370535f512a6",
+   "config_hash": "87028c0d897b90611d327369fc6afcabffe0795d22031bc5f43f3ba9b248e973",
+   "scientific_hash": "f44abd1c9197b75086516b98d3f44498b394a02b58b0e8d3f7e4eea189908521",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 369
+  },
+  "pj_s370.yaml": {
+   "file_sha256": "812df2ed8299eb75a84a44c99046019af64bf2e10360af6061a621516884d4f8",
+   "config_hash": "d89982950610718bc1198f33f009c153880f17950956540773df4f9f0789e336",
+   "scientific_hash": "455a5bd829c625dc85570c889f31a81cb068d57a9b4ec202edf2f7818ad93c3f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 370
+  },
+  "pj_s371.yaml": {
+   "file_sha256": "1dc4097d7d4a62880f6a03ead6406baee368c2496a162326334d9d703782f18d",
+   "config_hash": "075f233e30eb7a10bd3b731c71c1b0d17130fe6e3286615927342fd480c85f2a",
+   "scientific_hash": "ae5e2cb2e44fdd6a2ab38fb51f8f5961fe58975bc2595327ab186c13161c23e8",
+   "policy": "pp",
+   "calibration_id": "pool-v3-opus55q",
+   "root_seed": 371
+  },
+  "pp16_s300.yaml": {
+   "file_sha256": "f52b9743a4a2c59b6c16e1781322ffd3bfe085a16b3c1ea1b51d6e47435172be",
+   "config_hash": "2409ab71235544c80e4520413da3e6543b7f6b6c07b6d5c05e41ab180691cc9b",
+   "scientific_hash": "a74164ecb3f583edc7e57370673097d6c4873de38eb3e17d1f98cdffc497309b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 300
+  },
+  "pp16_s301.yaml": {
+   "file_sha256": "a82d07acd1a1213243e7194c2cbfcd88566ad3cd97fbc071b19f80b1d8918805",
+   "config_hash": "c821fcf2b7e9e1da5c08f46d6fd99d97b07fd168edeea288c872b56d6c3b2af3",
+   "scientific_hash": "672007f5840dbfe8a82fb89903015199fb3fc3485ef599438b618a45515fea49",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 301
+  },
+  "pp16_s302.yaml": {
+   "file_sha256": "749e4bc2bc0d4103fbaecf27a49897f0dcde9fa5236ab0a2de691b38f3899497",
+   "config_hash": "7f66fd113a9b3986b6e44643010251834a74a9f8230ae7044f2eb8929c76cca7",
+   "scientific_hash": "734b6b7e6a92108fd4cceb6c379cffa9d1d745e3e9b7a9674e69896a50e53b75",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 302
+  },
+  "pp16_s303.yaml": {
+   "file_sha256": "e2670f314db115d34702709a308f742a6028f5d4dedbaf62bd05d10b23f6f118",
+   "config_hash": "f2f550de9178b3da9595d2ae493e527799edabe4b56ad5caf462a336c6855327",
+   "scientific_hash": "40a59a7e823d254bb87d783e064eb47e01eac3692795307b248014a439cb27a1",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 303
+  },
+  "pp16_s304.yaml": {
+   "file_sha256": "70a263efa9136b9536e337f95e4a8ce3c7c7083b81e7180efbd8d623469bdbaf",
+   "config_hash": "491aca03054444ac7f628f993989e946ebc1ad982476f0f889b390c6387e3243",
+   "scientific_hash": "6d4ad50b1d7b17a951192a63983360620d5e52b8e9929b505d4a331f1c7b605b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 304
+  },
+  "pp16_s305.yaml": {
+   "file_sha256": "fc8c1ad06a34aaa1429dcf7ed33adece99e239330616ac2678907e7bea99a620",
+   "config_hash": "7e6b9c113de124d7fc8043e052fdb2826cf09f20f50719afab78376aad2af5e9",
+   "scientific_hash": "e47b76cf886644514d3c3cea1df1f3262c7c3440b8a3478199fb908903be3510",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 305
+  },
+  "pp16_s306.yaml": {
+   "file_sha256": "4d4be7e8fb74918ec475c52210d47f0eb84450546e55ce6060a55c866e04132d",
+   "config_hash": "f466c38f5c60cb3e469bedbacce65ba119ea2ca65abf60f0ef8dbd969dda6446",
+   "scientific_hash": "6ac936898096265045d07448e029e656949ffd9838af4f32205ddf9f7ff3ecb7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 306
+  },
+  "pp16_s307.yaml": {
+   "file_sha256": "c1e6561552fd23e3bc50defb71c475aebdad1d21d0d6a75d1c1aba0f2543816a",
+   "config_hash": "c6bddea0c418f2bba37a46272610f17e8cfd29705a68da08797a35a2c18e8a8e",
+   "scientific_hash": "2c6c1c22bfd18e25e6aacee73f95fa138e4018272f495af565ecb46c3e7b6235",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 307
+  },
+  "pp16_s308.yaml": {
+   "file_sha256": "e2950532097976f390cebce5e5e4806432e43a9e2d48ad0a244bfe266a410d37",
+   "config_hash": "f8a9f5def16f9a8eddcdbeeeffe6e3d6e75934da5381b5a7a1c8a6de6851d139",
+   "scientific_hash": "ab6b231fd5df5904df56a7c26af3c90acf742746ba121f3ad8ebc2ce10a75a2f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 308
+  },
+  "pp16_s309.yaml": {
+   "file_sha256": "57ff831c54321972147ec0e006f0d11588a7e17062c94b2f85d262734708e9e5",
+   "config_hash": "ea236d64b05f28e44dec7bace08537f8589bdf760775d654fe7853ae01ccba68",
+   "scientific_hash": "bb4d47ffd66697cd3c6b13a4479aaa13679b436bd9b77db51adfd568a722adff",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 309
+  },
+  "pp16_s310.yaml": {
+   "file_sha256": "c072880f756bb6588bae249f234acbc340f985a3110d47ad206630766db81f49",
+   "config_hash": "c08d6447d2ff16a724a1229d408b24c5dbdef8148669bdcc01769690c99c7fcd",
+   "scientific_hash": "a58387c69e4a9ba3385c187cc1ea3b8230358fdad2ba6990921015d3e3a007ff",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 310
+  },
+  "pp16_s311.yaml": {
+   "file_sha256": "259b855e26e448abaca8ed1142c2df403facf2f9af9a711db514d2908a673658",
+   "config_hash": "aa32358021902a64ff3bd9513036d0c2102bdec53d7c932fc8fca05a7fe7c1f2",
+   "scientific_hash": "5e2394f2a3c66f045b9fc2aae6c4dcb6a8a269e53637f0f846c6a16ca0c3814e",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 311
+  },
+  "pp16_s312.yaml": {
+   "file_sha256": "1e9c6e21cb8a4e9fe890b7b479b14775d1659a4fab5c9a1cc8b2760b25043400",
+   "config_hash": "a9f9513b43bc6a888d9d74269341b3f75fabc18dc0cd9091de74fa9519e1281d",
+   "scientific_hash": "7dc0bc0aaf1abff2a3100680d924361db1d1d12e6cccffa3dcd2b7a007893c6f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 312
+  },
+  "pp16_s313.yaml": {
+   "file_sha256": "ef732cf692a337553bf26e703fcd30a9deff736766710d53f54c78ae264a290d",
+   "config_hash": "15a66bf035a9251c36c5ffcb5b6e8ef19f6f83b17fc92a7cc82d72c02e8d818e",
+   "scientific_hash": "0246b25a237e1ac6ae3a19dba0c0b5e632bf6e370cc7e76bb1c39370eae65b79",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 313
+  },
+  "pp16_s314.yaml": {
+   "file_sha256": "dad3911367b203767345bb72e2a435f1e75e412ccf6efea699654e129928c872",
+   "config_hash": "2f5b8eda28ad84b685bce490fc2b6355ab407cb379d6a0ee2e97a2d8550bc2b6",
+   "scientific_hash": "9ded0d6c884ab0c0954d8bfa0d16ce59a5b1f377538a807a21033659a76f7dad",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 314
+  },
+  "pp16_s315.yaml": {
+   "file_sha256": "21513d834e218e87032c08073d8adc7a8c4333af8606f1390065231174bd8cd1",
+   "config_hash": "062e87c69c53b5cc12fa624eaa8bbbdbc1b1b51b15c19ec6cf97dc7acc2b1ee4",
+   "scientific_hash": "18c6866479ab597acebc645e54fece4f8a68c25e4c6f82aee959b58226b02934",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 315
+  },
+  "pp16_s316.yaml": {
+   "file_sha256": "5d921e0cee12253096c8894f201c9b8b6604fd699ae5da22a457c79c04c5a1cd",
+   "config_hash": "27dee3f213a880c40775f5d577a03658b508c7fc9c390acc4b67ab3301e5e7f0",
+   "scientific_hash": "9c7a721b50787eeb04b80afe4ff9098baf92682711b7ef2f381def5b591605f2",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 316
+  },
+  "pp16_s317.yaml": {
+   "file_sha256": "5f953b03266639dec25e708f3d59f45bb7d03e9e942912858327a7f6f99b32a0",
+   "config_hash": "7bb8f4d9d64edbaed6cb6fdcb83566d4c7ef98237e2d5cc62e3f766d92a4c478",
+   "scientific_hash": "b4274ab1b9b4e64427a77e95568b4b33558454079522932a4c8c8116e578d616",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 317
+  },
+  "pp16_s318.yaml": {
+   "file_sha256": "09b043960f5e6f449e6b4f1487d5fac0dd27c2033fadb7f1d8f469ad34ef85db",
+   "config_hash": "4f402ad1c8c4c874bb4cbf488a654967ed0fa0f10ac768c3cbe681ac69a49fd2",
+   "scientific_hash": "6d09a54a3c6122472f7e35d2f825459fbe4c24478b3274f7ad4790ac4c384e75",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 318
+  },
+  "pp16_s319.yaml": {
+   "file_sha256": "ce4de901ed75d4fa68360ad9ddb9ccc235c93cbc9c1c7d280c82d0baf33d1a38",
+   "config_hash": "3c9caabbd70345afd7b714a81cfa11e39a8090abc0a81529bf34e4b03820c5da",
+   "scientific_hash": "27c153677d8ae79ccb13fc92317ac201e8525833432c58b04eec6c6db061d767",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 319
+  },
+  "pp16_s320.yaml": {
+   "file_sha256": "de3448ac0385bec9380cdb795209eab3c9b3624f38d40acbade8b252c4da90fb",
+   "config_hash": "febcf70555e2c8d3a10969567ce5c5e39c85a24e22747575d12a68863d9bd465",
+   "scientific_hash": "4e4461ce196744facf496059ac7e6442500112e4ef77a7241953ced9f5a3268e",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 320
+  },
+  "pp16_s321.yaml": {
+   "file_sha256": "687e87bf03e39bee8a3eb1c486228b14c615d6ce60417fe64ec5a8f404f4a67c",
+   "config_hash": "d8495dbdd941d9ab99ef01083b11745a878c374d45b343d2eb98999dc0997c6d",
+   "scientific_hash": "b550b43ef466dc0e922282b21423fee6babae76849aefb0dde6e304e9825f0ae",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 321
+  },
+  "pp16_s322.yaml": {
+   "file_sha256": "101b43c7323958a84c8925ed28e9aead074e417c30bbdef50b9fda36ee32d08a",
+   "config_hash": "9b59ccda1f1fcdf8ea4ee89662c839dfc0d7c191187e58727f91a39544c43d11",
+   "scientific_hash": "8d4dfdafc4a7ea04a679f8f5fb24520395ff186304f5feb0ca455f4469f8a881",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 322
+  },
+  "pp16_s323.yaml": {
+   "file_sha256": "810cfd0e8b8f9ae09bf3b2790a178bfaa19cc4e40479b29c7a84f8b7c3fb04e3",
+   "config_hash": "4bf0895daf2e98354312a2cc9c9755657500fa5327b957d614f77cd1d6487ad0",
+   "scientific_hash": "f146ad4b5248444799d9baa1a10e46c33d9116161745af2948784970b7ed4cb4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 323
+  },
+  "pp16_s324.yaml": {
+   "file_sha256": "d39cb939acf4b4401af0f73dcbb502fceae24b42ef5ea70cb80f4523d125271b",
+   "config_hash": "53e88626cbfcdf98157e46d93096d4a8f5f12e22ea7e2ff2136d00cb56f371a2",
+   "scientific_hash": "0ea213c802f250306c50bd6cb70900e561450ee31ec9148aa63e4e9759dd009c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 324
+  },
+  "pp16_s325.yaml": {
+   "file_sha256": "4bfe6a3ab3bd80996cc2baf4dd670d2817f6485ca6e2dd27f4a69947faf2cac0",
+   "config_hash": "70f96a1f4d1a85ac3f72da255edda3ab129303278f9a95a7f58a6d7f121dbd2e",
+   "scientific_hash": "b28a4f681cda8236733f5074399882a250ed51b0c23d73eb595f70c9143edf95",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 325
+  },
+  "pp16_s326.yaml": {
+   "file_sha256": "8f0450edb7b2c09053726da3ee6ad94ded69517d7cecee154c7d3c2d819d2d98",
+   "config_hash": "cdd4ca5517bd012a73b82ea75aa34fefedfee55b5a5a13c6d95eb9308f6c0bfd",
+   "scientific_hash": "c9a2dee250d62b7db1c0a90edd2d17cac1fcb21aa86b253c69a4f9ce1f4630df",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 326
+  },
+  "pp16_s327.yaml": {
+   "file_sha256": "04b49f46f4e6772fd12e1e72dad54d62a6d5969d73fe6aa1efdb622dfd61a8c4",
+   "config_hash": "aadd64a90b339a4f6c54e74f67f8b17c0f7d600b0bf936362015e1add726d96b",
+   "scientific_hash": "fa56b2da342e1525ea80a59e90221487c73bb7edb1b10e87107877ed598167c5",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 327
+  },
+  "pp16_s328.yaml": {
+   "file_sha256": "0003fb281f866e70dc52bf8af48d69935027bde5373f319d5a2b0384fb971812",
+   "config_hash": "bf035ee55746b48ed40dae76fcd74be1f5a07737957d5bb6cc774a962a1611fe",
+   "scientific_hash": "29212ddfa0dc84cc2a15c1996e8b399b9c05e985379545b5fb68915faa3834b0",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 328
+  },
+  "pp16_s329.yaml": {
+   "file_sha256": "96c6f90dd1704415292b79aed0b515e1f039da7b66fe4b0115aedbf28d70904b",
+   "config_hash": "72b37ee00ef5156365dae1de91df6db5e22cff0628f2ddcb87e0f69ad9d74306",
+   "scientific_hash": "71e1efcd254b314f860ee6f9e49411a7388fe154f5ec2815e70987e8722f145b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 329
+  },
+  "pp16_s330.yaml": {
+   "file_sha256": "0d3d04ffc6b0fdf80e706be4594e01666ef9d8bc39cff53d017e91eadc779d85",
+   "config_hash": "b2800c8d0ed7c593261435a236ee8d34d27dfad0326bed5e99e0f99678223b3b",
+   "scientific_hash": "437fee5ff85626dd629140167420476ad57ef79cf41f6e1f62eceed0bb706503",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 330
+  },
+  "pp16_s331.yaml": {
+   "file_sha256": "6504dd1f05e983335d0427dfb690b6596abdb78b1ebabf6a2fcac09bfc2b6c62",
+   "config_hash": "ffd02235900b163fb3204c74fbaa3133a3adadc752967375b0e0e827bcf884de",
+   "scientific_hash": "8e44a3e11ad3ff7557315064c9718923f461642084ae4123280c7986061697b4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 331
+  },
+  "pp16_s332.yaml": {
+   "file_sha256": "aa1c99d236cf4b521f56805c24d761b17968df6c9eb4fc3d96a48becf5a05939",
+   "config_hash": "c28d01506e3978296ca8cbe79a0203d2d4592a2357539c258022ab793cb26f10",
+   "scientific_hash": "f42b70b2d202ba2d6e10abe4d4ff6250fb0c7b8ff32e87714aa9cc6177d0d96f",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 332
+  },
+  "pp16_s333.yaml": {
+   "file_sha256": "b5777ce844c3f210c466a8a271860279b03b6c743dda37e8d97f0547a3335d0c",
+   "config_hash": "b8e61ecb374202cd15c28535c1f6436e3865d1fd0bd2b6297f731ff4dc9aeec4",
+   "scientific_hash": "76864ae0a6c6337f11454d11cc24d4d5d48ff28b19199bed13386794512c4a0c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 333
+  },
+  "pp16_s334.yaml": {
+   "file_sha256": "0fce03733c60edff14d78720245f664e36a3730ab327d0f33a528002436b977a",
+   "config_hash": "5ba5edac2dc489e2465eafd1a894fe21384fea22835f5abf6f5c1304328cca4f",
+   "scientific_hash": "abc97fea1b1d06e790410fef1fca53be0cf5b42d95d4ca1a1d749ebeb70de33a",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 334
+  },
+  "pp16_s335.yaml": {
+   "file_sha256": "f34589c9570a71d53f3f3bbe4a59f048cd4980c5eea75c3ea8d27ad938d53b26",
+   "config_hash": "61fd1089908a10a28750dbadca1026587878c32d5b086c36ed6746ef29d6400c",
+   "scientific_hash": "8e59489b6a7ab9e78bbda216dcb909be613efbe54ca50a05cc31175102e10a2c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 335
+  },
+  "pp16_s336.yaml": {
+   "file_sha256": "9e61408f69953e9cb3f5516d9ca5c8ad994d9953c22a83ebb1012985dc50cce5",
+   "config_hash": "5fcdeb5740e463cbdc023e2faec53fd06d1724d91e23390cdc403d2c65b36c0b",
+   "scientific_hash": "ad25a77f0fca6432c7d2968c9627ca52f4a38c75d2d1e38bb48d36b6b4e90579",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 336
+  },
+  "pp16_s337.yaml": {
+   "file_sha256": "1f1376421b7aba421ebb8b9cbddff3c34c7f232d51147da42eb7cd356828b56b",
+   "config_hash": "08ea00b65f8c59225a5ba3ba45b5c71a76d64d1580d8b0c615a88677e7c4ac4e",
+   "scientific_hash": "38402d6130550b700a744fdb556025b4afd657f37bd16ebeec69cfc43ec11e92",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 337
+  },
+  "pp16_s338.yaml": {
+   "file_sha256": "fa7c90c7bd80f2e9f9d525d899e94cfd9e71e9e80a5d90d6eefc716a244c1112",
+   "config_hash": "61571d07113280ced44161428d2a2f06c9699db3729731d73eefc053634c8293",
+   "scientific_hash": "89f4629d5c03ef3919d092ef2bc618d8cf8c800708ba3a5ad4afbc046a787eec",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 338
+  },
+  "pp16_s339.yaml": {
+   "file_sha256": "043bd7576069c85d238654d1a43de9c484a68e5b3070b0d114269a15e5f01c29",
+   "config_hash": "235983c735fafeacff74ecfe77df361edda3f114a9d06de340efac64778e8741",
+   "scientific_hash": "21108df5d0bcf8b3f1588904001eaf2afa71561da88d3a51be83ea3c424800b0",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 339
+  },
+  "pp16_s340.yaml": {
+   "file_sha256": "e0d6d03f0e31d7ad5b726c6820f3ec0d1155ba14bfe5255d75a6259ff215e9e9",
+   "config_hash": "8c45a2c3783302c24c44fffc7a74fe730bf54f2ee60ef469a05ef32dea417148",
+   "scientific_hash": "b29f28063db3f12b6f9c86b663172322d7a4e12f8671ad6837c68dbb050e2131",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 340
+  },
+  "pp16_s341.yaml": {
+   "file_sha256": "822396c8b3960585a8b45eb0cdb202efece15c785861aab3ccffbd00adf19830",
+   "config_hash": "8fbd25196a42b66fb45c95f4f60c954138a1c892ec0df4b2d2f384cc9510ca8a",
+   "scientific_hash": "4746792fbfff6caa68e67fefb40d86c44682abbc54d0ff54cd1f0e310f2fd88b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 341
+  },
+  "pp16_s342.yaml": {
+   "file_sha256": "40ae8b9bc22deea3902d58dac9ecce0d4a0f474b78ada110d65e05491c1bc137",
+   "config_hash": "43636bbcde4061e5bc3b0b34f7b1b0ed444ef26495c3b32848c9df6d9ebb1dcb",
+   "scientific_hash": "3486e21ef569e3ab517011495892cd500ba5ee71baf8a8b840593821f4465ffb",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 342
+  },
+  "pp16_s343.yaml": {
+   "file_sha256": "a0598de14857e8b34ae4590216742ff0ffa2f5a758f1c43b26e207c1e34e2d0a",
+   "config_hash": "c1c72e4de143554cc7121ba652152c41e57d5a8fd92122ef259b255b78af1071",
+   "scientific_hash": "a5c30b1ede30dfa53a164ebaa94c4f5e2c5f4d961770328a1bbc3c61dc8a43df",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 343
+  },
+  "pp16_s344.yaml": {
+   "file_sha256": "768793238f31f6cf7dca66a38878917ecf4af2a045771b350a4601b655542ff0",
+   "config_hash": "6ad71dd8c9a33969ad3a4cfe918939ef1b8405cb376c14a463150aff5e6a9943",
+   "scientific_hash": "7f022d003865c5ad16ba0f393a6ad6b19a77526033bb78c0affaf9cc0f0b3aa7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 344
+  },
+  "pp16_s345.yaml": {
+   "file_sha256": "d760d1aaac7f5348bf1dc09ae3ac74f5dc776af4ee1b782f9f6255672bb3f0e2",
+   "config_hash": "96e57d25983b4571e257c7b6c954451be1d21bc7e35cdb54543eabaef3f3d382",
+   "scientific_hash": "adfeb8f9f3ff2fcf6bde3d6f7860f67ceedcf863d1ffa497734a53c6437f721c",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 345
+  },
+  "pp16_s346.yaml": {
+   "file_sha256": "d5e5d0c7b82dab57cbfdd2969c0768ceacceab94cbbad8eb712b563ac749a934",
+   "config_hash": "a95f3608cab539acaa863db53bdb3d3802a2e185b39acd3add8faeeaeb9f8b1c",
+   "scientific_hash": "031486908fcb0d940e2a1566dcf792d369da2397b515261df964967a7c3bdd8b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 346
+  },
+  "pp16_s347.yaml": {
+   "file_sha256": "cff94971f6568e355b07ee7f0445ab9094224d2a6c413fedb44c374e791607fa",
+   "config_hash": "ea0a741f6ef01bc3df8c86eec12ea43e73c9a9980e5a37ce76e0736474587d49",
+   "scientific_hash": "12dc3fbed6717edc7b60ac1c674002039b00b717c0e9c9a7176d6bb87baa986d",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 347
+  },
+  "pp16_s348.yaml": {
+   "file_sha256": "692b79198b588eb64520832311e60a79c104279979f7bd97e80f8346f3309509",
+   "config_hash": "bd8bd4f87eb5c3f31506ee9d6893a1bc321a1890aee79a60d039b11142264993",
+   "scientific_hash": "3c4538dcafc274539c76938e27e4f8509e6837d2efd1e26bab68935b104f745e",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 348
+  },
+  "pp16_s349.yaml": {
+   "file_sha256": "27a3f57119186403f093dd17c90eb0c42e6dbcb4c1c5e2c77963f422a6869bbd",
+   "config_hash": "44f55371c106f132446786a52beb33976a27485ae73ef1c134295782d475811c",
+   "scientific_hash": "9d389f1ffde1aecf3d7b5694362ba92424c5b270d0482c1ed4e2cfe27a72f0df",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 349
+  },
+  "pp16_s350.yaml": {
+   "file_sha256": "8b5d16df99d2896483d6c4ccefa03eb8047decf58f2d71afe50146c9a13a4406",
+   "config_hash": "248daabc7bf1c9bb1cefa8e5d7fbb68edf13d73d555131013d7e463c12c6c4a0",
+   "scientific_hash": "2fd809497ea06f3ae7c0158d797f114bf659748aef1981aac40c97ffb86d4ad3",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 350
+  },
+  "pp16_s351.yaml": {
+   "file_sha256": "02ff922ac9abf9ab9cadce387487cc556a3cacfd3c90a78a174a74bd4e784e69",
+   "config_hash": "2f9a028fadaa7b99b9168eafdf7b189e673bd2ce1a1918bd769c1d9513d6a7e4",
+   "scientific_hash": "a7842723de071019f8da9ddf7c409847c63e6172e3be6ef0c4d38baf97e1cf17",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 351
+  },
+  "pp16_s352.yaml": {
+   "file_sha256": "978a4f8d1f7897ffffeaf824eef909fb8ea812fdbf8b2ecfbafbba058dc22f92",
+   "config_hash": "0bf8d56d96ce3906e3ae1f2a02cd4b1398d063f27d7887cc9ae15f7521106c06",
+   "scientific_hash": "77f26eeedbe73bdbf0e2e6064a81ef8cdea3031748db58c68cbb56b0a91c59b6",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 352
+  },
+  "pp16_s353.yaml": {
+   "file_sha256": "87ee22960b69ed98f7dec8d6a8ed7b3d07d47edf32a8dab8e3ca7b6f895c9ecd",
+   "config_hash": "1d66c5745df4f2ad3cc765cd24f9416e68e4f1edead968c7c0bc2ba3f306cbfb",
+   "scientific_hash": "8a0eeaf28a930b9ea43fbf83335b4f4498376ae5b852182e1010eec9d50795bf",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 353
+  },
+  "pp16_s354.yaml": {
+   "file_sha256": "849443344e242eac28430d7f8aa5939a5f9e97808985f74d75b7d02f7cabe395",
+   "config_hash": "a8bc418c2a0d0600d491cc01e29e2f3d25f680f3021aa7ec846cbc05c38deba4",
+   "scientific_hash": "108f2045fad164a0c6094dd0948d33c830d475353dcfa5e7cced904b9cda4e4b",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 354
+  },
+  "pp16_s355.yaml": {
+   "file_sha256": "1a3eed3c1947857192070e31d5ccd63f8a0e9d65317e2a2ff82440a7f534e940",
+   "config_hash": "9b50e14a35ec403dfaabea50e825720813ecbd6bfe95fe68feb99b49aa8e193f",
+   "scientific_hash": "a226d6c9ded741daa8a7eac31f7dbe25049c3369cb7ebb9740e92e4fb0a043ff",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 355
+  },
+  "pp16_s356.yaml": {
+   "file_sha256": "6d531f3c0a977c961ff9547f36652520c82f6f4e4a2c85bcb0bd37534572059e",
+   "config_hash": "f4c5ffc2c2dea7092eef3c6abe8a5ba4652cfb452c3edaa28867ff872d216010",
+   "scientific_hash": "f5f13dc5d5ecd2532a8d552a302916f68ce6d6e159b27776004f434bf68738e7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 356
+  },
+  "pp16_s357.yaml": {
+   "file_sha256": "ab1a7cc1a207786537f2b765f613000e108e51315e4eac32e43f54804e3a5471",
+   "config_hash": "dd139ca580e51820b7240dd78fc9e0b7ea93078bfe5e094e53bd9553eaaa5350",
+   "scientific_hash": "e3e7400adb77e573703f74f85fe72e99ae090498f3e4e6bcaaf22310de997c43",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 357
+  },
+  "pp16_s358.yaml": {
+   "file_sha256": "0259e8671d5f874d99748489e795d0f6bb498398d0ee80fed859bab8e22fd4ce",
+   "config_hash": "6096b77ae0986d29027992982f168bafa95aa6bedce434cff7a1c02f9e9708e7",
+   "scientific_hash": "14b985cbb22d3f28ef1a66e9a03d6654b63d4c07c7417ddcfbd7c01fbea4f1d9",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 358
+  },
+  "pp16_s359.yaml": {
+   "file_sha256": "a2f0119651c5351eb006e54171c24c9e2871c22f1f52c1c1ed7f1cec34b83bab",
+   "config_hash": "aed9ccd2eba41066ab104d592f65929ee88c5145945308699a63b57d85c2f1e4",
+   "scientific_hash": "78b53afe5684066a414436f235807a12a38dbea3c402d92643ca93fd9f957485",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 359
+  },
+  "pp16_s360.yaml": {
+   "file_sha256": "6101f613184e1caf8816d43a4c6e55265b2c039979125e3e845a73999a201d0c",
+   "config_hash": "19ceb61d567baf9aa8d22cc321a327742e83bacabfe3d9fc34a06be9fe67525f",
+   "scientific_hash": "d0666b533edcf0ec5d5535a389029cc9f364883f1db70aab07df522a4815ab66",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 360
+  },
+  "pp16_s361.yaml": {
+   "file_sha256": "1f362c64e11d2585112c8e1068d3f4330ecaa5e5118c77609089a77dfc996a22",
+   "config_hash": "bdba493cd94fba5d95b5b8578a637ba86a0cb8d52e27e5456e9f9293bd14ea5f",
+   "scientific_hash": "fa75495b4b6fc42f986a95fef2367087e04f8ab3085960dd3ff61d7d095b01a2",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 361
+  },
+  "pp16_s362.yaml": {
+   "file_sha256": "bca5b90a7552a940d4b5d56de03f9c76afea6cecfcfccd5fe52d5923b15d92b8",
+   "config_hash": "d678e6c28e8afb42a15dca76dd17b054309e656bc1f7275a7287423fcf6036e3",
+   "scientific_hash": "b1cd0978b70f09d1952e24acfeec225022904c774efdbdf866bbf8cceb73e8c4",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 362
+  },
+  "pp16_s363.yaml": {
+   "file_sha256": "ad946b8b1b7105c0ba227e27fadf83897952cc0770a5f3520dcdf463a5dc8b7d",
+   "config_hash": "e71310d8d3bcf1065d8f508d4b9426adea68bcf7abd50e76b8b0010345e4db31",
+   "scientific_hash": "a854769db9f659c7c727e881d2fde4d72ba5ff396b94fe2b0fe9a741f49fd530",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 363
+  },
+  "pp16_s364.yaml": {
+   "file_sha256": "55bcc8f7f59193c9e546b30eefb74b0288d444804ede9fe22dffac8676dc2023",
+   "config_hash": "486321c3f03b785ae25c6cde187324c88d5e7f1db31b07563e67fecf4ab99a9b",
+   "scientific_hash": "de060d8fcbcfc9492b45d8e92b18046de703108b282cc4335e6c93000af45596",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 364
+  },
+  "pp16_s365.yaml": {
+   "file_sha256": "a39b7971ac838a81f0f2ff23fb0910706fe91793a2f60cd964825069bb14eba1",
+   "config_hash": "6535bcf81883a2565ae0cc8f407b45d028742a2849bd1da8aa8c5b0c3112268c",
+   "scientific_hash": "94e635fd3d62068e8ca32a78f6c9721b5ad2e8b521dc6cff30389a08e69b1c21",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 365
+  },
+  "pp16_s366.yaml": {
+   "file_sha256": "5db3f15a655ebb08f2bd9751b212d5b70337899543830bffb68c830022283c09",
+   "config_hash": "429c7047cdfc666c57494b323dfc0bf0afac26abfd0e8616ee8556320354ada0",
+   "scientific_hash": "8cc72f3e2aef61041189c8415e917ca0fe46e4872e186b5ee9b43b6fefc6bc40",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 366
+  },
+  "pp16_s367.yaml": {
+   "file_sha256": "81482cb55c959dc630f600ed3ee343549d851214665f996fb36f36c2381da560",
+   "config_hash": "4d415e6beb976adcf36f7eb57732e24280a52181e0fafedc002ee0240c1465ab",
+   "scientific_hash": "55ddace3d361ecacbee43f5cd5ae24d6b3b38ecf2e296c7746a5da55747d4534",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 367
+  },
+  "pp16_s368.yaml": {
+   "file_sha256": "d61a80485abaf05cbfa5360787c3833395159250e00945708a89d5cb2a9d78b1",
+   "config_hash": "00563e9935f9288e0d3bc787ef5c27e785129d547b264c38354b6957023d6ea5",
+   "scientific_hash": "90556ac8711465bf768c268ee21d4a464e5933c4b6a4127f7429fc7df865abe2",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 368
+  },
+  "pp16_s369.yaml": {
+   "file_sha256": "d5536bc54f979abd8cb7a255f00fea4681bec9f69e7747f0a0869b3318f5aeee",
+   "config_hash": "2524c84a5fe85b7020dcd8b7f74c81c1bf4dcfd4d50ee40c16e799db10514eea",
+   "scientific_hash": "68b2bff619ce584325ab46318100e2ecbed89b486b7ea3718666fd0872e5f8be",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 369
+  },
+  "pp16_s370.yaml": {
+   "file_sha256": "c0f7d0c796bd1eb80ebe9a768509ec066ad4241f0a547407837cc7bc03db5270",
+   "config_hash": "40cf2255d859576c9ca0f140ffd212ab704c154a1f6555ebaf3473aa28c3d8d0",
+   "scientific_hash": "6155cc32bfeedcb2e9d893e48e84556be37129b4c89b7eda00ae62fe4d2f9220",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 370
+  },
+  "pp16_s371.yaml": {
+   "file_sha256": "febfd11e80e233153dc746007c4330b4d6a130458377066fd9e7c285a459346c",
+   "config_hash": "67fe07204d91d099c5741aa988fd40c26aa41bdc294e8f296ef207e2b3530ea2",
+   "scientific_hash": "3241eb02b2e7dcb01917e5bf459f37e37e8b4c884a694daee9a89ccd1df838c7",
+   "policy": "pp",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 371
+  },
+  "r_s300.yaml": {
+   "file_sha256": "6226afd4313b9ca0904d1707cf8b663360ed046146bb44ff2356120e666ca695",
+   "config_hash": "a0eb61a3a997dbaa7b3e26204d19a71a7de7f9ec2469cb4e772d8e104df8350d",
+   "scientific_hash": "7173947579f2c1072c0f7100ae663b59c53d35753cb88078e84d4afb2e689e62",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 300
+  },
+  "r_s301.yaml": {
+   "file_sha256": "83e151bdf7cb4a870040d7439b2ee82749eae1e0048d02014ad11f81d8047185",
+   "config_hash": "5c55a7f84e48edf298431e8f17c032f0fce6e238476eb0312c8b7df0214f8db4",
+   "scientific_hash": "d9d03ac236983816aee44ed820a3e7c0c5073065d925160c74c6a9b9d1d6db6a",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 301
+  },
+  "r_s302.yaml": {
+   "file_sha256": "c99d5341dd90b237232b1313e137886a124fac483d4ed1aeb876384f6be4481e",
+   "config_hash": "17507c57713b5b4f3ba48387e96c045ce3a7fe96010f736c1e65dc86b31316bd",
+   "scientific_hash": "92b220057317d29f1eeaac40372a3f04fc7b8c0fae0c9902e5f7e3a8a167263d",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 302
+  },
+  "r_s303.yaml": {
+   "file_sha256": "1a9446bc50919192efce893b842b939751863d00125eadc5ae1de5824c0c4d5f",
+   "config_hash": "bbc5dd876712924316e766fc0ab0d33985b1d07676449abe1ec76592d610091f",
+   "scientific_hash": "cc549c54a3c8bedb4cbf342272416d916150a1fcb58726c5e4ba537e9ac133df",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 303
+  },
+  "r_s304.yaml": {
+   "file_sha256": "0f748cc5e4e5c01991141664d5dd7c6d25a41a78e2a905bdc4990f2e83a483aa",
+   "config_hash": "c48576e19ce682ca73d5962104d9b560d5d6d58ef1242a01d868f04b583dd164",
+   "scientific_hash": "9ed3bbbd543eeb6c13505cd066e9f9bd20c2ed56445c5f6feeacced06ffc874c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 304
+  },
+  "r_s305.yaml": {
+   "file_sha256": "7a4e835f4576b3be3fd56e05ff2179dda3afad05b78179f551505a1732909cf1",
+   "config_hash": "c218148ccbb53a495c4e637bca8057f1eab776469ccd65eda264ea8a6e02fdd5",
+   "scientific_hash": "c85c752c2ae003ce5327a15f0059cdd1fe6f3d03137d9feeb2e370ed298cbbc3",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 305
+  },
+  "r_s306.yaml": {
+   "file_sha256": "ffe0e012a0989f482fceb8b1e7a7d5ef05efcb6d2bf5182dd095a207748aee9a",
+   "config_hash": "dda96db23bf81146aa91f4011730988a9228e727ffcfe21a4cfec5b59a334254",
+   "scientific_hash": "1b224f65a8ec214a49cb0894587c047d64dcde9ac4e790e672b7d869cebbe652",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 306
+  },
+  "r_s307.yaml": {
+   "file_sha256": "7396ac50befb9b73f9e46e08a617cabf583333c7a528199d4d2d2527d2caf941",
+   "config_hash": "a51e159c4ca53d77341a9e81cb4deca18807bc76bc2a5af9742fa9c4ab2cadab",
+   "scientific_hash": "2c953b4b515c69b5d338a01ba6d477fdf73a47eec2a07d45b2d5d64ce7bb0ac4",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 307
+  },
+  "r_s308.yaml": {
+   "file_sha256": "bea44b6f4baa711c7fbab0ab0839075848934927e40b649c78a61c6a96fd79ed",
+   "config_hash": "488215acc067285856d6827fd04e28edf3fdcd6e56e52b19c67d1fc01667a557",
+   "scientific_hash": "68391032549127fa8994f168d44db35798ed571d4ccfb5c68cf17d8bc354ca4d",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 308
+  },
+  "r_s309.yaml": {
+   "file_sha256": "6654e42636f3cee964e292c9c4a761682cb4a669a576298ce72514f8593ffdf7",
+   "config_hash": "95c743911c68bf1f9311687e93739be4965869a42713b911b3c7d0f8acbc42e4",
+   "scientific_hash": "6d1d45bd80515aaef1281d9eacc5d88973954e28f1ffa590f5284ab714806125",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 309
+  },
+  "r_s310.yaml": {
+   "file_sha256": "58e7dfe4ca5af86b432aac1412e447ffa97a24bb501936707daa7b255b61b92c",
+   "config_hash": "3c34c1f6a73af33bf5402ccac59b983bf28d59109adf49202bb64165e63a7b52",
+   "scientific_hash": "a7c266727366011bda4639d421c2e474f2a97ff6fdf9a1b267d4bd4a82eb1085",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 310
+  },
+  "r_s311.yaml": {
+   "file_sha256": "0ed5dd81a81f52c57e20183143c75817578fa2051e756a1db0d68eb519ea3e9f",
+   "config_hash": "d668bc137255cb744237d3100e86351d67e7ae65371c2bb1ef81414075176fe0",
+   "scientific_hash": "0b306f973ffc672a61469e63a9cd6c75a45fb70e54b3f2255aaf8dcc92800124",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 311
+  },
+  "r_s312.yaml": {
+   "file_sha256": "ad00fe34faa9757e0a5d173f9c7d4c1d1c03c50191a5199596bd5f6f452bb4d6",
+   "config_hash": "7b042aed3cf50b9ca1504f7f7cde6be068851cb1221bcd35346024d15cd3b62a",
+   "scientific_hash": "e8a6962f9dc55760819ac0fc4f4eb97cb59290911d28b12396a5d89a077c7de4",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 312
+  },
+  "r_s313.yaml": {
+   "file_sha256": "f3712183ff3990e7af878dfdbf5e5c1678c2ee9ffb55e40622ef8e5286ac4a66",
+   "config_hash": "540571c8c9042c11752c0b30e588cdf1dbfedd94b0b7632f73f02823c1b14368",
+   "scientific_hash": "0f262ebeaf0c919f7d1aba9ccba6579109472421f34b21808918c4bcc3ffa6ac",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 313
+  },
+  "r_s314.yaml": {
+   "file_sha256": "f5a07dd3d8d4ca08d35fe1598548f52200cf405ffe273aa8de017f2ca121ce9d",
+   "config_hash": "c9615c563d56e1d6151f37297dbea5bbc50ecb3735b8bd8f25674430ebe3ef40",
+   "scientific_hash": "5b90728bfa29e0481f93853a7e13ab40289b19df3ca573d69772c704309a16f5",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 314
+  },
+  "r_s315.yaml": {
+   "file_sha256": "77dd89f1dbda5903ca7ba0f3b3146f9e0e78c9cd5c87ca11b1ccabafb50c8e66",
+   "config_hash": "cfff6891c8215b2ce3ce328c876e1448af0e1c7822886f970d7320ea5b77db0d",
+   "scientific_hash": "35ef2b3e2cb59336d0d6ac46abbe306bd5f3b16a13346af093c69cc7d9a1c013",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 315
+  },
+  "r_s316.yaml": {
+   "file_sha256": "0d180e741fd2b74ca9dfb41c32395de60d9216f82617434cf62096d323559cca",
+   "config_hash": "3a393d7a067de4750879c2544c217cd3b0fac18ce0ca38ffe54486c354e84ec4",
+   "scientific_hash": "8ecb1bbf9280db89b9eb829833e8cff5a5cad4c8c09f467e7f2ad13a4cbfc45e",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 316
+  },
+  "r_s317.yaml": {
+   "file_sha256": "cacaaf023b33fa2e7f169e81c48a033441a067906583d90421269052ac7a93b0",
+   "config_hash": "b4cab8e56445b64f5ac81adb64142ae73de3d65c9939729d3591a890804e5796",
+   "scientific_hash": "b9e7f0408afd46ad16b65e05d691a13e2314f1305c41ba34d6e0672c5cebd87d",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 317
+  },
+  "r_s318.yaml": {
+   "file_sha256": "e634e56f718371a62a56f6d264815209e925734b7feb49f4605ad9153e74e034",
+   "config_hash": "1a4b2dec8f7d3eaaeb3a41f51cae9e23561b86efb4d95140f739c6591279b3d2",
+   "scientific_hash": "7105e64301a96ffe80ddaa671f90072a2bae5d085a0f161b1b897f093c196c53",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 318
+  },
+  "r_s319.yaml": {
+   "file_sha256": "33793e3be8c5ca1fd73d8633e3003d0c8acbb51fd0b0d9618823e2cfe68a1a07",
+   "config_hash": "66fee4a752b20946b0419cbade37e0029741943487cc4ad1f76b0035c1253679",
+   "scientific_hash": "b5834be1471298978355c1b8b0938d454ff8a4509d10cd737386597fe9d90b43",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 319
+  },
+  "r_s320.yaml": {
+   "file_sha256": "ff6d53435b7bf8325bcacdfeaf8362c94c9e779ffb766c43dd875ee6ef71ec7e",
+   "config_hash": "51ac8f1360876c29cab2d85df5e6ddfc700e5cbb93f7ae9395cb54058882ec2a",
+   "scientific_hash": "258a5deac5b5422cc2d69ae0d83c9cb69f31558cfedc8016629992e28dca76a8",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 320
+  },
+  "r_s321.yaml": {
+   "file_sha256": "9f1d7f5e8d615efb0dd075ed669fc07cdbe6749a5dcfcb2e2c0e18c36374ee4b",
+   "config_hash": "0451d0146e655da3272875766072b11f92b66bfcbfd17d3d47f59d6bceb3b8e7",
+   "scientific_hash": "6be830a2a6950010559208749e87557604a0cdfbd3cf4a560d48568efb70c606",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 321
+  },
+  "r_s322.yaml": {
+   "file_sha256": "7030cec24a7f98f3912ca5eee241bb39648f75921f55d828512ee9ceadb8aef0",
+   "config_hash": "7d8d0698c6e32c1b6a6c8bb7d8895617276226ab7c5f6ac9040553a594bd8e44",
+   "scientific_hash": "85d66eab1a636b5d56ca7a0ab41a1ae2f9b1212498c30efd05433652a94e330b",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 322
+  },
+  "r_s323.yaml": {
+   "file_sha256": "f6e8de93e80659b1cd47cca002cf4c7c47a8ca0b3237889974e2dd1b194cafb9",
+   "config_hash": "3579681ee3026ce821abd5e4c81bf1199b7aaa5932f4253e928e6dad26f6fda3",
+   "scientific_hash": "22290174bc0ba94de16ea9c9805e01c65d1558be622b352c94ff8e82317287d9",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 323
+  },
+  "r_s324.yaml": {
+   "file_sha256": "98c6a7d80908520e6ec2da4c64c481cddc91372e27d4558e84695e66ae30927e",
+   "config_hash": "6701f433e3beac7807dced99cfd24f3672b61287d36337522049040e7a84c75f",
+   "scientific_hash": "d0656f514089e319c70d4bd3d1b478489101a78a62de55466fc88200a2f1804d",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 324
+  },
+  "r_s325.yaml": {
+   "file_sha256": "14ec06d8b66a56d543b910d3e9249395291c2661b334e960f5bf58ef42d2b022",
+   "config_hash": "477ced58a63943268369c247ef6351f979402d478b101213d184d1340b2084b1",
+   "scientific_hash": "9176d7af48e741c575f2e96f5d17d7113271827f31bae84e0bcfa6cc43740c7d",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 325
+  },
+  "r_s326.yaml": {
+   "file_sha256": "c1cf52339a671831a0e4b525d5f9d208ba25629885cfd6f236221c0f55ba5c7d",
+   "config_hash": "d6c6272137d9d87cb0c22c59a69d4aa62b2f82c744b3864459f5c453894d1fb8",
+   "scientific_hash": "01dfe9030b12deea27683840ae6e2841762c038e2651345160938a802c6b50c9",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 326
+  },
+  "r_s327.yaml": {
+   "file_sha256": "18a154e04103ce37b7089100296d4de47f3524c87ce92dc0e3fbc9ffc355d353",
+   "config_hash": "9a30cbc4b64860b6aba708f0e9a1b450b2df6a5c39ddd51dc379cfccd7c766da",
+   "scientific_hash": "17da789b3b832d06474d9a60cc1ff7d82384c28f4209ccf29039168782bccdaf",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 327
+  },
+  "r_s328.yaml": {
+   "file_sha256": "d4e3e35bfbe640afa83ceb2f9c14a488ee08ac8aaccc289cd2a7cd784216faa6",
+   "config_hash": "01f4169a6c532666f18dbd3db7e921d549c126061a37b85b9aed1921fb063b3d",
+   "scientific_hash": "11fc6dc73c80e87fa65ff7ece0390ded28086ecfb5236d49575ed5d42b1ae734",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 328
+  },
+  "r_s329.yaml": {
+   "file_sha256": "d5edca3090ec1cf62e72a0418a365d9a50d40e3962be41740f008251559b1b76",
+   "config_hash": "b175c2c2c8251e9358bc539d27eaac8d6a7c0172077b71f76885cfdfbcc301e1",
+   "scientific_hash": "2180e42caf32b3e638221f914a1d4bb72edd5d5534e0e9da799766d291a81e8a",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 329
+  },
+  "r_s330.yaml": {
+   "file_sha256": "33c8e70a3bf14274e4cb51ac34d4d1e3cda54d1ac44ad09a71ad97b3fca77437",
+   "config_hash": "7497dd30810d6cd9de4ee517b8ff4bc2ca0b6df2d2f8589b774fd4e9d855d8de",
+   "scientific_hash": "8fb41df622202085577563cdd6284cadfd57c77c87b4ed4b8ecdceb29469ff71",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 330
+  },
+  "r_s331.yaml": {
+   "file_sha256": "f5845303e347dc5219cee6e585588c073f5105e6c72345c56f526bf954cfcc36",
+   "config_hash": "6d2e4954345da515bc13a9eca266b23a48502dfeb64d0eee410a3705535d9247",
+   "scientific_hash": "fbeed15539138117d0dfde6d62701a780ea0c5fa5146f539bd61f1f7136ccfc7",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 331
+  },
+  "r_s332.yaml": {
+   "file_sha256": "789656435607843509e18d61159f8f0ca9a25a931c2a3655341f1ad918b13c2f",
+   "config_hash": "874fc2cc8dfb73a95b8a04659c2b02cd2559a901f163e147496490e8d6d1e7d4",
+   "scientific_hash": "c614d818f3a57345ebd0ab507836e80e796668db7dbc7494b5db324fe875a285",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 332
+  },
+  "r_s333.yaml": {
+   "file_sha256": "c94f603bce297357621df700353a3cc731c3345d51392d4c7879ed5a144a1636",
+   "config_hash": "fa243ffaef64c3867f58cabc47922a310b8b0599f8ef04839689abd5faef88da",
+   "scientific_hash": "949787509e71b44d8a8aa9bc972b184aecdda7ca7b274f8efeac0532f9074b24",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 333
+  },
+  "r_s334.yaml": {
+   "file_sha256": "107290c02a2e30e100522f4e1ecceb48aa5ac58986e536853cb99847c05a37a4",
+   "config_hash": "7f5c1d3c69179bc1feac17491519fa0b067a33d6ae7b109b3004240787b634b3",
+   "scientific_hash": "9b0ce4be728aa69c4a62fb8aa1014d744734ee73832054d598f230a770908f9c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 334
+  },
+  "r_s335.yaml": {
+   "file_sha256": "eac268e837eeef31dd2aa6cf40213c687728056690b6a61720626f59a712e540",
+   "config_hash": "c60db0c17f46ab8304612cb63c83ad43fdf09be6812ec98288827375efdad479",
+   "scientific_hash": "b720ebe25e097fe19412996229dfd0ec22fe43afe28dfa607e74d46a77e6b717",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 335
+  },
+  "r_s336.yaml": {
+   "file_sha256": "6d4baf8c73d64db1650a88d1b4bbc2474e47d5ef134fd5f0582c5f46cd87e8b1",
+   "config_hash": "9fec3a196d9149df9f5c9a708209f8c3a5c15d36e4a88192cf4d3885a5618d62",
+   "scientific_hash": "83d102c01d0c8d0f80c54d1d6e1e7f19ed24306f6a8d7e92e11dee74d09ccf9c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 336
+  },
+  "r_s337.yaml": {
+   "file_sha256": "b306935a9f9e4601950f50f9910ce077990f9e102c5e5c1d60b0707b56d0ce21",
+   "config_hash": "505f1a87f08531714822d1516e637fbf06958b5ad44cf0989f879e46de90f61d",
+   "scientific_hash": "3809666b79ddad443bf17ea20e011c0e12a1a451dc3246509762733173a43ed4",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 337
+  },
+  "r_s338.yaml": {
+   "file_sha256": "544ae3f80760635abfae4a62647d8f8e40024ece8e3c737275a866ed3ebeb123",
+   "config_hash": "359d4c2ec1713a02960405629d56078740122ab128558b6c91c7f81f174fb7cd",
+   "scientific_hash": "54ed3b924ebda65078a10b92626e5e7bb749c36a1f37eeb31c417a77afb0e98c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 338
+  },
+  "r_s339.yaml": {
+   "file_sha256": "7fe70eaae8acfff631c228d97a3af1a07743349c8c5c87a336981788637c2177",
+   "config_hash": "82df17cf6ee2f878b0e701e51ed88ac5428cdebea3889476b62596922cb8bad8",
+   "scientific_hash": "a5c0b608c3a1be6b19e083d59f6695b2b18558126339d5ee912f488f7576253c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 339
+  },
+  "r_s340.yaml": {
+   "file_sha256": "b8469cf718d3573c57e716bcd66876d7a17ef70cc3488742a36c83f120a5ca03",
+   "config_hash": "3ea5364efde09e591a83f702d08bc382eb6fbbd1de7694db65fe5e43019e4c7e",
+   "scientific_hash": "dacbcd1b6f22ef22ac4f68248c22f7a220714759991309993aa7c9a1c4aae754",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 340
+  },
+  "r_s341.yaml": {
+   "file_sha256": "26a01ba59ff90a8f8aaf5d2ac94f0368bb1983682ebb4f1ee7d8eebc4d2233cc",
+   "config_hash": "401f161d736ee379d9e34c8fb2f82dcadde05cc9fff6dbb04af803f148136735",
+   "scientific_hash": "4604f5fed49bd5054e936bba4cfa6ea6c5e9873c89df7595a1122f8ee8293a26",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 341
+  },
+  "r_s342.yaml": {
+   "file_sha256": "6a82d40c129932af0d83c457e14578d078b533092062bd4a6fe2295d0407accb",
+   "config_hash": "b73ef64e8b0ed5467ba00168c2c18c2a8d7c468883502b889cb3ab8cc4eb8a46",
+   "scientific_hash": "f9351e85156dd39aaed4422f87730ec1d9f8627595327ea1fbaed06ed0fc7329",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 342
+  },
+  "r_s343.yaml": {
+   "file_sha256": "83af8340a699b9cbb8eed572e79cf37413743275d9fb437ab786e618d55cc4b4",
+   "config_hash": "46856b2c75ca1500d5cdd88880dea96ed831fb35d80ce5be0df0ed3238c1472a",
+   "scientific_hash": "9393ce0433572b2e5613b5faee08879ce83d9d8e95a68227c87486126adc6ee4",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 343
+  },
+  "r_s344.yaml": {
+   "file_sha256": "293117d5f2c3dd869664a09b44d55cdcf1fede5c8f9ca84a610370399d33b088",
+   "config_hash": "559bc9fb4e03e93e7343f57dca973a7f3b6841155752bd75eb85c99d7dbac84a",
+   "scientific_hash": "be076feebc670202b32cbc5bf84fe3a2073b7624e6b93847ebc5fff4dd901992",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 344
+  },
+  "r_s345.yaml": {
+   "file_sha256": "a9e73e946e11828d72019045190e6fd57163588baa290ecb96801216104f8cfe",
+   "config_hash": "ed7ae26471512167f9df9f85c2b623e2e51eadbb6ae33afff4889665c08003f5",
+   "scientific_hash": "20a64194b9f0e3e2590ec562807f356f6d593ce42d4d483be0cae8cd3f1b378f",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 345
+  },
+  "r_s346.yaml": {
+   "file_sha256": "581e9ae8e687adf2100b54b0a0d86b38e8855b120c0ae30895b62eaf2a62d215",
+   "config_hash": "4a36fbdf319d51a7a0a7e769be612ca4b9cd23b7cc314051222b79a5ab84e57c",
+   "scientific_hash": "0f0d3ee22aa4bfdb9042ab41361706c3a246575b31e64bedf816db7dcaa14437",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 346
+  },
+  "r_s347.yaml": {
+   "file_sha256": "e46171f61cc5e1b1319392f51f8408d21cf0727d1d1ddfbf7b5419bd47a17fb6",
+   "config_hash": "154849dc0a9ada3aaae5b185899350d6fd45ff214fe8b597b49ca508df679be7",
+   "scientific_hash": "b8798199a330cedc1f63386a85e4e79dc6064f1236d440dfccab4015be801a51",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 347
+  },
+  "r_s348.yaml": {
+   "file_sha256": "8ef5814b934c244171a27255ba4e1e39fd58047002e7fb15e20d75ed89d16431",
+   "config_hash": "4a28a2227c24eb39c49a02ad2f3ce31c87657ba5fba693de65130d429370a903",
+   "scientific_hash": "6f4a9eb1244df2d16eeefb756ef7d767352e914b9151f4d31a588ed72b0e7679",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 348
+  },
+  "r_s349.yaml": {
+   "file_sha256": "f2ea06431ea48c1705c071449dc080d2ef1d5e690d53770bc5e79c9c2c48bddd",
+   "config_hash": "77ed16b9adf14dfb431fa98d3ccd5a2d02d0e5a94aa681904badf0a4e6985e6b",
+   "scientific_hash": "8d6c2ac56061131658f7a0a370510178a640b6e16d45e76af649354468fc0cef",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 349
+  },
+  "r_s350.yaml": {
+   "file_sha256": "7839895f4f2b9d38bf1ad621b42aa5f52501a6368146c0d2ecf58ac1a29a33d8",
+   "config_hash": "0bb3fdc8d67da11d85d0818a58f0242482d4f82bfa13b8096fe003ed133e31c2",
+   "scientific_hash": "11eaf59266a579cb097c0486d93463b0d3ba47be56c22a71a99b6bd2203c2734",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 350
+  },
+  "r_s351.yaml": {
+   "file_sha256": "6cf94864b6e8ffeb1006bd75d55c2efce8e33fbcb0161a75670da3ee5c6b8063",
+   "config_hash": "84e66e745dd2fa69011895ceecbb19391d29c13997f303f729df212d3b707ef0",
+   "scientific_hash": "473812d3044fcadb19cf009d189fb6cdfe57cea8945c5c4a4075d860fbb91424",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 351
+  },
+  "r_s352.yaml": {
+   "file_sha256": "6777d7c397b67f4fd0401273a0d9c18573966989a3d69acaeed4e45f7c5f2334",
+   "config_hash": "7be18fec23b3d4af8a47dc967c7ec50bc5d5c72ceb2aa536cb840e3596f0cfe9",
+   "scientific_hash": "8e3f963a352a0ecb7cab11cc0956946fbe2fd0544a8a009953b10061927ff718",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 352
+  },
+  "r_s353.yaml": {
+   "file_sha256": "a8189516d122c1e1dafe6aef56b3458e3c66d5780bb945d6d1ca23911ee2e7aa",
+   "config_hash": "e62e45efcdbe1eb256f59689dc35f6fea7e2d2368de37b0677958ce13d4e0b8f",
+   "scientific_hash": "47ff24397dc0746d41ba2d5104bf7b1b67794213e27d43592f64c3606c07779e",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 353
+  },
+  "r_s354.yaml": {
+   "file_sha256": "5a522f212b68f7a13e2a290b82266b2274d20b23cea2b474a1a3afb7e372f6bf",
+   "config_hash": "b366e9e139b36002a9083947d2cace8357d6ba7e0046c806febddefb297ee3a4",
+   "scientific_hash": "48ec7f0004b739231ad945a0d8919f78d5eabbdf04f0595f0f60fd16ab3577db",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 354
+  },
+  "r_s355.yaml": {
+   "file_sha256": "807cc526fb08d91427aa24e199bdf62c3328dcebf98f4d5844731dfce0cacbeb",
+   "config_hash": "d6612d86dd1d36a4b63f72897f17827f45924a955a1022918bf08a368d0b91c7",
+   "scientific_hash": "28afebd5aa118ab3b22969577068c7b52eb97308dc723986c7c42d1e2615a75e",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 355
+  },
+  "r_s356.yaml": {
+   "file_sha256": "043567080b829f4af3da73c33e0f0f5d9256b51045977d0a37b04b8467605fe1",
+   "config_hash": "e5ba00d2458634fd218a100233454bec66a6083e47adfc564e6eff982969de2c",
+   "scientific_hash": "2a9b5b3eee4e317c940c5f4d3e551923a646c1f28472f81b8bccfefac32e2db0",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 356
+  },
+  "r_s357.yaml": {
+   "file_sha256": "df9e36bbbc409e706b136f4b433da9d32409357b176cf0b5bcae0bef824872cb",
+   "config_hash": "79f12f65678d7fe0eeb81e02b8feb9f8968804a7df3b2b298e811d127d314ad8",
+   "scientific_hash": "dd1e089a4b7437ea9152f8c67b381416115f61fad93fb6c25ed13788d8ff54fc",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 357
+  },
+  "r_s358.yaml": {
+   "file_sha256": "519da99dd72c158cac4d00068e25144f7457cffc892ae96ecbca9f3f9e246fc4",
+   "config_hash": "d2cf9e02dbfc4c460f0eff2515a21a3a5322943a33a022e1dc4a2de2666f128a",
+   "scientific_hash": "b04ec774b3d0986c9633a014b5ff38f0ae3479b12f6d9020ca8835bf219697f3",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 358
+  },
+  "r_s359.yaml": {
+   "file_sha256": "8771ed951da59c7d3caf17ef3ecff8abb79534cc3c6716a3b7b6a84e4caccf51",
+   "config_hash": "62ec852a0fc09041356390679079e3a58bce60f981a3b4722a8fe1ec046b70fb",
+   "scientific_hash": "416e53758321bdfb0a83010a3da46fd1185596adfbd8807c7c20a0b726b113f3",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 359
+  },
+  "r_s360.yaml": {
+   "file_sha256": "32721d1890bf75a128d0f66279b792108e05ce4cbc7ff173c1337c8e38b3de8b",
+   "config_hash": "e796cf801e269261d35ce3b10fec5efe8c282808b17ec8151dd7d21fb675a918",
+   "scientific_hash": "7b51e3b8f3d12203ba369f81251afa4b22ee006931f197952c0cb46e60f75ea0",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 360
+  },
+  "r_s361.yaml": {
+   "file_sha256": "4b069d3c7e67acabbbc6acccc3a16695bc7e860812512f9775e077b4862f523d",
+   "config_hash": "b813ee228fe042f17aa660fd68510dd7b73975989284bbb2c2bfb4b34895efb2",
+   "scientific_hash": "0b3de08b6edf38981e3e904dc42e454d91da40cfd1d29993326efbf9e9400593",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 361
+  },
+  "r_s362.yaml": {
+   "file_sha256": "38d262f9e95bb3818a50c43f0b84f52d2480392c7b340575b6ad223d483337e7",
+   "config_hash": "49cb4ad23bc7290d01317c3c92119677c9168e0c689769582a2bb32c5ca475ff",
+   "scientific_hash": "aa28f2a1705eecb48c6ac4d5aa899bc86372f29a69e90366ece1ba990415ec90",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 362
+  },
+  "r_s363.yaml": {
+   "file_sha256": "5c387eb848a644fc2a94ca5ceebe0c6728559d2f59330a0a14e0997d9b998de4",
+   "config_hash": "13b9b43ba5ca7eb26462bbc112216737b12ab10fd19a0155c6bdcc5a8475f9c9",
+   "scientific_hash": "bbeebfd9d2ed07a4d4f896f7bc6853672833b9c54d2f264a464d8273d205e5b3",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 363
+  },
+  "r_s364.yaml": {
+   "file_sha256": "04363a96f31451d99dc3483e4400e265625fcad20f647f7fcac9a2a93fb3e3e9",
+   "config_hash": "9626ea688af362fcb55bafbed1be49125fbffe2fad5bb662be7e5b812491bc3f",
+   "scientific_hash": "dcb5f522ca342de803766fd752999f2eb54820489f268a0bc572b8a37466ee5c",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 364
+  },
+  "r_s365.yaml": {
+   "file_sha256": "d958f93d199eb887715808583c4520ce34cb3997c626d585f3efc43545bc9220",
+   "config_hash": "be17556f760e4ef3c63f9d381c3ca3597143ab6436e7eb87698f69bc189d90b7",
+   "scientific_hash": "8cec588abbe75b5256907c00dc884e9e12f49c2294156f11f12338b8e8b123e7",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 365
+  },
+  "r_s366.yaml": {
+   "file_sha256": "5b2b02a0d11e90b235ba826d930d2396982230a74a640a2e9cc29bcb0c256ce1",
+   "config_hash": "3607a411c2e07b8135294872dd3a317197728f82079d2f6a76df20d1c3a019f3",
+   "scientific_hash": "e729a8cddfa693b58af36fbccea86bd5b826d4bec83c9b3b705b6343d78a8983",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 366
+  },
+  "r_s367.yaml": {
+   "file_sha256": "d773120ef3c56a28ea4169f14f8b2bbf87728233ff4595d65ce547943427b2bc",
+   "config_hash": "6441be4e182da434b82f826670e79548ab4c7fbe447fa05e1cc7e601dd1d39d8",
+   "scientific_hash": "560083904dcdc3d342fe02bd2c437b89f530f9a04a5dcf94f2904d1e61b32875",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 367
+  },
+  "r_s368.yaml": {
+   "file_sha256": "185788fbeda75a7d0dd7548cad3450dfc1dbf85edad68e1a35ffb97477f202c0",
+   "config_hash": "77f341c0989bfa913163876e519e113597521fef712b5f1956812537981f076e",
+   "scientific_hash": "3fab01496a7e8d299493cd774f4f399e74dcab0b06886d9f16ab39659ef7649b",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 368
+  },
+  "r_s369.yaml": {
+   "file_sha256": "15d8e33950fc3cb510429d4209e4450a7bf0d07141e820ca78c9b09a9606accd",
+   "config_hash": "8cd4df3320045021d6e9c8757cb02a13653b52b252880faec9a6795625a61d20",
+   "scientific_hash": "7cc0be3e10866202006d1284e22809f06e74530659f43502edcdd7c703ee9dd2",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 369
+  },
+  "r_s370.yaml": {
+   "file_sha256": "9aa995de59d6547965e224185f92d103da642d4132b30f0664fc916a1e5f2343",
+   "config_hash": "60fb3ed0a3becb06a3159a1ed9ffbed52fd9c2fc24f0fb8ae65fb1792be18cc7",
+   "scientific_hash": "22d301b1e37320519004b8a61fd30c7a2cbeb3449ce053b9cbea46d540334704",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 370
+  },
+  "r_s371.yaml": {
+   "file_sha256": "c462a42f753e6138a9c7110e044a17c9cceebc33d4e4e040cee2573580d704ea",
+   "config_hash": "5ff6f585f0ae8185d86f57ddb60b5e783362e43163bb470500d3c9cf266ec842",
+   "scientific_hash": "7112d1dd2d4ec80de51353aac7d2d57781ac37fe1a09684e2af0ad4da505b5ef",
+   "policy": "r",
+   "calibration_id": "pool-v3-small8",
+   "root_seed": 371
+  }
+ }
+}
