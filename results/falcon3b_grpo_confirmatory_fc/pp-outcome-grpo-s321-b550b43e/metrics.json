@@ -1,0 +1,364 @@
+{
+ "aulc": 0.6859375,
+ "aulc_per_skill": {
+  "craft_structure.cross_text_connections": 0.8354166666666666,
+  "craft_structure.text_structure": 0.815625,
+  "craft_structure.words_in_context": 0.7145833333333333,
+  "expression_of_ideas.rhetorical_synthesis": 0.8583333333333334,
+  "expression_of_ideas.transitions": 0.51875,
+  "information_ideas.central_ideas": 0.878125,
+  "information_ideas.command_of_evidence_textual": 0.8385416666666667,
+  "information_ideas.inferences": 0.71875,
+  "standard_english.boundaries": 0.31145833333333334,
+  "standard_english.form_structure_sense": 0.3697916666666667
+ },
+ "counters": {
+  "accepted_targets": 0,
+  "consecutive_no_gradient": 0,
+  "feedback_failed": 0,
+  "leaks": 0,
+  "no_gradient_updates": 0,
+  "pool_low": 0,
+  "regenerations": 0
+ },
+ "final_accuracy": 0.4716666666666667,
+ "initial_accuracy": 0.5633333333333334,
+ "primary_set": "e2",
+ "splits": {
+  "e2": {
+   "0": {
+    "accuracy": 0.5633333333333334,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.7,
+     "craft_structure.text_structure": 0.7,
+     "craft_structure.words_in_context": 0.5666666666666667,
+     "expression_of_ideas.rhetorical_synthesis": 0.7666666666666667,
+     "expression_of_ideas.transitions": 0.2,
+     "information_ideas.central_ideas": 0.8333333333333334,
+     "information_ideas.command_of_evidence_textual": 0.7833333333333333,
+     "information_ideas.inferences": 0.5,
+     "standard_english.boundaries": 0.26666666666666666,
+     "standard_english.form_structure_sense": 0.31666666666666665
+    },
+    "presentations": 0,
+    "unparseable_rate": 0.20833333333333334
+   },
+   "5": {
+    "accuracy": 0.6916666666666667,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.8666666666666667,
+     "craft_structure.text_structure": 0.8666666666666667,
+     "craft_structure.words_in_context": 0.7333333333333333,
+     "expression_of_ideas.rhetorical_synthesis": 0.85,
+     "expression_of_ideas.transitions": 0.43333333333333335,
+     "information_ideas.central_ideas": 0.9666666666666667,
+     "information_ideas.command_of_evidence_textual": 0.8166666666666667,
+     "information_ideas.inferences": 0.7333333333333333,
+     "standard_english.boundaries": 0.26666666666666666,
+     "standard_english.form_structure_sense": 0.38333333333333336
+    },
+    "presentations": 160,
+    "unparseable_rate": 0.0033333333333333335
+   },
+   "10": {
+    "accuracy": 0.735,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.8666666666666667,
+     "craft_structure.text_structure": 0.9,
+     "craft_structure.words_in_context": 0.7666666666666667,
+     "expression_of_ideas.rhetorical_synthesis": 0.95,
+     "expression_of_ideas.transitions": 0.5333333333333333,
+     "information_ideas.central_ideas": 0.9833333333333333,
+     "information_ideas.command_of_evidence_textual": 0.9,
+     "information_ideas.inferences": 0.75,
+     "standard_english.boundaries": 0.35,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 320,
+    "unparseable_rate": 0.0
+   },
+   "15": {
+    "accuracy": 0.7383333333333333,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.9166666666666666,
+     "craft_structure.text_structure": 0.8833333333333333,
+     "craft_structure.words_in_context": 0.7333333333333333,
+     "expression_of_ideas.rhetorical_synthesis": 0.95,
+     "expression_of_ideas.transitions": 0.6,
+     "information_ideas.central_ideas": 0.95,
+     "information_ideas.command_of_evidence_textual": 0.9166666666666666,
+     "information_ideas.inferences": 0.7666666666666667,
+     "standard_english.boundaries": 0.31666666666666665,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 480,
+    "unparseable_rate": 0.0
+   },
+   "20": {
+    "accuracy": 0.7466666666666667,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.9166666666666666,
+     "craft_structure.text_structure": 0.9166666666666666,
+     "craft_structure.words_in_context": 0.75,
+     "expression_of_ideas.rhetorical_synthesis": 0.8833333333333333,
+     "expression_of_ideas.transitions": 0.6,
+     "information_ideas.central_ideas": 0.95,
+     "information_ideas.command_of_evidence_textual": 0.9166666666666666,
+     "information_ideas.inferences": 0.8166666666666667,
+     "standard_english.boundaries": 0.36666666666666664,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 640,
+    "unparseable_rate": 0.0
+   },
+   "25": {
+    "accuracy": 0.755,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.9333333333333333,
+     "craft_structure.text_structure": 0.9,
+     "craft_structure.words_in_context": 0.7333333333333333,
+     "expression_of_ideas.rhetorical_synthesis": 0.8833333333333333,
+     "expression_of_ideas.transitions": 0.6333333333333333,
+     "information_ideas.central_ideas": 0.9666666666666667,
+     "information_ideas.command_of_evidence_textual": 0.9166666666666666,
+     "information_ideas.inferences": 0.85,
+     "standard_english.boundaries": 0.3333333333333333,
+     "standard_english.form_structure_sense": 0.4
+    },
+    "presentations": 800,
+    "unparseable_rate": 0.005
+   },
+   "30": {
+    "accuracy": 0.7283333333333334,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.9,
+     "craft_structure.text_structure": 0.8833333333333333,
+     "craft_structure.words_in_context": 0.75,
+     "expression_of_ideas.rhetorical_synthesis": 0.85,
+     "expression_of_ideas.transitions": 0.6,
+     "information_ideas.central_ideas": 0.9166666666666666,
+     "information_ideas.command_of_evidence_textual": 0.8666666666666667,
+     "information_ideas.inferences": 0.7833333333333333,
+     "standard_english.boundaries": 0.2833333333333333,
+     "standard_english.form_structure_sense": 0.45
+    },
+    "presentations": 960,
+    "unparseable_rate": 0.03
+   },
+   "35": {
+    "accuracy": 0.575,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.6833333333333333,
+     "craft_structure.text_structure": 0.5833333333333334,
+     "craft_structure.words_in_context": 0.7166666666666667,
+     "expression_of_ideas.rhetorical_synthesis": 0.8,
+     "expression_of_ideas.transitions": 0.48333333333333334,
+     "information_ideas.central_ideas": 0.6,
+     "information_ideas.command_of_evidence_textual": 0.6666666666666666,
+     "information_ideas.inferences": 0.5833333333333334,
+     "standard_english.boundaries": 0.2833333333333333,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 1120,
+    "unparseable_rate": 0.0016666666666666668
+   },
+   "40": {
+    "accuracy": 0.4716666666666667,
+    "n": 600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.5,
+     "craft_structure.text_structure": 0.48333333333333334,
+     "craft_structure.words_in_context": 0.5,
+     "expression_of_ideas.rhetorical_synthesis": 0.6333333333333333,
+     "expression_of_ideas.transitions": 0.3333333333333333,
+     "information_ideas.central_ideas": 0.55,
+     "information_ideas.command_of_evidence_textual": 0.6333333333333333,
+     "information_ideas.inferences": 0.43333333333333335,
+     "standard_english.boundaries": 0.31666666666666665,
+     "standard_english.form_structure_sense": 0.3333333333333333
+    },
+    "presentations": 1280,
+    "unparseable_rate": 0.0
+   }
+  },
+  "s": {
+   "0": {
+    "accuracy": 0.421875,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.35,
+     "craft_structure.text_structure": 0.525,
+     "craft_structure.words_in_context": 0.275,
+     "expression_of_ideas.rhetorical_synthesis": 0.69375,
+     "expression_of_ideas.transitions": 0.1375,
+     "information_ideas.central_ideas": 0.73125,
+     "information_ideas.command_of_evidence_textual": 0.575,
+     "information_ideas.inferences": 0.44375,
+     "standard_english.boundaries": 0.275,
+     "standard_english.form_structure_sense": 0.2125
+    },
+    "presentations": 0,
+    "unparseable_rate": 0.285625
+   },
+   "5": {
+    "accuracy": 0.58875,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.7,
+     "craft_structure.text_structure": 0.7125,
+     "craft_structure.words_in_context": 0.6375,
+     "expression_of_ideas.rhetorical_synthesis": 0.8625,
+     "expression_of_ideas.transitions": 0.325,
+     "information_ideas.central_ideas": 0.85625,
+     "information_ideas.command_of_evidence_textual": 0.56875,
+     "information_ideas.inferences": 0.7125,
+     "standard_english.boundaries": 0.25625,
+     "standard_english.form_structure_sense": 0.25625
+    },
+    "presentations": 160,
+    "unparseable_rate": 0.009375
+   },
+   "10": {
+    "accuracy": 0.62,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.78125,
+     "craft_structure.text_structure": 0.75,
+     "craft_structure.words_in_context": 0.61875,
+     "expression_of_ideas.rhetorical_synthesis": 0.88125,
+     "expression_of_ideas.transitions": 0.36875,
+     "information_ideas.central_ideas": 0.8875,
+     "information_ideas.command_of_evidence_textual": 0.6375,
+     "information_ideas.inferences": 0.7375,
+     "standard_english.boundaries": 0.28125,
+     "standard_english.form_structure_sense": 0.25625
+    },
+    "presentations": 320,
+    "unparseable_rate": 0.0
+   },
+   "15": {
+    "accuracy": 0.654375,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.825,
+     "craft_structure.text_structure": 0.8,
+     "craft_structure.words_in_context": 0.68125,
+     "expression_of_ideas.rhetorical_synthesis": 0.91875,
+     "expression_of_ideas.transitions": 0.39375,
+     "information_ideas.central_ideas": 0.90625,
+     "information_ideas.command_of_evidence_textual": 0.65625,
+     "information_ideas.inferences": 0.7625,
+     "standard_english.boundaries": 0.3125,
+     "standard_english.form_structure_sense": 0.2875
+    },
+    "presentations": 480,
+    "unparseable_rate": 0.0
+   },
+   "20": {
+    "accuracy": 0.673125,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.80625,
+     "craft_structure.text_structure": 0.85,
+     "craft_structure.words_in_context": 0.71875,
+     "expression_of_ideas.rhetorical_synthesis": 0.925,
+     "expression_of_ideas.transitions": 0.4125,
+     "information_ideas.central_ideas": 0.91875,
+     "information_ideas.command_of_evidence_textual": 0.6875,
+     "information_ideas.inferences": 0.80625,
+     "standard_english.boundaries": 0.25625,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 640,
+    "unparseable_rate": 0.000625
+   },
+   "25": {
+    "accuracy": 0.683125,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.84375,
+     "craft_structure.text_structure": 0.85,
+     "craft_structure.words_in_context": 0.675,
+     "expression_of_ideas.rhetorical_synthesis": 0.9125,
+     "expression_of_ideas.transitions": 0.45,
+     "information_ideas.central_ideas": 0.93125,
+     "information_ideas.command_of_evidence_textual": 0.7625,
+     "information_ideas.inferences": 0.84375,
+     "standard_english.boundaries": 0.2125,
+     "standard_english.form_structure_sense": 0.35
+    },
+    "presentations": 800,
+    "unparseable_rate": 0.001875
+   },
+   "30": {
+    "accuracy": 0.64875,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.70625,
+     "craft_structure.text_structure": 0.825,
+     "craft_structure.words_in_context": 0.69375,
+     "expression_of_ideas.rhetorical_synthesis": 0.875,
+     "expression_of_ideas.transitions": 0.475,
+     "information_ideas.central_ideas": 0.9,
+     "information_ideas.command_of_evidence_textual": 0.7125,
+     "information_ideas.inferences": 0.775,
+     "standard_english.boundaries": 0.2125,
+     "standard_english.form_structure_sense": 0.3125
+    },
+    "presentations": 960,
+    "unparseable_rate": 0.055625
+   },
+   "35": {
+    "accuracy": 0.506875,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.675,
+     "craft_structure.text_structure": 0.55,
+     "craft_structure.words_in_context": 0.61875,
+     "expression_of_ideas.rhetorical_synthesis": 0.625,
+     "expression_of_ideas.transitions": 0.38125,
+     "information_ideas.central_ideas": 0.5625,
+     "information_ideas.command_of_evidence_textual": 0.56875,
+     "information_ideas.inferences": 0.55625,
+     "standard_english.boundaries": 0.26875,
+     "standard_english.form_structure_sense": 0.2625
+    },
+    "presentations": 1120,
+    "unparseable_rate": 0.001875
+   },
+   "40": {
+    "accuracy": 0.419375,
+    "n": 1600,
+    "per_skill": {
+     "craft_structure.cross_text_connections": 0.49375,
+     "craft_structure.text_structure": 0.4125,
+     "craft_structure.words_in_context": 0.5,
+     "expression_of_ideas.rhetorical_synthesis": 0.50625,
+     "expression_of_ideas.transitions": 0.2875,
+     "information_ideas.central_ideas": 0.45625,
+     "information_ideas.command_of_evidence_textual": 0.525,
+     "information_ideas.inferences": 0.46875,
+     "standard_english.boundaries": 0.28125,
+     "standard_english.form_structure_sense": 0.2625
+    },
+    "presentations": 1280,
+    "unparseable_rate": 0.0
+   }
+  }
+ },
+ "table_rows": {
+  "eval_results": 19800,
+  "feedback_events": 0,
+  "selection_events": 1280,
+  "tracker_states": 400,
+  "training_updates": 40
+ }
+}

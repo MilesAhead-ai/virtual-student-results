@@ -183,4 +183,4 @@ GPUs, four vLLM servers), so the study takes about 15–16 h. There are no paid 
 
 ## 11. Changes after freezing
 
-None yet.
+None. Results: CONFIRMATORY_FC_RESULTS.md (2026-12-13).
