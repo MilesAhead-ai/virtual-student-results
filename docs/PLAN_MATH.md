@@ -1,0 +1,65 @@
+# Plan: moving the study to competition mathematics (started 2026-12-13)
+
+**Why.** The owner decided to move from SAT Reading and Writing to mathematics. The purpose is the
+experiment: to test the study's hypotheses on a second domain, not to build product features. SAT
+reading is where FINDINGS #71 leaves it:
+- targeted selection gives a small speed-up of about 1–2 points;
+- panel vs single model is not supported;
+- the tutor line's training value comes from the answer.
+
+The hypotheses to test in mathematics:
+1. **Targeting.** Choosing items near predicted success 0.5 speeds learning over random choice (PP vs R).
+2. **Panel vs single model.** Panel-calibrated difficulty beats a single strong model's rating (PP vs PJ).
+3. **Tutor.** AI-tutor explanations make the student learn, measured without help.
+
+## What exists
+
+The data lives in the competitive repo (`/efs/claude_projs/competitive`, Qiang Zhou's; local git, not ours
+to change). Database `competitive_math` on port 5433 has 2,456 items.
+
+| source | items | notes |
+|---|---|---|
+| AMC 12 (2000–) | 1,259 | 5-choice |
+| AIME (1983–) | 1,065 | integer 0–999 |
+| AI-generated (in the DB) | 132 | |
+| original AMC 12 mock papers | 75 | 3 × 25, verified solutions |
+| AIME study booklets | 143 | 21 topics, each with lecture, practice, hints and solutions |
+
+- Every real item carries an Opus skill label: 27 leaf skills, about 2 per item.
+- Every real item also has an `irt_difficulty` from a 6-model Ollama panel, run 2026-06-22…27:
+  gemma2:2b, llama3.2:3b, phi3:3.8b, llama3.1:8b, qwen2:7b, qwen3:8b.
+  - Overall accuracy is 0.26.
+  - Five of the six members are near chance on labels 2–5 (6–15%).
+  - Only qwen3:8b separates the items (D1–D3 about 0.9, D5 0.44), so the calibration is weak.
+- A copy of the 2,324 real items is at `data/raw/math_v0/real_items.jsonl` (sha256 `76dbf19cead0cd60…`).
+  It is not committed, and the items are MAA material, so they stay off GitHub like the SAT items.
+
+## What changes from the SAT setting
+
+- **Answers are checked exactly.** A letter for AMC, an integer for AIME. No LLM key check is needed,
+  and the rewards are clean.
+- **Reasoning is long.** Answers need thousands of tokens, not 9–650 characters. Rollout cost grows
+  accordingly.
+- **The pool is small.** There are about 2,300 real items. The SAT pool had more than 20,000, and
+  40 × 32 presentations already use 1,280 items. Generation with exact answer verification is the
+  likely way to extend it.
+- **The panel must be stronger.** The current one has almost no information above the easiest items.
+
+## Steps
+
+| step | what | status |
+|---|---|---|
+| 0a | Student screen: 8 candidates, greedy, all 2,324 real items, ≤ 8,192 tokens (`scripts/math_screen.py`, `run_math_screen.sh`). Accuracy by contest and problem position; accuracy within 1k/2k/4k/8k tokens; correlation with the existing calibration | running 2026-12-13 |
+| 0b | Complete and strengthen the panel: the 2 missing members (deepseek-r1:8b, qwen3:14b) and stronger ones, so items above AMC #10 get information | next |
+| 1 | Choose the student, the token budget and the pool plan from 0a/0b | |
+| 2 | Development R vs PP vs PJ, then a pre-registered study | |
+
+Candidates in 0a:
+- Qwen3-8B and Qwen3-4B, thinking off;
+- Olmo-3-7B-Instruct and -SFT;
+- Falcon3-7B and -3B;
+- Ministral-8B;
+- SmolLM3-3B, thinking off.
+
+Panel families still matter: a student from a panel family would share its calibration's blind spots. The
+choice is made in step 1.
