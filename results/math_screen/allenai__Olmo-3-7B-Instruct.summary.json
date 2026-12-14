@@ -1,0 +1,95 @@
+{
+ "model": "allenai/Olmo-3-7B-Instruct",
+ "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+ "no_think": false,
+ "max_tokens": 8192,
+ "items": 2324,
+ "seconds": 17068,
+ "all": {
+  "n": 2324,
+  "strict": 0.591,
+  "lenient": 0.691
+ },
+ "by_contest": {
+  "amc_12": {
+   "n": 1259,
+   "strict": 0.696,
+   "lenient": 0.797
+  },
+  "aime": {
+   "n": 1065,
+   "strict": 0.467,
+   "lenient": 0.565
+  }
+ },
+ "by_band": {
+  "AMC 1-10": {
+   "n": 508,
+   "strict": 0.872,
+   "lenient": 0.913
+  },
+  "AMC 11-20": {
+   "n": 504,
+   "strict": 0.663,
+   "lenient": 0.782
+  },
+  "AMC 21-25": {
+   "n": 247,
+   "strict": 0.401,
+   "lenient": 0.587
+  },
+  "AIME 1-5": {
+   "n": 355,
+   "strict": 0.721,
+   "lenient": 0.786
+  },
+  "AIME 6-10": {
+   "n": 355,
+   "strict": 0.465,
+   "lenient": 0.58
+  },
+  "AIME 11-15": {
+   "n": 355,
+   "strict": 0.214,
+   "lenient": 0.33
+  }
+ },
+ "by_label": {
+  "1": {
+   "n": 172,
+   "strict": 0.959,
+   "lenient": 0.965
+  },
+  "2": {
+   "n": 559,
+   "strict": 0.859,
+   "lenient": 0.898
+  },
+  "3": {
+   "n": 736,
+   "strict": 0.673,
+   "lenient": 0.774
+  },
+  "4": {
+   "n": 686,
+   "strict": 0.313,
+   "lenient": 0.484
+  },
+  "5": {
+   "n": 171,
+   "strict": 0.105,
+   "lenient": 0.205
+  }
+ },
+ "parse_rate": 0.673,
+ "truncated": 0.205,
+ "median_chars": 7152,
+ "median_tokens": 2679,
+ "lenient_within_tokens": {
+  "1024": 0.208,
+  "2048": 0.38,
+  "4096": 0.559,
+  "8192": 0.691
+ },
+ "spearman_irt_vs_correct": -0.456
+}
