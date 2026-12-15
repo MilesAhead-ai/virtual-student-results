@@ -1,0 +1,20 @@
+{
+ "model": "gemma2:2b",
+ "backend": "ollama",
+ "think": null,
+ "items": 2324,
+ "all": 0.094,
+ "amc_12": 0.173,
+ "aime": 0.0,
+ "by_band": {
+  "AMC 1-10": 0.207,
+  "AMC 11-20": 0.139,
+  "AMC 21-25": 0.174,
+  "AIME 1-5": 0.0,
+  "AIME 6-10": 0.0,
+  "AIME 11-15": 0.0
+ },
+ "parse_rate": 0.491,
+ "truncated": 0.013,
+ "median_tokens": 378
+}

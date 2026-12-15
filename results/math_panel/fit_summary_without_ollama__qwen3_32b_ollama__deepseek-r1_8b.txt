@@ -1,0 +1,14 @@
+math panel fit: 12 members, 2324 items, converged True in 44 iterations
+member θ: phi3_3.8b -3.72, gemma2_2b -2.87, mistralai__Ministral-8B-Instruct-2410 -2.11, llama3.2_3b -1.96, llama3.1_8b -1.92, tiiuae__Falcon3-3B-Instruct -1.92, qwen2_7b -1.63, tiiuae__Falcon3-7B-Instruct -0.94, HuggingFaceTB__SmolLM3-3B__nothink -0.68, Qwen__Qwen3-4B__nothink -0.39, Qwen__Qwen3-8B__nothink +0.11, qwen3_14b +0.41
+b: mean +0.01, sd 1.27; items answered by no member 510, by every member 4
+mean b by band: AMC 1-10 -1.24  AMC 11-20 -0.27  AMC 21-25 +0.22  AIME 1-5 +0.11  AIME 6-10 +0.77  AIME 11-15 +1.18
+
+held out allenai__Olmo-3-7B-Instruct-SFT: accuracy 0.344, θ -0.83 (sd 0.05)
+  AUC for a wrong answer: new panel b 0.878; old 6-member irt_difficulty 0.807
+  calibration: mean predicted success 0.344 vs observed 0.344
+  items with predicted success 0.3–0.7: 993; by band: AMC 1-10 265, AMC 11-20 310, AMC 21-25 111, AIME 1-5 168, AIME 6-10 98, AIME 11-15 41
+
+held out allenai__Olmo-3-7B-Instruct: accuracy 0.691, θ +1.10 (sd 0.05)
+  AUC for a wrong answer: new panel b 0.824; old 6-member irt_difficulty 0.783
+  calibration: mean predicted success 0.690 vs observed 0.691
+  items with predicted success 0.3–0.7: 1081; by band: AMC 1-10 55, AMC 11-20 161, AMC 21-25 131, AIME 1-5 164, AIME 6-10 256, AIME 11-15 314

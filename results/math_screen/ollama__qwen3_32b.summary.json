@@ -1,0 +1,20 @@
+{
+ "model": "qwen3:32b",
+ "backend": "ollama",
+ "think": false,
+ "items": 2324,
+ "all": 0.538,
+ "amc_12": 0.643,
+ "aime": 0.414,
+ "by_band": {
+  "AMC 1-10": 0.821,
+  "AMC 11-20": 0.597,
+  "AMC 21-25": 0.372,
+  "AIME 1-5": 0.639,
+  "AIME 6-10": 0.406,
+  "AIME 11-15": 0.197
+ },
+ "parse_rate": 0.765,
+ "truncated": 0.174,
+ "median_tokens": 1539
+}

@@ -49,8 +49,8 @@ to change). Database `competitive_math` on port 5433 has 2,456 items.
 
 | step | what | status |
 |---|---|---|
-| 0a | Student screen: 8 candidates, greedy, all 2,324 real items, ≤ 8,192 tokens (`scripts/math_screen.py`, `run_math_screen.sh`). Accuracy by contest and problem position; accuracy within 1k/2k/4k/8k tokens; correlation with the existing calibration | running 2026-12-13 |
-| 0b | Complete and strengthen the panel: the 2 missing members (deepseek-r1:8b, qwen3:14b) and stronger ones, so items above AMC #10 get information | next |
+| 0a | Student screen: 8 candidates, greedy, all 2,324 real items, ≤ 8,192 tokens (`scripts/math_screen.py`, `run_math_screen.sh`). Accuracy by contest and problem position; accuracy within 1k/2k/4k/8k tokens; correlation with the existing calibration | done (MATH_SCREEN.md): student Olmo-3-7B-Instruct-SFT (owner, 12-14) |
+| 0b | Strengthen the panel (13 members; deepseek-r1 excluded for truncation) and fit it | done 12-15: student AUC 0.881, 884 items in band (MATH_SCREEN.md) |
 | 1 | Choose the student, the token budget and the pool plan from 0a/0b | |
 | 2 | Development R vs PP vs PJ, then a pre-registered study | |
 

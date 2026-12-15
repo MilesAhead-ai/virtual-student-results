@@ -1,0 +1,20 @@
+{
+ "model": "phi3:3.8b",
+ "backend": "ollama",
+ "think": null,
+ "items": 2324,
+ "all": 0.046,
+ "amc_12": 0.084,
+ "aime": 0.001,
+ "by_band": {
+  "AMC 1-10": 0.116,
+  "AMC 11-20": 0.067,
+  "AMC 21-25": 0.053,
+  "AIME 1-5": 0.003,
+  "AIME 6-10": 0.0,
+  "AIME 11-15": 0.0
+ },
+ "parse_rate": 0.241,
+ "truncated": 0.151,
+ "median_tokens": 625
+}

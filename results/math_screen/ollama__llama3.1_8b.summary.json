@@ -1,0 +1,20 @@
+{
+ "model": "llama3.1:8b",
+ "backend": "ollama",
+ "think": null,
+ "items": 2324,
+ "all": 0.185,
+ "amc_12": 0.252,
+ "aime": 0.106,
+ "by_band": {
+  "AMC 1-10": 0.423,
+  "AMC 11-20": 0.149,
+  "AMC 21-25": 0.109,
+  "AIME 1-5": 0.155,
+  "AIME 6-10": 0.076,
+  "AIME 11-15": 0.087
+ },
+ "parse_rate": 0.488,
+ "truncated": 0.367,
+ "median_tokens": 937
+}
