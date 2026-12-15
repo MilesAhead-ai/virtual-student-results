@@ -51,8 +51,8 @@ to change). Database `competitive_math` on port 5433 has 2,456 items.
 |---|---|---|
 | 0a | Student screen: 8 candidates, greedy, all 2,324 real items, ≤ 8,192 tokens (`scripts/math_screen.py`, `run_math_screen.sh`). Accuracy by contest and problem position; accuracy within 1k/2k/4k/8k tokens; correlation with the existing calibration | done (MATH_SCREEN.md): student Olmo-3-7B-Instruct-SFT (owner, 12-14) |
 | 0b | Strengthen the panel (13 members; deepseek-r1 excluded for truncation) and fit it | done 12-15: student AUC 0.881, 884 items in band (MATH_SCREEN.md) |
-| 1 | Choose the student, the token budget and the pool plan from 0a/0b | |
-| 2 | Development R vs PP vs PJ, then a pre-registered study | |
+| 1 | Pipeline for mathematics (answer kinds, parser, prompt; `build_math_data.py`): 2,316 items (8 AMC items without choices dropped), S 399 / D 99 / P 1,818 stratified by contest band, calibration math-v0-p13; rollouts and evaluation ≤ 1,024 tokens; parser math-answer-v2 (a 2-update smoke run showed 120 of 168 unparseable u0 answers ending in `\boxed{}` or "Final Answer"; v2 parses 0.84 vs v1 0.58 and matches the screen's scoring on all 2,324 8k answers) | done 12-15 |
+| 2 | Development R vs PP16, OLMo-3-SFT, seeds 0–3, 40 updates (`make_math_configs.py`, DC settings otherwise); then PJ (Opus rating) and a pre-registered study on newly written items | running 12-15 |
 
 Candidates in 0a:
 - Qwen3-8B and Qwen3-4B, thinking off;
