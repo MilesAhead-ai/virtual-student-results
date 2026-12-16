@@ -1,0 +1,18 @@
+math dev: OLMo-3-SFT, R vs PP16, S (399) unless noted
+u 0 n 12: R 0.323 PP16 0.323  PP16 − R +0.0000 [+nan, +nan] 0/12 positive
+u 5 n 12: R 0.338 PP16 0.335  PP16 − R -0.0036 [-0.0173, +0.0102] 5/12 positive
+u10 n 12: R 0.344 PP16 0.340  PP16 − R -0.0040 [-0.0128, +0.0048] 4/12 positive
+u15 n 12: R 0.346 PP16 0.345  PP16 − R -0.0015 [-0.0134, +0.0105] 6/12 positive
+u20 n 12: R 0.341 PP16 0.352  PP16 − R +0.0100 [-0.0047, +0.0247] 7/12 positive  PRIMARY
+u25 n  4: R 0.338 PP16 0.354  PP16 − R +0.0163 [-0.0579, +0.0904] 1/4 positive
+u30 n  4: R 0.336 PP16 0.344  PP16 − R +0.0075 [-0.0424, +0.0574] 2/4 positive
+u35 n  4: R 0.338 PP16 0.343  PP16 − R +0.0050 [-0.0351, +0.0452] 1/4 positive
+u40 n  4: R 0.354 PP16 0.343  PP16 − R -0.0113 [-0.0630, +0.0405] 1/4 positive
+u20 item bootstrap: [-0.0006, +0.0205]
+u20 AMC: R 0.506 PP16 0.524  PP16 − R +0.0181 [-0.0006, +0.0369]
+u20 AIME: R 0.148 PP16 0.148  PP16 − R +0.0005 [-0.0161, +0.0170]
+u20 D (99): PP16 − R -0.0034 [-0.0315, +0.0247]
+
+picks by quarter of 5 updates: share with predicted success in 0.3–0.7; unused in-band pool items at the quarter's start
+  pp: u1-5 1.00 (694 left)  u6-10 0.99 (571 left)  u11-15 0.97 (405 left)  u16-20 0.85 (218 left)  u21-25 0.54 (72 left)  u26-30 0.18 (29 left)  u31-35 0.02 (5 left)  u36-40 0.00 (0 left)
+  r : u1-5 0.38 (694 left)  u6-10 0.37 (626 left)  u11-15 0.35 (594 left)  u16-20 0.39 (486 left)  u21-25 0.38 (471 left)  u26-30 0.39 (394 left)  u31-35 0.39 (346 left)  u36-40 0.40 (258 left)
