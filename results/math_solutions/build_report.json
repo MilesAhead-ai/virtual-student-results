@@ -1,0 +1,11 @@
+{
+ "matched": 1818,
+ "sol_answer_mismatch": 231,
+ "item_without_usable_solution": 239,
+ "sol_figure": 414,
+ "sol_too_long": 100,
+ "items_with_target": 1579,
+ "pool_items": 1818,
+ "median_target_tokens": 270,
+ "max_prompt_tokens_pool": 1338
+}
