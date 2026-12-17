@@ -1,0 +1,21 @@
+math learning check: R only; window gain = mean S+D accuracy over u10/u15/u20 minus u0 (pass ≥ +0.05 on every seed, unparseable not up)
+
+reference (lr 2e-4, KL 0.05; #73 R): seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]  
+  window gain +0.0211 per seed [np.float64(0.024), np.float64(0.021), np.float64(0.017), np.float64(0.021), np.float64(0.023), np.float64(0.026), np.float64(0.015), np.float64(0.017), np.float64(0.034), np.float64(0.009), np.float64(0.02), np.float64(0.025)]; in-band +0.0161
+  S+D u0 0.333 → u20 0.352; unparseable u0 0.151 → u20 0.112; median chars u20 1726; gradient-bearing groups 0.83
+
+lr 0.001, KL 0, 1024 tokens, 8 rollouts: seeds [0]  
+  window gain -0.1031 per seed [np.float64(-0.103)]; in-band -0.2004
+  S+D u0 0.333 → u20 0.131; unparseable u0 0.151 → u20 0.068; median chars u20 1008; gradient-bearing groups 0.76
+
+lr 0.0005, KL 0.05, 1024 tokens, 8 rollouts: seeds [0, 1]  
+  window gain +0.0171 per seed [np.float64(0.025), np.float64(0.009)]; in-band +0.0053
+  S+D u0 0.333 → u20 0.340; unparseable u0 0.151 → u20 0.109; median chars u20 1752; gradient-bearing groups 0.83
+
+lr 0.0002, KL 0, 1024 tokens, 8 rollouts: seeds [0]  
+  window gain +0.0207 per seed [np.float64(0.021)]; in-band +0.0195
+  S+D u0 0.333 → u20 0.386; unparseable u0 0.151 → u20 0.131; median chars u20 1865; gradient-bearing groups 0.80
+
+lr 0.0005, KL 0, 1024 tokens, 8 rollouts: seeds [1]  
+  window gain -0.0335 per seed [np.float64(-0.033)]; in-band -0.0816
+  S+D u0 0.333 → u20 0.175; unparseable u0 0.151 → u20 0.661; median chars u20 2198; gradient-bearing groups 0.81
