@@ -151,6 +151,11 @@ E1 as primary set, fresh seeds 100+ (E9, E10). Experiment dir
 5. Identical config → identical run id → cache replay. Under batch-invariant
    generation that is an exact reproduction (e.g. the F10 R seed 0 replay of
    F9's lr 2e-4 KL 0.05 run).
+6. **Machines (2026-12-18, FINDINGS #77):** main (8 × A100 40 GB) and p4de (8 × A100 80 GB, Qiang Zhou) do
+   not reproduce each other item by item, though each is deterministic: at u0 they differ on 59 of 399 S and
+   21 of 99 D items (S 0.356 vs 0.323). Never pool runs, arms or seeds across machines; read each run
+   against its own u0; keep every comparison on one machine. Registry rows from p4de are marked
+   "machine: p4de".
 
 ## 5. Per-run parameters and results (generated)
 
