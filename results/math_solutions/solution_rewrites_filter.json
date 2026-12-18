@@ -1,0 +1,8 @@
+{
+ "drop_over_1000_tokens": 26,
+ "drop_figure_reference": 32,
+ "input_rewrites": 1361,
+ "kept": 1303,
+ "median_target_tokens": 753,
+ "sha256": "f5725f59d7a1c885fd9cf503d3b9955ca5faeb234f3b01a23b677524af70bac3"
+}

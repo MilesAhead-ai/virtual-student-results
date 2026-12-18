@@ -1,0 +1,17 @@
+{
+ "dropped_too_long": 179,
+ "failed_ExternalCallFailed": 7,
+ "_errors": [
+  "math-rewrite-v2: protocol failed: model refused",
+  "math-rewrite-v2: protocol failed: model refused",
+  "math-rewrite-v2: protocol failed: model refused",
+  "math-rewrite-v2: protocol failed: model refused",
+  "math-rewrite-v2: protocol failed: model refused"
+ ],
+ "dropped_answer": 32,
+ "official_targets": 1579,
+ "kept": 1361,
+ "ledger_usd": 34.15,
+ "median_target_tokens": 756,
+ "sha256": "8484cc35373b19e664f55a2fd913860fea1ff457d0c1f2300fdba8d62c5d7706"
+}
