@@ -1,0 +1,4 @@
+M2 trained-problems check: #73 R runs, seeds [0, 1, 2, 3]; greedy, ≤ 1,024 tokens, math-answer-v2
+  trained u1-10      n 320/run, mean b +0.04: u0 0.338  u10 0.363  u20 0.362  (u20 − u0 +0.023; per seed [0.072, -0.006, 0.038, -0.009])
+  trained u11-20     n 320/run, mean b +0.01: u0 0.330  u10 0.337  u20 0.332  (u20 − u0 +0.002; per seed [0.003, 0.006, 0.016, -0.016])
+  matched untrained  n 640/run, mean b +0.03: u0 0.323  u10 0.342  u20 0.348  (u20 − u0 +0.026; per seed [0.011, 0.013, 0.033, 0.047])
