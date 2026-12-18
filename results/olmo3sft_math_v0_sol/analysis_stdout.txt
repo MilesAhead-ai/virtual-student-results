@@ -10,8 +10,32 @@ B solution SFT: seeds [0, 1]
   seed 0: accuracy [np.float64(0.333), np.float64(0.269), np.float64(0.108), np.float64(0.157), np.float64(0.149)]; unparseable [np.float64(0.15), np.float64(0.64), np.float64(0.49), np.float64(0.37), np.float64(0.33)]; median chars [1735, 2305, 862, 659, 651]
   seed 1: accuracy [np.float64(0.333), np.float64(0.275), np.float64(0.133), np.float64(0.169), np.float64(0.145)]; unparseable [np.float64(0.15), np.float64(0.62), np.float64(0.42), np.float64(0.36), np.float64(0.33)]; median chars [1735, 2318, 685, 622, 590]
 
+B2 (batch tokens, lr 0.0002) solution SFT: seeds [0, 1] 
+  window gain -0.2015 per seed [np.float64(-0.198), np.float64(-0.205)]; in-band -0.3741; among parseable -0.1494
+  u20 − u0: AMC -0.2815, AIME -0.1075
+  seed 0: accuracy [np.float64(0.333), np.float64(0.269), np.float64(0.12), np.float64(0.151), np.float64(0.135)]; unparseable [np.float64(0.15), np.float64(0.63), np.float64(0.54), np.float64(0.42), np.float64(0.4)]; median chars [1735, 2303, 1581, 1036, 914]
+  seed 1: accuracy [np.float64(0.333), np.float64(0.267), np.float64(0.133), np.float64(0.124), np.float64(0.129)]; unparseable [np.float64(0.15), np.float64(0.64), np.float64(0.52), np.float64(0.45), np.float64(0.38)]; median chars [1735, 2324, 1149, 1052, 793]
+
+B2 (batch tokens, lr 5e-05) solution SFT: seeds [0, 1] 
+  window gain -0.1091 per seed [np.float64(-0.107), np.float64(-0.111)]; in-band -0.1853; among parseable +0.0886
+  u20 − u0: AMC -0.2315, AIME -0.0811
+  seed 0: accuracy [np.float64(0.333), np.float64(0.359), np.float64(0.275), np.float64(0.231), np.float64(0.173)]; unparseable [np.float64(0.15), np.float64(0.16), np.float64(0.57), np.float64(0.55), np.float64(0.47)]; median chars [1735, 1743, 2251, 2131, 1476]
+  seed 1: accuracy [np.float64(0.333), np.float64(0.365), np.float64(0.273), np.float64(0.225), np.float64(0.169)]; unparseable [np.float64(0.15), np.float64(0.15), np.float64(0.57), np.float64(0.53), np.float64(0.43)]; median chars [1735, 1738, 2250, 2026, 1293]
+
 D own-answer SFT: seeds [0, 1] 
   window gain -0.0977 per seed [np.float64(-0.098), np.float64(-0.097)]; in-band -0.1649; among parseable -0.1371
   u20 − u0: AMC -0.0241, AIME -0.0417
   seed 0: accuracy [np.float64(0.333), np.float64(0.349), np.float64(0.147), np.float64(0.191), np.float64(0.367)]; unparseable [np.float64(0.15), np.float64(0.1), np.float64(0.05), np.float64(0.05), np.float64(0.12)]; median chars [1735, 1689, 9, 9, 1696]
   seed 1: accuracy [np.float64(0.333), np.float64(0.341), np.float64(0.161), np.float64(0.313), np.float64(0.235)]; unparseable [np.float64(0.15), np.float64(0.13), np.float64(0.04), np.float64(0.08), np.float64(0.05)]; median chars [1735, 1708, 9, 1383, 10]
+
+D2 (batch tokens, lr 0.0002) own-answer SFT: seeds [0, 1] 
+  window gain +0.0164 per seed [np.float64(0.017), np.float64(0.015)]; in-band +0.0151; among parseable +0.0055
+  u20 − u0: AMC +0.0426, AIME +0.0154
+  seed 0: accuracy [np.float64(0.333), np.float64(0.349), np.float64(0.351), np.float64(0.339), np.float64(0.361)]; unparseable [np.float64(0.15), np.float64(0.1), np.float64(0.12), np.float64(0.09), np.float64(0.13)]; median chars [1735, 1731, 1712, 1727, 1747]
+  seed 1: accuracy [np.float64(0.333), np.float64(0.335), np.float64(0.335), np.float64(0.345), np.float64(0.365)]; unparseable [np.float64(0.15), np.float64(0.16), np.float64(0.15), np.float64(0.15), np.float64(0.09)]; median chars [1735, 1761, 1782, 1745, 1732]
+
+D2 (batch tokens, lr 5e-05) own-answer SFT: seeds [0, 1] 
+  window gain +0.0147 per seed [np.float64(0.016), np.float64(0.013)]; in-band +0.0142; among parseable +0.0115
+  u20 − u0: AMC +0.0185, AIME +0.0066
+  seed 0: accuracy [np.float64(0.333), np.float64(0.347), np.float64(0.353), np.float64(0.359), np.float64(0.335)]; unparseable [np.float64(0.15), np.float64(0.13), np.float64(0.13), np.float64(0.11), np.float64(0.13)]; median chars [1735, 1713, 1723, 1726, 1716]
+  seed 1: accuracy [np.float64(0.333), np.float64(0.339), np.float64(0.347), np.float64(0.335), np.float64(0.357)]; unparseable [np.float64(0.15), np.float64(0.16), np.float64(0.15), np.float64(0.15), np.float64(0.16)]; median chars [1735, 1729, 1758, 1744, 1747]
